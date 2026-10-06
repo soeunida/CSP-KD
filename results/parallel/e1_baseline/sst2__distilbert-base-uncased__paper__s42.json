@@ -1,0 +1,20 @@
+{
+  "dataset": "sst2",
+  "model": "distilbert-base-uncased",
+  "train_size": "paper",
+  "seed": 42,
+  "n_train": 1500,
+  "n_train_paper": 1500,
+  "n_test": 375,
+  "n_labels": 2,
+  "params_M": 67.0,
+  "epochs": 3,
+  "lr": 2e-05,
+  "bs": 16,
+  "max_len": 256,
+  "paper_claim": 85.3,
+  "delta_vs_paper": 0.3,
+  "runtime_s": 19.3,
+  "accuracy": 85.6,
+  "macro_f1": 85.59907834101382
+}

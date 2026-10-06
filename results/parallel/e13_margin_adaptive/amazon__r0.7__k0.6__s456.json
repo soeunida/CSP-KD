@@ -1,0 +1,51 @@
+{
+  "dataset": "amazon",
+  "ratio": 0.7,
+  "seed": 456,
+  "strength": 0.6,
+  "quant_bits": 4,
+  "n_train": 1500,
+  "n_test": 375,
+  "policies": {
+    "none": {
+      "accuracy": 92.0,
+      "macro_f1": 91.99721147279763,
+      "token_retention_pct": 99.95,
+      "median_margin": null,
+      "stability_w4": null
+    },
+    "fixed": {
+      "accuracy": 88.8,
+      "macro_f1": 88.7960960619167,
+      "token_retention_pct": 64.88,
+      "median_margin": 0.08368,
+      "stability_w4": 0.8786
+    },
+    "margin": {
+      "accuracy": 86.13333333333333,
+      "macro_f1": 86.11111111111111,
+      "token_retention_pct": 67.18,
+      "median_margin": 0.09863,
+      "stability_w4": 0.8838
+    },
+    "inverse": {
+      "accuracy": 89.86666666666666,
+      "macro_f1": 89.85793998747367,
+      "token_retention_pct": 63.66,
+      "median_margin": 0.0796,
+      "stability_w4": 0.8619
+    },
+    "random": {
+      "accuracy": 88.8,
+      "macro_f1": 88.79800853485065,
+      "token_retention_pct": 65.07,
+      "median_margin": 0.09198,
+      "stability_w4": 0.8705
+    }
+  },
+  "margin_minus_fixed": -2.667,
+  "inverse_minus_fixed": 1.067,
+  "random_minus_fixed": 0.0,
+  "stability_margin_minus_fixed": 0.0052,
+  "runtime_s": 777.6
+}

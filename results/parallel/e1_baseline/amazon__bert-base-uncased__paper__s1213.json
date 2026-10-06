@@ -1,0 +1,20 @@
+{
+  "dataset": "amazon",
+  "model": "bert-base-uncased",
+  "train_size": "paper",
+  "seed": 1213,
+  "n_train": 1500,
+  "n_train_paper": 1500,
+  "n_test": 375,
+  "n_labels": 2,
+  "params_M": 109.5,
+  "epochs": 3,
+  "lr": 2e-05,
+  "bs": 16,
+  "max_len": 256,
+  "paper_claim": 94.9,
+  "delta_vs_paper": 0.03,
+  "runtime_s": 84.4,
+  "accuracy": 94.93333333333334,
+  "macro_f1": 94.93275679366185
+}

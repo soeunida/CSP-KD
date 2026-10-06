@@ -1,0 +1,50 @@
+{
+  "dataset": "newsgroups",
+  "ratio": 0.5,
+  "seed": 123,
+  "bits": 4,
+  "margin_gamma": 0.5,
+  "encoder": "distilbert-base-uncased",
+  "n_test": 732,
+  "enc_docs": 600,
+  "enc_epochs": 2,
+  "arms": {
+    "w8_noloss": {
+      "subset_overlap": 0.9779,
+      "top1_agreement": 0.9647,
+      "accuracy": 65.02732240437157,
+      "macro_f1": 62.2967851207775,
+      "tokens_test": 86.03
+    },
+    "w4_noloss": {
+      "subset_overlap": 0.7881,
+      "top1_agreement": 0.6529,
+      "accuracy": 65.30054644808743,
+      "macro_f1": 62.48699113830498,
+      "tokens_test": 87.27
+    },
+    "w4_rank": {
+      "subset_overlap": 0.6146,
+      "top1_agreement": 0.1809,
+      "accuracy": 61.74863387978142,
+      "macro_f1": 58.82451857740726,
+      "tokens_test": 80.11
+    }
+  },
+  "best_w4_vs_w8": {
+    "by_overlap": {
+      "arm": "w4_rank",
+      "overlap": 0.6146,
+      "delta": -0.3633
+    },
+    "by_accuracy": {
+      "arm": "w4_rank",
+      "accuracy": 61.74863387978142,
+      "delta": -3.279
+    }
+  },
+  "runtime_s": 1879.9,
+  "measured_eps": 0.30946,
+  "margin": 0.15473,
+  "encoder_bytes_ratio_w4_over_w8": 0.5
+}

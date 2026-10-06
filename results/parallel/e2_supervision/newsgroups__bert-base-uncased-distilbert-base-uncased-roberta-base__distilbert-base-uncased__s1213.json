@@ -1,0 +1,50 @@
+{
+  "dataset": "newsgroups",
+  "teachers": [
+    "bert-base-uncased",
+    "distilbert-base-uncased",
+    "roberta-base"
+  ],
+  "student": "distilbert-base-uncased",
+  "seed": 1213,
+  "tau": 2.0,
+  "alpha": 1.0,
+  "epochs": 3,
+  "n_train": 3000,
+  "n_test": 749,
+  "teacher_accuracy": {
+    "bert-base-uncased": 62.75033377837116,
+    "distilbert-base-uncased": 60.614152202937255,
+    "roberta-base": 63.28437917222964
+  },
+  "best_teacher": "roberta-base",
+  "worst_teacher": "distilbert-base-uncased",
+  "teacher_disagreement": 0.25597819189230603,
+  "arms": {
+    "hard": {
+      "accuracy": 63.28437917222964,
+      "macro_f1": 60.108107420506954
+    },
+    "single_best": {
+      "accuracy": 60.48064085447263,
+      "macro_f1": 56.645704001129516
+    },
+    "single_worst": {
+      "accuracy": 60.614152202937255,
+      "macro_f1": 57.03812193071638
+    },
+    "uniform": {
+      "accuracy": 61.548731642189594,
+      "macro_f1": 57.85364535382856
+    },
+    "entropy": {
+      "accuracy": 61.41522029372497,
+      "macro_f1": 57.815453449379575
+    },
+    "oracle": {
+      "accuracy": 61.148197596795725,
+      "macro_f1": 57.49111418069008
+    }
+  },
+  "runtime_s": 619.7
+}

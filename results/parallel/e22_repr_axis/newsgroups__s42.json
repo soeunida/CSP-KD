@@ -1,0 +1,108 @@
+{
+  "dataset": "newsgroups",
+  "seed": 42,
+  "head_val_rho": {
+    "generic": 0.5171894976849918,
+    "ft_doc": 0.5842335759267819,
+    "ft_sent": 0.6195320996564845,
+    "ft_evidence": 0.7442950675612554,
+    "ft_larger": 0.566036908134553
+  },
+  "ratios": [
+    0.3,
+    0.2
+  ],
+  "n_train": 2918,
+  "n_test": 727,
+  "cells": {
+    "0.3": {
+      "arms": {
+        "random": {
+          "accuracy": 50.75653370013755,
+          "macro_f1": 47.92856694385275
+        },
+        "generic": {
+          "accuracy": 60.79779917469052,
+          "macro_f1": 57.93760738510092
+        },
+        "ft_doc": {
+          "accuracy": 65.06189821182944,
+          "macro_f1": 62.415966767187726
+        },
+        "ft_sent": {
+          "accuracy": 64.92434662998625,
+          "macro_f1": 62.1834298695703
+        },
+        "ft_evidence": {
+          "accuracy": 65.06189821182944,
+          "macro_f1": 62.82282767983893
+        },
+        "ft_larger": {
+          "accuracy": 63.27372764786795,
+          "macro_f1": 60.53745700608124
+        },
+        "oracle": {
+          "accuracy": 66.57496561210453,
+          "macro_f1": 63.98243987526886
+        },
+        "none": {
+          "accuracy": 66.71251719394773,
+          "macro_f1": 63.70173496823097
+        }
+      },
+      "span": 15.818,
+      "pct_of_span_closed": {
+        "generic": 63.5,
+        "ft_doc": 90.4,
+        "ft_sent": 89.6,
+        "ft_evidence": 90.4,
+        "ft_larger": 79.1
+      }
+    },
+    "0.2": {
+      "arms": {
+        "random": {
+          "accuracy": 46.76753782668501,
+          "macro_f1": 44.17749173251481
+        },
+        "generic": {
+          "accuracy": 59.97248968363136,
+          "macro_f1": 57.47316417494953
+        },
+        "ft_doc": {
+          "accuracy": 63.54883081155434,
+          "macro_f1": 60.86116713221842
+        },
+        "ft_sent": {
+          "accuracy": 63.823933975240706,
+          "macro_f1": 61.260337964501865
+        },
+        "ft_evidence": {
+          "accuracy": 63.54883081155434,
+          "macro_f1": 60.65871591702311
+        },
+        "ft_larger": {
+          "accuracy": 63.411279229711134,
+          "macro_f1": 60.50256192083303
+        },
+        "oracle": {
+          "accuracy": 66.16231086657497,
+          "macro_f1": 63.39701029370808
+        },
+        "none": {
+          "accuracy": 66.71251719394773,
+          "macro_f1": 63.70173496823097
+        }
+      },
+      "span": 19.395,
+      "pct_of_span_closed": {
+        "generic": 68.1,
+        "ft_doc": 86.5,
+        "ft_sent": 87.9,
+        "ft_evidence": 86.5,
+        "ft_larger": 85.8
+      }
+    }
+  },
+  "runtime_s": 6657.7
+}

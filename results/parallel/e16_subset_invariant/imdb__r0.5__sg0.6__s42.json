@@ -1,0 +1,51 @@
+{
+  "dataset": "imdb",
+  "ratio": 0.5,
+  "seed": 42,
+  "sigma": 0.6,
+  "lam_pd": 1.0,
+  "lam_sic": 1.0,
+  "n_train": 1500,
+  "n_test": 250,
+  "arms": {
+    "none": {
+      "accuracy": 87.6,
+      "macro_f1": 87.52796150565668
+    },
+    "hard": {
+      "accuracy": 92.80000000000001,
+      "macro_f1": 92.79815632801997,
+      "subset_pred_agreement": 0.892,
+      "acc_on_sampled_subset": 90.0
+    },
+    "pd": {
+      "accuracy": 90.4,
+      "macro_f1": 90.39015952335191,
+      "subset_pred_agreement": 0.876,
+      "acc_on_sampled_subset": 86.4
+    },
+    "sic": {
+      "accuracy": 94.0,
+      "macro_f1": 93.99990399846399,
+      "subset_pred_agreement": 0.9,
+      "acc_on_sampled_subset": 88.0
+    },
+    "sikd": {
+      "accuracy": 92.80000000000001,
+      "macro_f1": 92.78846153846155,
+      "subset_pred_agreement": 0.876,
+      "acc_on_sampled_subset": 86.8
+    },
+    "multi": {
+      "accuracy": 93.2,
+      "macro_f1": 93.1990206589749,
+      "subset_pred_agreement": 0.864,
+      "acc_on_sampled_subset": 88.4
+    }
+  },
+  "sic_minus_hard": 1.2,
+  "sic_minus_multi": 0.8,
+  "sikd_minus_pd": 2.4,
+  "gap_to_none": 5.2,
+  "runtime_s": 1258.1
+}

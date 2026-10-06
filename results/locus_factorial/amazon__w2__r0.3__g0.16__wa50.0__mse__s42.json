@@ -1,0 +1,88 @@
+{
+  "config": {
+    "dataset": "amazon",
+    "seed": 42,
+    "ratio": 0.3,
+    "bits": 2,
+    "gate_frac": 0.16,
+    "w_aux": 50.0,
+    "aux": "mse",
+    "arms": "aux_off,aux_random,aux_C,aux_QC,aux_oracle",
+    "encoder": "distilbert-base-uncased",
+    "student": "distilbert-base-uncased",
+    "teachers": "bert-base-uncased,roberta-base",
+    "scorer_epochs": 3,
+    "scorer_lr": 2e-05,
+    "scorer_bs": 4,
+    "epochs": 4,
+    "teacher_epochs": 3,
+    "teacher_pool_mult": 3,
+    "lr": 3e-05,
+    "bs": 16,
+    "max_len": 256,
+    "sent_len": 64,
+    "max_sent": 16,
+    "alts": 6,
+    "kd_frac": 0.2,
+    "tag": "",
+    "limit": 0,
+    "out": "results/locus_factorial",
+    "print_out": false
+  },
+  "gate_budget": 240,
+  "train_harmful_documents": 170,
+  "oracle_purity_pct": 70.83333333333334,
+  "gate_hit_rate_on_harmful_pct": {
+    "aux_random": 10.416666666666668,
+    "aux_C": 15.416666666666668,
+    "aux_QC": 17.083333333333332
+  },
+  "kd_documents": 300,
+  "arms": {
+    "aux_off": {
+      "aux_documents": 0,
+      "acc_fp_subset": 87.46666666666667,
+      "acc_w2_subset": 82.66666666666667,
+      "harmful_transition_pct": 9.333333333333334,
+      "helpful_transition_pct": 4.533333333333333,
+      "subset_moved_pct": 69.6,
+      "seconds": 103.25576734542847
+    },
+    "aux_random": {
+      "aux_documents": 240,
+      "acc_fp_subset": 88.26666666666667,
+      "acc_w2_subset": 88.53333333333333,
+      "harmful_transition_pct": 3.2,
+      "helpful_transition_pct": 3.4666666666666663,
+      "subset_moved_pct": 46.400000000000006,
+      "seconds": 336.4182085990906
+    },
+    "aux_C": {
+      "aux_documents": 240,
+      "acc_fp_subset": 88.8,
+      "acc_w2_subset": 85.33333333333334,
+      "harmful_transition_pct": 5.066666666666666,
+      "helpful_transition_pct": 1.6,
+      "subset_moved_pct": 44.0,
+      "seconds": 550.2368116378784
+    },
+    "aux_QC": {
+      "aux_documents": 240,
+      "acc_fp_subset": 86.93333333333332,
+      "acc_w2_subset": 88.26666666666667,
+      "harmful_transition_pct": 4.0,
+      "helpful_transition_pct": 5.333333333333334,
+      "subset_moved_pct": 48.0,
+      "seconds": 646.9829273223877
+    },
+    "aux_oracle": {
+      "aux_documents": 240,
+      "acc_fp_subset": 88.26666666666667,
+      "acc_w2_subset": 86.4,
+      "harmful_transition_pct": 5.066666666666666,
+      "helpful_transition_pct": 3.2,
+      "subset_moved_pct": 48.8,
+      "seconds": 617.3630437850952
+    }
+  }
+}

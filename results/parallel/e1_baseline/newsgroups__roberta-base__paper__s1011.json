@@ -1,0 +1,20 @@
+{
+  "dataset": "newsgroups",
+  "model": "roberta-base",
+  "train_size": "paper",
+  "seed": 1011,
+  "n_train": 3000,
+  "n_train_paper": 3000,
+  "n_test": 749,
+  "n_labels": 20,
+  "params_M": 124.7,
+  "epochs": 3,
+  "lr": 2e-05,
+  "bs": 16,
+  "max_len": 256,
+  "paper_claim": null,
+  "delta_vs_paper": null,
+  "runtime_s": 112.6,
+  "accuracy": 65.82109479305741,
+  "macro_f1": 63.97511751385922
+}

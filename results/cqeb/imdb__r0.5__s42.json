@@ -1,0 +1,66 @@
+{
+  "config": {
+    "dataset": "imdb",
+    "seed": 42,
+    "ratio": 0.5,
+    "targets": "none,csp,lead,score,loo,loo_kl",
+    "teachers": "bert-base-uncased,roberta-base",
+    "student": "distilbert-base-uncased",
+    "encoder": "distilbert-base-uncased",
+    "max_sent": 24,
+    "epochs": 4,
+    "teacher_epochs": 3,
+    "teacher_pool_mult": 3,
+    "lr": 3e-05,
+    "bs": 16,
+    "max_len": 256,
+    "outdir": "results/cqeb"
+  },
+  "dataset": "imdb",
+  "seed": 42,
+  "ratio": 0.5,
+  "score_vs_loo_rho": 0.3845048467221947,
+  "tokens_full": 299.024,
+  "teachers": [
+    "bert-base-uncased",
+    "roberta-base"
+  ],
+  "targets": {
+    "none": {
+      "accuracy": 0.912,
+      "macro_f1": 0.9119774662313552,
+      "tokens_test": 299.024,
+      "token_retention_pct": 100.0
+    },
+    "csp": {
+      "accuracy": 0.872,
+      "macro_f1": 0.8718687936446922,
+      "tokens_test": 181.144,
+      "token_retention_pct": 60.578415110492806
+    },
+    "lead": {
+      "accuracy": 0.88,
+      "macro_f1": 0.8799923195084485,
+      "tokens_test": 170.152,
+      "token_retention_pct": 56.90245599015463
+    },
+    "score": {
+      "accuracy": 0.924,
+      "macro_f1": 0.923989054423837,
+      "tokens_test": 173.912,
+      "token_retention_pct": 58.15988014339986
+    },
+    "loo": {
+      "accuracy": 0.98,
+      "macro_f1": 0.9799996799948799,
+      "tokens_test": 171.644,
+      "token_retention_pct": 57.4014125956445
+    },
+    "loo_kl": {
+      "accuracy": 0.92,
+      "macro_f1": 0.919994879672299,
+      "tokens_test": 172.732,
+      "token_retention_pct": 57.765262988923965
+    }
+  }
+}

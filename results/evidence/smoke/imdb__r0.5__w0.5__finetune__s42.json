@@ -1,0 +1,83 @@
+{
+  "config": {
+    "dataset": "imdb",
+    "seed": 42,
+    "ratio": 0.5,
+    "methods": "none,csp,evidence_teacher,evidence_learned",
+    "teachers": "bert-base-uncased,roberta-base",
+    "student": "distilbert-base-uncased",
+    "encoder": "distilbert-base-uncased",
+    "budget": "global",
+    "evidence_weight": 0.5,
+    "evidence_mode": "support",
+    "ridge": 1.0,
+    "evidence_head": "finetune",
+    "ft_epochs": 2,
+    "ft_lr": 2e-05,
+    "ft_bs": 4,
+    "ft_sent_len": 64,
+    "ft_max_sent": 24,
+    "head_epochs": 25,
+    "distractors": 0,
+    "distractor_mode": "irrelevant",
+    "distractor_source": "newsgroups",
+    "head_oracle": false,
+    "head_hidden": 64,
+    "evidence_target": "score",
+    "target_shrink": 0.5,
+    "global_pair_weight": 0.1,
+    "run_index": 0,
+    "tag": "",
+    "tau": 2.0,
+    "epochs": 2,
+    "teacher_epochs": 2,
+    "teacher_pool_mult": 1,
+    "lr": 3e-05,
+    "bs": 16,
+    "max_len": 256,
+    "outdir": "results/evidence/smoke"
+  },
+  "dataset": "imdb",
+  "seed": 42,
+  "ratio": 0.5,
+  "evidence_weight": 0.5,
+  "evidence_mode": "support",
+  "evidence_head": "finetune",
+  "head_quality": NaN,
+  "tokens_full": 299.024,
+  "teachers": [
+    "bert-base-uncased",
+    "roberta-base"
+  ],
+  "teacher_disagreement": 0.10586635768413544,
+  "methods": {
+    "none": {
+      "accuracy": 0.908,
+      "macro_f1": 0.9077505575075002,
+      "tokens_test": 299.024,
+      "token_retention_pct": 100.0,
+      "sentences_kept": 10.78
+    },
+    "csp": {
+      "accuracy": 0.884,
+      "macro_f1": 0.8839981439703035,
+      "tokens_test": 181.144,
+      "token_retention_pct": 60.578415110492806,
+      "sentences_kept": 5.412
+    },
+    "evidence_teacher": {
+      "accuracy": 0.94,
+      "macro_f1": 0.9399913587556608,
+      "tokens_test": 173.336,
+      "token_retention_pct": 57.96725346460485,
+      "sentences_kept": 6.056
+    },
+    "evidence_learned": {
+      "accuracy": 0.932,
+      "macro_f1": 0.931990206589749,
+      "tokens_test": 176.364,
+      "token_retention_pct": 58.97988121354808,
+      "sentences_kept": 5.728
+    }
+  }
+}

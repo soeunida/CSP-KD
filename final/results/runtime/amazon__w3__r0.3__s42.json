@@ -1,0 +1,49 @@
+{
+  "config": {
+    "dataset": "amazon",
+    "seed": 42,
+    "ratio": 0.3,
+    "bits": 3,
+    "w_aux": 50.0,
+    "encoder": "distilbert-base-uncased",
+    "student": "distilbert-base-uncased",
+    "bs": 16,
+    "scorer_bs": 4,
+    "max_len": 256,
+    "sent_len": 64,
+    "max_sent": 16,
+    "n_docs": 256,
+    "repeats": 7,
+    "out": "results/runtime",
+    "print_out": false
+  },
+  "n_docs": 256,
+  "device": "cuda",
+  "gpu": "NVIDIA RTX A6000",
+  "serving": {
+    "scorer_params": 66560001,
+    "deployed_artefact_identical": true,
+    "scorer_ms_per_doc": 7.068963472192991,
+    "scorer_quantized_ms_per_doc": 7.278202460838656,
+    "selection_ms_per_doc": 0.0020351762941572815,
+    "student_full_ms_per_doc": 5.5094541485232185,
+    "student_pruned_ms_per_doc": 2.684004226466641,
+    "student_saving_ms_per_doc": 2.8254499220565776,
+    "selector_overhead_ms_per_doc": 7.070998648487148,
+    "net_ms_per_doc": 4.24554872643057,
+    "tokens_full": 99.9375,
+    "tokens_pruned": 32.47265625,
+    "timing_sd_pct": {
+      "scorer": 0.86675797334379,
+      "student_full": 1.2287697132912376,
+      "student_pruned": 1.80180171929664,
+      "selection": 0.7998339954302898
+    }
+  },
+  "training": {
+    "scorer_epoch_ms_plain": 12814.229362877086,
+    "scorer_epoch_ms_with_term": 23541.71194299124,
+    "overhead_pct": 83.71539385108674,
+    "n_docs": 256
+  }
+}

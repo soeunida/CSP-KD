@@ -1,0 +1,71 @@
+{
+  "config": {
+    "dataset": "newsgroups",
+    "seed": 456,
+    "ratio": 0.3,
+    "bits": 3,
+    "gate_frac": 0.03,
+    "w_rank": 1.0,
+    "arms": "random_gate,oracle_gate,C_gate",
+    "encoder": "distilbert-base-uncased",
+    "student": "distilbert-base-uncased",
+    "teachers": "bert-base-uncased,roberta-base",
+    "scorer_epochs": 3,
+    "scorer_lr": 2e-05,
+    "scorer_bs": 4,
+    "epochs": 4,
+    "teacher_epochs": 3,
+    "teacher_pool_mult": 3,
+    "lr": 3e-05,
+    "bs": 16,
+    "max_len": 256,
+    "sent_len": 64,
+    "max_sent": 16,
+    "alts": 6,
+    "tag": "",
+    "limit": 0,
+    "out": "results/gate_ceiling"
+  },
+  "gate_budget": 87,
+  "oracle": {
+    "train_harmful_documents": 149,
+    "gate_budget": 87,
+    "oracle_purity_pct": 100.0,
+    "overlap_with_C_gate_pct": 2.2988505747126435
+  },
+  "arms": {
+    "random_gate": {
+      "scorer": "fp",
+      "kd_documents": 87,
+      "acc_fp_subset": 67.9945054945055,
+      "acc_w3_subset": 66.75824175824175,
+      "acc_w4_subset": 66.62087912087912,
+      "harmful_transition_pct": 3.021978021978022,
+      "helpful_transition_pct": 1.7857142857142856,
+      "subset_moved_pct": 41.07142857142857,
+      "seconds": 333.0226094722748
+    },
+    "oracle_gate": {
+      "scorer": "fp",
+      "kd_documents": 87,
+      "acc_fp_subset": 66.62087912087912,
+      "acc_w3_subset": 66.48351648351648,
+      "acc_w4_subset": 65.93406593406593,
+      "harmful_transition_pct": 3.021978021978022,
+      "helpful_transition_pct": 2.8846153846153846,
+      "subset_moved_pct": 41.07142857142857,
+      "seconds": 327.3554677963257
+    },
+    "C_gate": {
+      "scorer": "fp",
+      "kd_documents": 87,
+      "acc_fp_subset": 66.75824175824175,
+      "acc_w3_subset": 67.58241758241759,
+      "acc_w4_subset": 66.48351648351648,
+      "harmful_transition_pct": 2.3351648351648353,
+      "helpful_transition_pct": 3.159340659340659,
+      "subset_moved_pct": 41.07142857142857,
+      "seconds": 288.13708305358887
+    }
+  }
+}

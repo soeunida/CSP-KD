@@ -1,0 +1,40 @@
+{
+  "device": "cpu",
+  "max_len": 512,
+  "sort_by_length": false,
+  "dataset": "newsgroups",
+  "ratio": 0.7,
+  "student": "distilbert-base-uncased",
+  "encoder": "distilbert-base-uncased",
+  "seed": 42,
+  "batch_size": 16,
+  "n_docs": 60,
+  "tokens_full": 170.4,
+  "tokens_pruned": 140.5,
+  "token_retention_pct": 82.49,
+  "latency_full_ms": 216.647,
+  "latency_pruned_ms": 202.267,
+  "latency_saved_ms": 14.379,
+  "latency_reduction_pct": 6.64,
+  "latency_full_bs1_ms": 71.163,
+  "latency_pruned_bs1_ms": 59.52,
+  "embed_ms_per_doc": 225.753,
+  "graph_cost_louvain": {
+    "graph_ms": 0.16024895012378693,
+    "cluster_ms": 0.7323859026655555,
+    "centrality_ms": 1.4468830777332187,
+    "total_ms": 2.339517930522561,
+    "n_docs": 57
+  },
+  "graph_cost_no_clustering": {
+    "graph_ms": 0.1387199154123664,
+    "cluster_ms": 0.006499933078885078,
+    "centrality_ms": 1.1365340324118733,
+    "total_ms": 1.2817538809031248,
+    "n_docs": 57
+  },
+  "clustering_ms": 0.7324,
+  "total_overhead_ms": 228.093,
+  "net_saving_ms": -213.714,
+  "net_positive": false
+}

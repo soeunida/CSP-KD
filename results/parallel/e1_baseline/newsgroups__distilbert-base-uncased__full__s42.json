@@ -1,0 +1,20 @@
+{
+  "dataset": "newsgroups",
+  "model": "distilbert-base-uncased",
+  "train_size": "full",
+  "seed": 42,
+  "n_train": 11314,
+  "n_train_paper": 3000,
+  "n_test": 749,
+  "n_labels": 20,
+  "params_M": 67.0,
+  "epochs": 3,
+  "lr": 2e-05,
+  "bs": 16,
+  "max_len": 256,
+  "paper_claim": 82.3,
+  "delta_vs_paper": -14.08,
+  "runtime_s": 212.8,
+  "accuracy": 68.22429906542055,
+  "macro_f1": 66.13489999990306
+}

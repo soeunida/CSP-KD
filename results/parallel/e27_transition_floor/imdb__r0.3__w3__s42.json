@@ -1,0 +1,41 @@
+{
+  "dataset": "imdb",
+  "ratio": 0.3,
+  "seed": 42,
+  "n_train": 1500,
+  "n_test": 250,
+  "note": "identical config repeated; only training nondeterminism varies",
+  "floor": {
+    "n_repeats": 8,
+    "accuracies": [
+      90.4,
+      89.6,
+      89.2,
+      88.4,
+      90.0,
+      89.6,
+      90.0,
+      89.2
+    ],
+    "mean": 89.55,
+    "sd": 0.621,
+    "range": 2.0,
+    "f1_range": 2.001,
+    "min_credible_difference": 2.0,
+    "harmful_transition_pct": [
+      9.2,
+      8.8,
+      9.6,
+      8.0,
+      9.2,
+      9.6,
+      8.8,
+      9.6
+    ],
+    "harmful_mean": 9.1,
+    "harmful_sd": 0.555,
+    "harmful_range": 1.6,
+    "bits": 3
+  },
+  "runtime_s": 3792.4
+}

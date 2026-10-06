@@ -1,0 +1,20 @@
+{
+  "dataset": "mrpc",
+  "model": "bert-large-uncased",
+  "train_size": "paper",
+  "seed": 123,
+  "n_train": 2400,
+  "n_train_paper": 2400,
+  "n_test": 408,
+  "n_labels": 2,
+  "params_M": 335.1,
+  "epochs": 3,
+  "lr": 2e-05,
+  "bs": 16,
+  "max_len": 256,
+  "paper_claim": 89.3,
+  "delta_vs_paper": -4.25,
+  "runtime_s": 99.8,
+  "accuracy": 85.04901960784314,
+  "macro_f1": 80.7390782803854
+}

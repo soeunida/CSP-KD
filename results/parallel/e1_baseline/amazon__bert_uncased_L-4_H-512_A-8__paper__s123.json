@@ -1,0 +1,20 @@
+{
+  "dataset": "amazon",
+  "model": "google/bert_uncased_L-4_H-512_A-8",
+  "train_size": "paper",
+  "seed": 123,
+  "n_train": 1500,
+  "n_train_paper": 1500,
+  "n_test": 375,
+  "n_labels": 2,
+  "params_M": 28.8,
+  "epochs": 3,
+  "lr": 2e-05,
+  "bs": 16,
+  "max_len": 256,
+  "paper_claim": null,
+  "delta_vs_paper": null,
+  "runtime_s": 54.0,
+  "accuracy": 85.6,
+  "macro_f1": 85.58759892956785
+}

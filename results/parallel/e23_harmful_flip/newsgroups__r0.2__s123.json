@@ -1,0 +1,56 @@
+{
+  "dataset": "newsgroups",
+  "ratio": 0.2,
+  "seed": 123,
+  "ft_encoder": true,
+  "samples": 8,
+  "n_test": 732,
+  "head_val_rho": 0.5785985070138335,
+  "cells": {
+    "4": {
+      "flip_rate": 0.34153005464480873,
+      "harmful_rate": 0.04234972677595628,
+      "helpful_rate": 0.025956284153005466,
+      "harmful_given_flip": 0.124,
+      "net_accuracy_change": -1.6393442622950818,
+      "auc_flip": {
+        "Q_grad": 0.6144,
+        "Q_sampled": 0.5767385892116182,
+        "C_margin": 0.7508651162790698,
+        "R_redund": 0.1332863070539419,
+        "n_sent": 0.7538091286307054
+      },
+      "auc_harmful": {
+        "Q_grad": 0.4820816143943536,
+        "Q_sampled": 0.6940315678063596,
+        "C_margin": 0.6134996769223122,
+        "R_redund": 0.2634025125396898,
+        "n_sent": 0.6145598453821729
+      },
+      "corr_Qgrad_Qsampled": -0.21503524814684347
+    },
+    "3": {
+      "flip_rate": 0.5491803278688525,
+      "harmful_rate": 0.12704918032786885,
+      "helpful_rate": 0.03825136612021858,
+      "harmful_given_flip": 0.23134328358208955,
+      "net_accuracy_change": -8.879781420765028,
+      "auc_flip": {
+        "Q_grad": 0.5882279251225885,
+        "Q_sampled": 0.41898839137645105,
+        "C_margin": 0.7277819535416443,
+        "R_redund": 0.07984320820141716,
+        "n_sent": 0.7264963063470526
+      },
+      "auc_harmful": {
+        "Q_grad": 0.47441886025168983,
+        "Q_sampled": 0.5632624901139213,
+        "C_margin": 0.4981956732794783,
+        "R_redund": 0.2746226462718966,
+        "n_sent": 0.5072441819375032
+      },
+      "corr_Qgrad_Qsampled": -0.2960146376073755
+    }
+  },
+  "runtime_s": 1891.8
+}

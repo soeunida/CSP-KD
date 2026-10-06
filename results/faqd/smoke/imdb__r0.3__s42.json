@@ -1,0 +1,90 @@
+{
+  "config": {
+    "dataset": "imdb",
+    "seed": 42,
+    "ratio": 0.3,
+    "bits": "8,4",
+    "encoder": "distilbert-base-uncased",
+    "student": "distilbert-base-uncased",
+    "teachers": "bert-base-uncased,roberta-base",
+    "scorer_epochs": 1,
+    "scorer_lr": 2e-05,
+    "scorer_bs": 4,
+    "epochs": 1,
+    "teacher_epochs": 1,
+    "teacher_pool_mult": 1,
+    "lr": 3e-05,
+    "bs": 16,
+    "max_len": 256,
+    "sent_len": 64,
+    "max_sent": 16,
+    "sr_samples": 2,
+    "n_sens": 16,
+    "tag": "",
+    "limit": 64,
+    "out": "results/faqd/smoke"
+  },
+  "fp_accuracy": 100.0,
+  "F1_sensitivity_fidelity": {
+    "int8": {
+      "per_sentence_rho": 0.98212317706803,
+      "per_document_rho": 0.9823529411764707,
+      "pred_mean": 0.0013958483468741179,
+      "measured_mean": 0.0014230527449399233,
+      "overprediction_ratio": 0.9808830618858337,
+      "stochastic_rounding_sd": 0.00067346348441788,
+      "proxy_rho": {
+        "doc_tokens": -0.3029411764705882,
+        "n_sentences": -0.07090173010948862,
+        "score_spread": 0.37941176470588234
+      }
+    },
+    "int4": {
+      "per_sentence_rho": 0.5240941962449316,
+      "per_document_rho": 0.4647058823529412,
+      "pred_mean": 0.033366382122039795,
+      "measured_mean": 0.022890370339155197,
+      "overprediction_ratio": 1.45766019821167,
+      "stochastic_rounding_sd": 0.01283776288619265,
+      "proxy_rho": {
+        "doc_tokens": -0.09411764705882353,
+        "n_sentences": 0.40916206750684053,
+        "score_spread": 0.5235294117647059
+      }
+    }
+  },
+  "F2_fragility_selectivity": {
+    "int8": {
+      "fragile_pct": 68.75,
+      "margin_median": -0.1706819124519825,
+      "sigma_median": 0.0013377300929278135,
+      "margin_over_sigma_median": -130.79040414371596
+    },
+    "int4": {
+      "fragile_pct": 87.5,
+      "margin_median": -0.1706819124519825,
+      "sigma_median": 0.034044452011585236,
+      "margin_over_sigma_median": -5.389577678840357
+    }
+  },
+  "F3_fragility_predicts_harm": {
+    "int8": {
+      "overall_delta": 0.0,
+      "fragile_n": 11,
+      "robust_n": 5,
+      "fragile_delta": 0.0,
+      "robust_delta": 0.0,
+      "same_subset_pct": 96.875,
+      "fragile_minus_robust": 0.0
+    },
+    "int4": {
+      "overall_delta": 0.0,
+      "fragile_n": 14,
+      "robust_n": 2,
+      "fragile_delta": 0.0,
+      "robust_delta": 0.0,
+      "same_subset_pct": 75.0,
+      "fragile_minus_robust": 0.0
+    }
+  }
+}

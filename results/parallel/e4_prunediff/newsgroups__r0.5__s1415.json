@@ -1,0 +1,65 @@
+{
+  "dataset": "newsgroups",
+  "ratio": 0.5,
+  "seed": 1415,
+  "teachers": [
+    "bert-base-uncased",
+    "distilbert-base-uncased"
+  ],
+  "student": "distilbert-base-uncased",
+  "n_train": 3000,
+  "n_test": 749,
+  "arms": {
+    "s1_only": {
+      "pruned": {
+        "accuracy": 57.67690253671562,
+        "macro_f1": 55.537204325049196
+      },
+      "full": {
+        "accuracy": 64.48598130841121,
+        "macro_f1": 62.05259737918991
+      }
+    },
+    "s2_only": {
+      "pruned": {
+        "accuracy": 57.009345794392516,
+        "macro_f1": 54.04030595429793
+      },
+      "full": {
+        "accuracy": 62.616822429906534,
+        "macro_f1": 59.26280749793014
+      }
+    },
+    "two_stage": {
+      "pruned": {
+        "accuracy": 56.34178905206942,
+        "macro_f1": 53.512352280138245
+      },
+      "full": {
+        "accuracy": 62.88384512683578,
+        "macro_f1": 59.6436797551575
+      }
+    },
+    "prunediff": {
+      "pruned": {
+        "accuracy": 56.87583444592791,
+        "macro_f1": 53.936041045358074
+      },
+      "full": {
+        "accuracy": 63.55140186915887,
+        "macro_f1": 60.324104870886444
+      }
+    },
+    "prunediff_ad": {
+      "pruned": {
+        "accuracy": 56.87583444592791,
+        "macro_f1": 53.8831487079362
+      },
+      "full": {
+        "accuracy": 63.28437917222964,
+        "macro_f1": 59.9024431417455
+      }
+    }
+  },
+  "runtime_s": 430.3
+}

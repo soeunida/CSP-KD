@@ -1,0 +1,39 @@
+{
+  "dataset": "imdb",
+  "ratio": 0.3,
+  "seed": 123,
+  "bits": 3,
+  "margin_gamma": 1.0,
+  "encoder": "distilbert-base-uncased",
+  "n_test": 250,
+  "enc_docs": 600,
+  "enc_epochs": 2,
+  "arms": {
+    "fp_ref": {
+      "subset_overlap": 1.0,
+      "top1_agreement": 1.0,
+      "accuracy": 87.2,
+      "macro_f1": 87.19918074756785,
+      "tokens_test": 93.04
+    },
+    "w8_noloss": {
+      "subset_overlap": 0.9809,
+      "top1_agreement": 0.9798,
+      "accuracy": 88.4,
+      "macro_f1": 88.38494689117096,
+      "tokens_test": 93.02
+    },
+    "w4_noloss": {
+      "subset_overlap": 0.4714,
+      "top1_agreement": 0.3441,
+      "accuracy": 88.0,
+      "macro_f1": 87.99692721336663,
+      "tokens_test": 91.0
+    }
+  },
+  "best_w4_vs_w8": null,
+  "runtime_s": 1168.7,
+  "measured_eps": 0.61944,
+  "margin": 0.61944,
+  "encoder_bytes_ratio_w4_over_w8": 0.5
+}

@@ -1,0 +1,89 @@
+{
+  "dataset": "imdb",
+  "seed": 456,
+  "ratios": [
+    0.3,
+    0.2
+  ],
+  "head_val_rho": {
+    "evidence_head": 0.3798,
+    "loo_head": 0.1373
+  },
+  "n_train": 1500,
+  "n_test": 250,
+  "cells": {
+    "0.3": {
+      "arms": {
+        "random": {
+          "accuracy": 80.80000000000001,
+          "macro_f1": 80.7950835413866
+        },
+        "evidence_head": {
+          "accuracy": 84.39999999999999,
+          "macro_f1": 84.387760003843
+        },
+        "loo_head": {
+          "accuracy": 84.0,
+          "macro_f1": 83.98359920558651
+        },
+        "oracle": {
+          "accuracy": 89.2,
+          "macro_f1": 89.19567827130852
+        },
+        "mmr": {
+          "accuracy": 86.8,
+          "macro_f1": 86.78964308017486
+        },
+        "none": {
+          "accuracy": 88.8,
+          "macro_f1": 88.79713206580885
+        }
+      },
+      "random_to_oracle_span": 8.4,
+      "pct_of_span_closed": {
+        "evidence_head": 42.9,
+        "loo_head": 38.1,
+        "mmr": 71.4
+      },
+      "loo_minus_evidence": -0.4,
+      "mmr_minus_evidence": 2.4
+    },
+    "0.2": {
+      "arms": {
+        "random": {
+          "accuracy": 79.2,
+          "macro_f1": 79.16666666666667
+        },
+        "evidence_head": {
+          "accuracy": 84.0,
+          "macro_f1": 83.99590295115549
+        },
+        "loo_head": {
+          "accuracy": 82.39999999999999,
+          "macro_f1": 82.39887352790578
+        },
+        "oracle": {
+          "accuracy": 88.0,
+          "macro_f1": 87.99923195084484
+        },
+        "mmr": {
+          "accuracy": 82.8,
+          "macro_f1": 82.79972479559673
+        },
+        "none": {
+          "accuracy": 88.8,
+          "macro_f1": 88.79713206580885
+        }
+      },
+      "random_to_oracle_span": 8.8,
+      "pct_of_span_closed": {
+        "evidence_head": 54.5,
+        "loo_head": 36.4,
+        "mmr": 40.9
+      },
+      "loo_minus_evidence": -1.6,
+      "mmr_minus_evidence": -1.2
+    }
+  },
+  "runtime_s": 3416.5
+}

@@ -1,0 +1,102 @@
+{
+  "config": {
+    "datasets": "ag_news,sst2,mrpc,imdb,newsgroups,amazon",
+    "ratio": 0.3,
+    "seed": 42,
+    "n_docs": 300,
+    "encoder": "distilbert-base-uncased",
+    "student_tok": "distilbert-base-uncased"
+  },
+  "rows": [
+    {
+      "dataset": "ag_news",
+      "ratio_r": 0.3,
+      "n_docs": 300,
+      "sent_mean": 1.3866666666666667,
+      "sent_median": 1.0,
+      "pct_docs_le1_sentence": 69.66666666666667,
+      "pct_docs_unprunable": 69.66666666666667,
+      "tokens_full_mean": 55.42,
+      "tokens_pruned_mean": 46.6,
+      "achievable_prune_ratio_pct": 15.914832190544924,
+      "paper_prune_ratio_pct": 18.3,
+      "paper_avg_len": 142,
+      "clusters_mean": 1.0
+    },
+    {
+      "dataset": "sst2",
+      "ratio_r": 0.3,
+      "n_docs": 300,
+      "sent_mean": 1.0,
+      "sent_median": 1.0,
+      "pct_docs_le1_sentence": 100.0,
+      "pct_docs_unprunable": 100.0,
+      "tokens_full_mean": 14.006666666666666,
+      "tokens_pruned_mean": 14.006666666666666,
+      "achievable_prune_ratio_pct": 0.0,
+      "paper_prune_ratio_pct": 12.5,
+      "paper_avg_len": 89,
+      "clusters_mean": 1.0
+    },
+    {
+      "dataset": "mrpc",
+      "ratio_r": 0.3,
+      "n_docs": 300,
+      "sent_mean": 2.04,
+      "sent_median": 2.0,
+      "pct_docs_le1_sentence": 0.0,
+      "pct_docs_unprunable": 0.0,
+      "tokens_full_mean": 52.13666666666666,
+      "tokens_pruned_mean": 26.843333333333334,
+      "achievable_prune_ratio_pct": 48.513522153315,
+      "paper_prune_ratio_pct": 15.7,
+      "paper_avg_len": 124,
+      "clusters_mean": 1.0033333333333334
+    },
+    {
+      "dataset": "imdb",
+      "ratio_r": 0.3,
+      "n_docs": 300,
+      "sent_mean": 11.3,
+      "sent_median": 9.0,
+      "pct_docs_le1_sentence": 1.3333333333333335,
+      "pct_docs_unprunable": 1.3333333333333335,
+      "tokens_full_mean": 320.64,
+      "tokens_pruned_mean": 124.89333333333333,
+      "achievable_prune_ratio_pct": 61.04873586161011,
+      "paper_prune_ratio_pct": 39.7,
+      "paper_avg_len": 319,
+      "clusters_mean": 2.0966666666666667
+    },
+    {
+      "dataset": "newsgroups",
+      "ratio_r": 0.3,
+      "n_docs": 300,
+      "sent_mean": 9.603333333333333,
+      "sent_median": 6.0,
+      "pct_docs_le1_sentence": 6.333333333333334,
+      "pct_docs_unprunable": 6.333333333333334,
+      "tokens_full_mean": 255.49333333333334,
+      "tokens_pruned_mean": 90.89,
+      "achievable_prune_ratio_pct": 64.42568625404445,
+      "paper_prune_ratio_pct": 35.2,
+      "paper_avg_len": 295,
+      "clusters_mean": 1.8066666666666666
+    },
+    {
+      "dataset": "amazon",
+      "ratio_r": 0.3,
+      "n_docs": 300,
+      "sent_mean": 5.156666666666666,
+      "sent_median": 5.0,
+      "pct_docs_le1_sentence": 8.333333333333332,
+      "pct_docs_unprunable": 8.333333333333332,
+      "tokens_full_mean": 107.77666666666667,
+      "tokens_pruned_mean": 44.36,
+      "achievable_prune_ratio_pct": 58.840812791884446,
+      "paper_prune_ratio_pct": 24.6,
+      "paper_avg_len": 187,
+      "clusters_mean": 1.39
+    }
+  ]
+}

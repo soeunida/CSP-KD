@@ -1,0 +1,94 @@
+{
+  "config": {
+    "dataset": "imdb",
+    "seed": 42,
+    "ratio": 0.3,
+    "bits": "4,3",
+    "encoder": "distilbert-base-uncased",
+    "student": "distilbert-base-uncased",
+    "teachers": "bert-base-uncased,roberta-base",
+    "scorer_epochs": 2,
+    "scorer_lr": 2e-05,
+    "scorer_bs": 4,
+    "epochs": 4,
+    "teacher_epochs": 1,
+    "teacher_pool_mult": 1,
+    "lr": 3e-05,
+    "bs": 16,
+    "max_len": 256,
+    "sent_len": 64,
+    "max_sent": 16,
+    "n_docs": 250,
+    "band_w": 1,
+    "tau": 0.05,
+    "confound_only": true,
+    "tag": "confound_r03",
+    "limit": 400,
+    "out": "results/decision_risk"
+  },
+  "E0_margin_confound": {
+    "margin_median": -0.014683753252029419,
+    "margin_negative_pct": 52.28426395939086,
+    "margin_undefined_pct": 1.5,
+    "spearman_n_sentences_vs_margin": -0.5409079531003506,
+    "spearman_len_cv_vs_margin": 0.0834848013963315,
+    "spearman_len_ratio_vs_margin": -0.10172234369347184,
+    "spearman_n_sentences_vs_len_cv": 0.1351184945862106,
+    "auroc_n_sentences_predicts_negative_margin": 0.7828960958479653,
+    "auroc_len_cv_predicts_negative_margin": 0.49865730221028715,
+    "flip_prediction_by_margin_sign": {
+      "w4": {
+        "flip_rate": 0.24,
+        "all": {
+          "n_sentences": 0.6404879385964912,
+          "len_cv": 0.34553179824561403,
+          "len_max_over_mean": 0.46326754385964913,
+          "margin_neg": 0.6750274122807017,
+          "susceptibility_sigma": 0.49246162280701755
+        },
+        "margin_positive": {
+          "n": 94,
+          "n_sentences": 0.6352683461117196,
+          "len_cv": 0.23986856516976998,
+          "len_max_over_mean": 0.37677984665936476,
+          "margin_neg": 0.8871851040525739,
+          "susceptibility_sigma": 0.5410733844468785
+        },
+        "margin_negative": {
+          "n": 103,
+          "n_sentences": 0.5057330057330057,
+          "len_cv": 0.3488943488943489,
+          "len_max_over_mean": 0.42956592956592954,
+          "margin_neg": 0.3820638820638821,
+          "susceptibility_sigma": 0.4664209664209664
+        }
+      },
+      "w3": {
+        "flip_rate": 0.495,
+        "all": {
+          "n_sentences": 0.7309230923092309,
+          "len_cv": 0.40524052405240524,
+          "len_max_over_mean": 0.5074507450745075,
+          "margin_neg": 0.759075907590759,
+          "susceptibility_sigma": 0.5193519351935193
+        },
+        "margin_positive": {
+          "n": 94,
+          "n_sentences": 0.7410714285714286,
+          "len_cv": 0.3235930735930736,
+          "len_max_over_mean": 0.4342532467532468,
+          "margin_neg": 0.7927489177489178,
+          "susceptibility_sigma": 0.4431818181818182
+        },
+        "margin_negative": {
+          "n": 103,
+          "n_sentences": 0.532350352112676,
+          "len_cv": 0.42649647887323944,
+          "len_max_over_mean": 0.4579665492957746,
+          "margin_neg": 0.539612676056338,
+          "susceptibility_sigma": 0.5625
+        }
+      }
+    }
+  }
+}

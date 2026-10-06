@@ -1,0 +1,20 @@
+{
+  "dataset": "newsgroups",
+  "model": "distilroberta-base",
+  "train_size": "paper",
+  "seed": 123,
+  "n_train": 3000,
+  "n_train_paper": 3000,
+  "n_test": 749,
+  "n_labels": 20,
+  "params_M": 82.1,
+  "epochs": 3,
+  "lr": 2e-05,
+  "bs": 16,
+  "max_len": 256,
+  "paper_claim": 81.7,
+  "delta_vs_paper": -17.88,
+  "runtime_s": 65.3,
+  "accuracy": 63.81842456608812,
+  "macro_f1": 59.61237071818142
+}

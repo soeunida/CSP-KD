@@ -1,0 +1,908 @@
+run_teacher_baseline.py|--dataset ag_news --model bert-base-uncased --seed 42 --train-size paper
+run_teacher_baseline.py|--dataset ag_news --model distilbert-base-uncased --seed 42 --train-size paper
+run_supervision_ablation.py|--dataset ag_news --seed 42
+run_retention_sweep.py|--dataset imdb --ratio 0.3 --seed 42
+run_teacher_baseline.py|--dataset ag_news --model roberta-base --seed 42 --train-size paper
+run_teacher_baseline.py|--dataset ag_news --model distilroberta-base --seed 42 --train-size paper
+run_supervision_ablation.py|--dataset amazon --seed 42
+run_retention_sweep.py|--dataset imdb --ratio 0.5 --seed 42
+run_teacher_baseline.py|--dataset amazon --model bert-base-uncased --seed 42 --train-size paper
+run_teacher_baseline.py|--dataset amazon --model distilbert-base-uncased --seed 42 --train-size paper
+run_supervision_ablation.py|--dataset imdb --seed 42
+run_retention_sweep.py|--dataset imdb --ratio 0.7 --seed 42
+run_teacher_baseline.py|--dataset amazon --model roberta-base --seed 42 --train-size paper
+run_teacher_baseline.py|--dataset amazon --model distilroberta-base --seed 42 --train-size paper
+run_supervision_ablation.py|--dataset newsgroups --seed 42
+run_retention_sweep.py|--dataset newsgroups --ratio 0.3 --seed 42
+run_teacher_baseline.py|--dataset imdb --model bert-base-uncased --seed 42 --train-size paper
+run_teacher_baseline.py|--dataset imdb --model distilbert-base-uncased --seed 42 --train-size paper
+run_supervision_ablation.py|--dataset mnli --seed 42
+run_retention_sweep.py|--dataset newsgroups --ratio 0.5 --seed 42
+run_teacher_baseline.py|--dataset imdb --model roberta-base --seed 42 --train-size paper
+run_teacher_baseline.py|--dataset imdb --model distilroberta-base --seed 42 --train-size paper
+run_supervision_ablation.py|--dataset mrpc --seed 42
+run_retention_sweep.py|--dataset newsgroups --ratio 0.7 --seed 42
+run_teacher_baseline.py|--dataset newsgroups --model bert-base-uncased --seed 42 --train-size paper
+run_teacher_baseline.py|--dataset newsgroups --model distilbert-base-uncased --seed 42 --train-size paper
+run_supervision_ablation.py|--dataset sst2 --seed 42
+run_retention_sweep.py|--dataset amazon --ratio 0.3 --seed 42
+run_teacher_baseline.py|--dataset newsgroups --model roberta-base --seed 42 --train-size paper
+run_teacher_baseline.py|--dataset newsgroups --model distilroberta-base --seed 42 --train-size paper
+run_supervision_ablation.py|--dataset ag_news --seed 123
+run_retention_sweep.py|--dataset amazon --ratio 0.5 --seed 42
+run_teacher_baseline.py|--dataset mnli --model bert-base-uncased --seed 42 --train-size paper
+run_teacher_baseline.py|--dataset mnli --model distilbert-base-uncased --seed 42 --train-size paper
+run_supervision_ablation.py|--dataset amazon --seed 123
+run_retention_sweep.py|--dataset amazon --ratio 0.7 --seed 42
+run_prunediff_ablation.py|--dataset imdb --ratio 0.5 --seed 42
+run_teacher_baseline.py|--dataset mnli --model roberta-base --seed 42 --train-size paper
+run_teacher_baseline.py|--dataset mnli --model distilroberta-base --seed 42 --train-size paper
+run_supervision_ablation.py|--dataset imdb --seed 123
+run_retention_sweep.py|--dataset imdb --ratio 0.3 --seed 123
+run_prunediff_ablation.py|--dataset newsgroups --ratio 0.5 --seed 42
+run_teacher_baseline.py|--dataset mrpc --model bert-base-uncased --seed 42 --train-size paper
+run_teacher_baseline.py|--dataset mrpc --model distilbert-base-uncased --seed 42 --train-size paper
+run_supervision_ablation.py|--dataset newsgroups --seed 123
+run_retention_sweep.py|--dataset imdb --ratio 0.5 --seed 123
+run_prunediff_ablation.py|--dataset amazon --ratio 0.5 --seed 42
+run_teacher_baseline.py|--dataset mrpc --model roberta-base --seed 42 --train-size paper
+run_teacher_baseline.py|--dataset mrpc --model distilroberta-base --seed 42 --train-size paper
+run_supervision_ablation.py|--dataset mnli --seed 123
+run_retention_sweep.py|--dataset imdb --ratio 0.7 --seed 123
+run_prunediff_ablation.py|--dataset imdb --ratio 0.5 --seed 123
+run_teacher_baseline.py|--dataset sst2 --model bert-base-uncased --seed 42 --train-size paper
+run_teacher_baseline.py|--dataset sst2 --model distilbert-base-uncased --seed 42 --train-size paper
+run_supervision_ablation.py|--dataset mrpc --seed 123
+run_retention_sweep.py|--dataset newsgroups --ratio 0.3 --seed 123
+run_prunediff_ablation.py|--dataset newsgroups --ratio 0.5 --seed 123
+run_teacher_baseline.py|--dataset sst2 --model roberta-base --seed 42 --train-size paper
+run_teacher_baseline.py|--dataset sst2 --model distilroberta-base --seed 42 --train-size paper
+run_supervision_ablation.py|--dataset sst2 --seed 123
+run_retention_sweep.py|--dataset newsgroups --ratio 0.5 --seed 123
+run_prunediff_ablation.py|--dataset amazon --ratio 0.5 --seed 123
+run_teacher_baseline.py|--dataset ag_news --model bert-base-uncased --seed 123 --train-size paper
+run_teacher_baseline.py|--dataset ag_news --model distilbert-base-uncased --seed 123 --train-size paper
+run_supervision_ablation.py|--dataset ag_news --seed 456
+run_retention_sweep.py|--dataset newsgroups --ratio 0.7 --seed 123
+run_prunediff_ablation.py|--dataset imdb --ratio 0.5 --seed 456
+run_teacher_baseline.py|--dataset ag_news --model roberta-base --seed 123 --train-size paper
+run_teacher_baseline.py|--dataset ag_news --model distilroberta-base --seed 123 --train-size paper
+run_supervision_ablation.py|--dataset amazon --seed 456
+run_retention_sweep.py|--dataset amazon --ratio 0.3 --seed 123
+run_prunediff_ablation.py|--dataset newsgroups --ratio 0.5 --seed 456
+run_teacher_baseline.py|--dataset amazon --model bert-base-uncased --seed 123 --train-size paper
+run_teacher_baseline.py|--dataset amazon --model distilbert-base-uncased --seed 123 --train-size paper
+run_supervision_ablation.py|--dataset imdb --seed 456
+run_retention_sweep.py|--dataset amazon --ratio 0.5 --seed 123
+run_prunediff_ablation.py|--dataset amazon --ratio 0.5 --seed 456
+run_teacher_baseline.py|--dataset amazon --model roberta-base --seed 123 --train-size paper
+run_teacher_baseline.py|--dataset amazon --model distilroberta-base --seed 123 --train-size paper
+run_supervision_ablation.py|--dataset newsgroups --seed 456
+run_retention_sweep.py|--dataset amazon --ratio 0.7 --seed 123
+run_prunediff_ablation.py|--dataset imdb --ratio 0.3 --seed 42
+run_teacher_baseline.py|--dataset imdb --model bert-base-uncased --seed 123 --train-size paper
+run_teacher_baseline.py|--dataset imdb --model distilbert-base-uncased --seed 123 --train-size paper
+run_supervision_ablation.py|--dataset mnli --seed 456
+run_retention_sweep.py|--dataset imdb --ratio 0.3 --seed 456
+run_prunediff_ablation.py|--dataset imdb --ratio 0.7 --seed 42
+run_teacher_baseline.py|--dataset imdb --model roberta-base --seed 123 --train-size paper
+run_teacher_baseline.py|--dataset imdb --model distilroberta-base --seed 123 --train-size paper
+run_supervision_ablation.py|--dataset mrpc --seed 456
+run_retention_sweep.py|--dataset imdb --ratio 0.5 --seed 456
+run_prunediff_ablation.py|--dataset newsgroups --ratio 0.3 --seed 42
+run_teacher_baseline.py|--dataset newsgroups --model bert-base-uncased --seed 123 --train-size paper
+run_teacher_baseline.py|--dataset newsgroups --model distilbert-base-uncased --seed 123 --train-size paper
+run_supervision_ablation.py|--dataset sst2 --seed 456
+run_retention_sweep.py|--dataset imdb --ratio 0.7 --seed 456
+run_prunediff_ablation.py|--dataset newsgroups --ratio 0.7 --seed 42
+run_teacher_baseline.py|--dataset newsgroups --model roberta-base --seed 123 --train-size paper
+run_teacher_baseline.py|--dataset newsgroups --model distilroberta-base --seed 123 --train-size paper
+run_retention_sweep.py|--dataset newsgroups --ratio 0.3 --seed 456
+run_teacher_baseline.py|--dataset mnli --model bert-base-uncased --seed 123 --train-size paper
+run_prunediff_ablation.py|--dataset amazon --ratio 0.3 --seed 42
+run_teacher_baseline.py|--dataset mnli --model distilbert-base-uncased --seed 123 --train-size paper
+run_retention_sweep.py|--dataset newsgroups --ratio 0.5 --seed 456
+run_teacher_baseline.py|--dataset mnli --model roberta-base --seed 123 --train-size paper
+run_teacher_baseline.py|--dataset mnli --model distilroberta-base --seed 123 --train-size paper
+run_prunediff_ablation.py|--dataset amazon --ratio 0.7 --seed 42
+run_retention_sweep.py|--dataset newsgroups --ratio 0.7 --seed 456
+run_teacher_baseline.py|--dataset mrpc --model bert-base-uncased --seed 123 --train-size paper
+run_teacher_baseline.py|--dataset mrpc --model distilbert-base-uncased --seed 123 --train-size paper
+run_retention_sweep.py|--dataset amazon --ratio 0.3 --seed 456
+run_prunediff_ablation.py|--dataset imdb --ratio 0.3 --seed 123
+run_teacher_baseline.py|--dataset mrpc --model roberta-base --seed 123 --train-size paper
+run_teacher_baseline.py|--dataset mrpc --model distilroberta-base --seed 123 --train-size paper
+run_retention_sweep.py|--dataset amazon --ratio 0.5 --seed 456
+run_teacher_baseline.py|--dataset sst2 --model bert-base-uncased --seed 123 --train-size paper
+run_prunediff_ablation.py|--dataset imdb --ratio 0.7 --seed 123
+run_teacher_baseline.py|--dataset sst2 --model distilbert-base-uncased --seed 123 --train-size paper
+run_retention_sweep.py|--dataset amazon --ratio 0.7 --seed 456
+run_teacher_baseline.py|--dataset sst2 --model roberta-base --seed 123 --train-size paper
+run_teacher_baseline.py|--dataset sst2 --model distilroberta-base --seed 123 --train-size paper
+run_prunediff_ablation.py|--dataset newsgroups --ratio 0.3 --seed 123
+run_teacher_baseline.py|--dataset ag_news --model bert-base-uncased --seed 456 --train-size paper
+run_teacher_baseline.py|--dataset ag_news --model distilbert-base-uncased --seed 456 --train-size paper
+run_teacher_baseline.py|--dataset ag_news --model roberta-base --seed 456 --train-size paper
+run_teacher_baseline.py|--dataset ag_news --model distilroberta-base --seed 456 --train-size paper
+run_prunediff_ablation.py|--dataset newsgroups --ratio 0.7 --seed 123
+run_teacher_baseline.py|--dataset amazon --model bert-base-uncased --seed 456 --train-size paper
+run_teacher_baseline.py|--dataset amazon --model distilbert-base-uncased --seed 456 --train-size paper
+run_teacher_baseline.py|--dataset amazon --model roberta-base --seed 456 --train-size paper
+run_teacher_baseline.py|--dataset amazon --model distilroberta-base --seed 456 --train-size paper
+run_prunediff_ablation.py|--dataset amazon --ratio 0.3 --seed 123
+run_teacher_baseline.py|--dataset imdb --model bert-base-uncased --seed 456 --train-size paper
+run_teacher_baseline.py|--dataset imdb --model distilbert-base-uncased --seed 456 --train-size paper
+run_teacher_baseline.py|--dataset imdb --model roberta-base --seed 456 --train-size paper
+run_teacher_baseline.py|--dataset imdb --model distilroberta-base --seed 456 --train-size paper
+run_prunediff_ablation.py|--dataset amazon --ratio 0.7 --seed 123
+run_harsh_mechanism.py|--dataset imdb --seed 123
+run_harsh_mechanism.py|--dataset newsgroups --seed 123
+run_harsh_mechanism.py|--dataset amazon --seed 123
+run_harsh_mechanism.py|--dataset imdb --seed 456
+run_harsh_mechanism.py|--dataset newsgroups --seed 456
+run_harsh_mechanism.py|--dataset amazon --seed 456
+run_teacher_baseline.py|--dataset newsgroups --model bert-base-uncased --seed 456 --train-size paper
+run_teacher_baseline.py|--dataset newsgroups --model distilbert-base-uncased --seed 456 --train-size paper
+run_teacher_baseline.py|--dataset newsgroups --model roberta-base --seed 456 --train-size paper
+run_teacher_baseline.py|--dataset newsgroups --model distilroberta-base --seed 456 --train-size paper
+run_prunediff_ablation.py|--dataset imdb --ratio 0.3 --seed 456
+run_teacher_baseline.py|--dataset mnli --model bert-base-uncased --seed 456 --train-size paper
+run_teacher_baseline.py|--dataset mnli --model distilbert-base-uncased --seed 456 --train-size paper
+run_teacher_baseline.py|--dataset mnli --model roberta-base --seed 456 --train-size paper
+run_teacher_baseline.py|--dataset mnli --model distilroberta-base --seed 456 --train-size paper
+run_prunediff_ablation.py|--dataset imdb --ratio 0.7 --seed 456
+run_teacher_baseline.py|--dataset mrpc --model bert-base-uncased --seed 456 --train-size paper
+run_teacher_baseline.py|--dataset mrpc --model distilbert-base-uncased --seed 456 --train-size paper
+run_teacher_baseline.py|--dataset mrpc --model roberta-base --seed 456 --train-size paper
+run_teacher_baseline.py|--dataset mrpc --model distilroberta-base --seed 456 --train-size paper
+run_prunediff_ablation.py|--dataset newsgroups --ratio 0.3 --seed 456
+run_teacher_baseline.py|--dataset sst2 --model bert-base-uncased --seed 456 --train-size paper
+run_teacher_baseline.py|--dataset sst2 --model distilbert-base-uncased --seed 456 --train-size paper
+run_teacher_baseline.py|--dataset sst2 --model roberta-base --seed 456 --train-size paper
+run_teacher_baseline.py|--dataset sst2 --model distilroberta-base --seed 456 --train-size paper
+run_prunediff_ablation.py|--dataset newsgroups --ratio 0.7 --seed 456
+run_teacher_baseline.py|--dataset ag_news --model bert-base-uncased --seed 42 --train-size full
+run_teacher_baseline.py|--dataset ag_news --model distilbert-base-uncased --seed 42 --train-size full
+run_teacher_baseline.py|--dataset amazon --model bert-base-uncased --seed 42 --train-size full
+run_teacher_baseline.py|--dataset amazon --model distilbert-base-uncased --seed 42 --train-size full
+run_prunediff_ablation.py|--dataset amazon --ratio 0.3 --seed 456
+run_teacher_baseline.py|--dataset imdb --model bert-base-uncased --seed 42 --train-size full
+run_teacher_baseline.py|--dataset imdb --model distilbert-base-uncased --seed 42 --train-size full
+run_teacher_baseline.py|--dataset newsgroups --model bert-base-uncased --seed 42 --train-size full
+run_teacher_baseline.py|--dataset newsgroups --model distilbert-base-uncased --seed 42 --train-size full
+run_prunediff_ablation.py|--dataset amazon --ratio 0.7 --seed 456
+run_teacher_baseline.py|--dataset mnli --model bert-base-uncased --seed 42 --train-size full
+run_teacher_baseline.py|--dataset mnli --model distilbert-base-uncased --seed 42 --train-size full
+run_teacher_baseline.py|--dataset mrpc --model bert-base-uncased --seed 42 --train-size full
+run_teacher_baseline.py|--dataset mrpc --model distilbert-base-uncased --seed 42 --train-size full
+run_teacher_baseline.py|--dataset sst2 --model bert-base-uncased --seed 42 --train-size full
+run_teacher_baseline.py|--dataset sst2 --model distilbert-base-uncased --seed 42 --train-size full
+run_retention_sweep.py|--dataset imdb --ratio 0.9 --seed 42
+run_retention_sweep.py|--dataset newsgroups --ratio 0.9 --seed 42
+run_retention_sweep.py|--dataset amazon --ratio 0.9 --seed 42
+run_retention_sweep.py|--dataset imdb --ratio 0.9 --seed 123
+run_retention_sweep.py|--dataset newsgroups --ratio 0.9 --seed 123
+run_quant_selection.py|--dataset imdb --ratio 0.5 --seed 42 --where all --bits 8,4,3
+run_quant_selection.py|--dataset imdb --ratio 0.7 --seed 42 --where all --bits 8,4,3
+run_quant_selection.py|--dataset amazon --ratio 0.5 --seed 42 --where all --bits 8,4,3
+run_quant_selection.py|--dataset amazon --ratio 0.7 --seed 42 --where all --bits 8,4,3
+run_quant_selection.py|--dataset newsgroups --ratio 0.5 --seed 42 --where all --bits 8,4,3
+run_quant_selection.py|--dataset newsgroups --ratio 0.7 --seed 42 --where all --bits 8,4,3
+run_quant_selection.py|--dataset imdb --ratio 0.5 --seed 123 --where all --bits 8,4,3
+run_quant_selection.py|--dataset imdb --ratio 0.7 --seed 123 --where all --bits 8,4,3
+run_quant_selection.py|--dataset amazon --ratio 0.5 --seed 123 --where all --bits 8,4,3
+run_embed_cost.py|--dataset imdb --ratio 0.5 --seed 42
+run_embed_cost.py|--dataset amazon --ratio 0.5 --seed 42
+run_embed_cost.py|--dataset newsgroups --ratio 0.5 --seed 42
+run_embed_cost.py|--dataset imdb --ratio 0.5 --seed 123
+run_embed_cost.py|--dataset amazon --ratio 0.5 --seed 123
+run_embed_cost.py|--dataset newsgroups --ratio 0.5 --seed 123
+run_embed_cost.py|--dataset imdb --ratio 0.5 --seed 456
+run_embed_cost.py|--dataset amazon --ratio 0.5 --seed 456
+run_embed_cost.py|--dataset newsgroups --ratio 0.5 --seed 456
+run_embed_cost.py|--dataset imdb --ratio 0.5 --seed 42 --train-students --encoders distilbert,minilm6,bert_tiny --sent-lens 128,32 --cross-batches 256 --quant-bits 0
+run_embed_cost.py|--dataset imdb --ratio 0.5 --seed 123 --train-students --encoders distilbert,minilm6,bert_tiny --sent-lens 128,32 --cross-batches 256 --quant-bits 0
+run_embed_cost.py|--dataset imdb --ratio 0.5 --seed 456 --train-students --encoders distilbert,minilm6,bert_tiny --sent-lens 128,32 --cross-batches 256 --quant-bits 0
+run_quant_selection.py|--dataset amazon --ratio 0.7 --seed 123 --where all --bits 8,4,3
+run_quant_selection.py|--dataset newsgroups --ratio 0.5 --seed 123 --where all --bits 8,4,3
+run_quant_selection.py|--dataset newsgroups --ratio 0.7 --seed 123 --where all --bits 8,4,3
+run_quant_selection.py|--dataset imdb --ratio 0.5 --seed 456 --where all --bits 8,4,3
+run_quant_selection.py|--dataset imdb --ratio 0.7 --seed 456 --where all --bits 8,4,3
+run_quant_selection.py|--dataset amazon --ratio 0.5 --seed 456 --where all --bits 8,4,3
+run_quant_selection.py|--dataset amazon --ratio 0.7 --seed 456 --where all --bits 8,4,3
+run_quant_selection.py|--dataset newsgroups --ratio 0.5 --seed 456 --where all --bits 8,4,3
+run_quant_selection.py|--dataset newsgroups --ratio 0.7 --seed 456 --where all --bits 8,4,3
+run_quant_selection.py|--dataset imdb --ratio 0.5 --seed 42 --where encoder --bits 8,6,4,3,2
+run_quant_stable_encoder.py|--dataset imdb --ratio 0.5 --seed 42 --margin-gamma 0.1 --arms w8_noloss,w4_noloss,w4_rank
+run_quant_stable_encoder.py|--dataset imdb --ratio 0.5 --seed 42 --margin-gamma 0.25 --arms w8_noloss,w4_noloss,w4_rank
+run_quant_stable_encoder.py|--dataset imdb --ratio 0.5 --seed 42 --margin-gamma 0.5 --arms w8_noloss,w4_noloss,w4_rank
+run_quant_selection.py|--dataset amazon --ratio 0.5 --seed 42 --where encoder --bits 8,6,4,3,2
+run_quant_stable_encoder.py|--dataset amazon --ratio 0.5 --seed 42 --margin-gamma 0.1 --arms w8_noloss,w4_noloss,w4_rank
+run_quant_stable_encoder.py|--dataset amazon --ratio 0.5 --seed 42 --margin-gamma 0.25 --arms w8_noloss,w4_noloss,w4_rank
+run_quant_stable_encoder.py|--dataset amazon --ratio 0.5 --seed 42 --margin-gamma 0.5 --arms w8_noloss,w4_noloss,w4_rank
+run_quant_selection.py|--dataset newsgroups --ratio 0.5 --seed 42 --where encoder --bits 8,6,4,3,2
+run_quant_stable_encoder.py|--dataset newsgroups --ratio 0.5 --seed 42 --margin-gamma 0.1 --arms w8_noloss,w4_noloss,w4_rank
+run_quant_stable_encoder.py|--dataset newsgroups --ratio 0.5 --seed 42 --margin-gamma 0.25 --arms w8_noloss,w4_noloss,w4_rank
+run_quant_stable_encoder.py|--dataset newsgroups --ratio 0.5 --seed 42 --margin-gamma 0.5 --arms w8_noloss,w4_noloss,w4_rank
+run_quant_selection.py|--dataset imdb --ratio 0.5 --seed 123 --where encoder --bits 8,6,4,3,2
+run_quant_stable_encoder.py|--dataset imdb --ratio 0.5 --seed 123 --margin-gamma 0.1 --arms w8_noloss,w4_noloss,w4_rank
+run_quant_stable_encoder.py|--dataset imdb --ratio 0.5 --seed 123 --margin-gamma 0.25 --arms w8_noloss,w4_noloss,w4_rank
+run_quant_stable_encoder.py|--dataset imdb --ratio 0.5 --seed 123 --margin-gamma 0.5 --arms w8_noloss,w4_noloss,w4_rank
+run_quant_selection.py|--dataset amazon --ratio 0.5 --seed 123 --where encoder --bits 8,6,4,3,2
+run_quant_stable_encoder.py|--dataset amazon --ratio 0.5 --seed 123 --margin-gamma 0.1 --arms w8_noloss,w4_noloss,w4_rank
+run_quant_stable_encoder.py|--dataset amazon --ratio 0.5 --seed 123 --margin-gamma 0.25 --arms w8_noloss,w4_noloss,w4_rank
+run_quant_stable_encoder.py|--dataset amazon --ratio 0.5 --seed 123 --margin-gamma 0.5 --arms w8_noloss,w4_noloss,w4_rank
+run_quant_selection.py|--dataset newsgroups --ratio 0.5 --seed 123 --where encoder --bits 8,6,4,3,2
+run_quant_stable_encoder.py|--dataset newsgroups --ratio 0.5 --seed 123 --margin-gamma 0.1 --arms w8_noloss,w4_noloss,w4_rank
+run_quant_stable_encoder.py|--dataset newsgroups --ratio 0.5 --seed 123 --margin-gamma 0.25 --arms w8_noloss,w4_noloss,w4_rank
+run_quant_stable_encoder.py|--dataset newsgroups --ratio 0.5 --seed 123 --margin-gamma 0.5 --arms w8_noloss,w4_noloss,w4_rank
+run_quant_selection.py|--dataset imdb --ratio 0.5 --seed 456 --where encoder --bits 8,6,4,3,2
+run_quant_stable_encoder.py|--dataset imdb --ratio 0.5 --seed 456 --margin-gamma 0.1 --arms w8_noloss,w4_noloss,w4_rank
+run_quant_stable_encoder.py|--dataset imdb --ratio 0.5 --seed 456 --margin-gamma 0.25 --arms w8_noloss,w4_noloss,w4_rank
+run_quant_stable_encoder.py|--dataset imdb --ratio 0.5 --seed 456 --margin-gamma 0.5 --arms w8_noloss,w4_noloss,w4_rank
+run_quant_selection.py|--dataset amazon --ratio 0.5 --seed 456 --where encoder --bits 8,6,4,3,2
+run_quant_stable_encoder.py|--dataset amazon --ratio 0.5 --seed 456 --margin-gamma 0.1 --arms w8_noloss,w4_noloss,w4_rank
+run_quant_stable_encoder.py|--dataset amazon --ratio 0.5 --seed 456 --margin-gamma 0.25 --arms w8_noloss,w4_noloss,w4_rank
+run_quant_stable_encoder.py|--dataset amazon --ratio 0.5 --seed 456 --margin-gamma 0.5 --arms w8_noloss,w4_noloss,w4_rank
+run_quant_selection.py|--dataset newsgroups --ratio 0.5 --seed 456 --where encoder --bits 8,6,4,3,2
+run_quant_stable_encoder.py|--dataset newsgroups --ratio 0.5 --seed 456 --margin-gamma 0.1 --arms w8_noloss,w4_noloss,w4_rank
+run_quant_stable_encoder.py|--dataset newsgroups --ratio 0.5 --seed 456 --margin-gamma 0.25 --arms w8_noloss,w4_noloss,w4_rank
+run_quant_stable_encoder.py|--dataset newsgroups --ratio 0.5 --seed 456 --margin-gamma 0.5 --arms w8_noloss,w4_noloss,w4_rank
+run_quant_stable_encoder.py|--dataset imdb --ratio 0.5 --seed 42 --margin-gamma 0.25 --arms fp_ref,w8_noloss,w4_noloss,w4_mse,w4_rank,w4_listwise,w4_rank_adv
+run_quant_stable_encoder.py|--dataset imdb --ratio 0.5 --seed 123 --margin-gamma 0.25 --arms fp_ref,w8_noloss,w4_noloss,w4_mse,w4_rank,w4_listwise,w4_rank_adv
+run_quant_stable_encoder.py|--dataset imdb --ratio 0.5 --seed 456 --margin-gamma 0.25 --arms fp_ref,w8_noloss,w4_noloss,w4_mse,w4_rank,w4_listwise,w4_rank_adv
+run_retention_sweep.py|--dataset amazon --ratio 0.9 --seed 123
+run_retention_sweep.py|--dataset imdb --ratio 0.9 --seed 456
+run_retention_sweep.py|--dataset newsgroups --ratio 0.9 --seed 456
+run_retention_sweep.py|--dataset amazon --ratio 0.9 --seed 456
+run_supervision_ablation.py|--dataset ag_news --seed 42 --teachers bert-base-uncased,distilbert-base-uncased
+run_supervision_ablation.py|--dataset ag_news --seed 42 --teachers bert-base-uncased,roberta-base,distilroberta-base
+run_supervision_ablation.py|--dataset amazon --seed 42 --teachers bert-base-uncased,distilbert-base-uncased
+run_supervision_ablation.py|--dataset amazon --seed 42 --teachers bert-base-uncased,roberta-base,distilroberta-base
+run_supervision_ablation.py|--dataset imdb --seed 42 --teachers bert-base-uncased,distilbert-base-uncased
+run_supervision_ablation.py|--dataset imdb --seed 42 --teachers bert-base-uncased,roberta-base,distilroberta-base
+run_supervision_ablation.py|--dataset newsgroups --seed 42 --teachers bert-base-uncased,distilbert-base-uncased
+run_supervision_ablation.py|--dataset newsgroups --seed 42 --teachers bert-base-uncased,roberta-base,distilroberta-base
+run_supervision_ablation.py|--dataset mnli --seed 42 --teachers bert-base-uncased,distilbert-base-uncased
+run_supervision_ablation.py|--dataset mnli --seed 42 --teachers bert-base-uncased,roberta-base,distilroberta-base
+run_supervision_ablation.py|--dataset mrpc --seed 42 --teachers bert-base-uncased,distilbert-base-uncased
+run_supervision_ablation.py|--dataset mrpc --seed 42 --teachers bert-base-uncased,roberta-base,distilroberta-base
+run_supervision_ablation.py|--dataset sst2 --seed 42 --teachers bert-base-uncased,distilbert-base-uncased
+run_supervision_ablation.py|--dataset sst2 --seed 42 --teachers bert-base-uncased,roberta-base,distilroberta-base
+run_supervision_ablation.py|--dataset ag_news --seed 123 --teachers bert-base-uncased,distilbert-base-uncased
+run_supervision_ablation.py|--dataset ag_news --seed 123 --teachers bert-base-uncased,roberta-base,distilroberta-base
+run_supervision_ablation.py|--dataset amazon --seed 123 --teachers bert-base-uncased,distilbert-base-uncased
+run_supervision_ablation.py|--dataset amazon --seed 123 --teachers bert-base-uncased,roberta-base,distilroberta-base
+run_supervision_ablation.py|--dataset imdb --seed 123 --teachers bert-base-uncased,distilbert-base-uncased
+run_supervision_ablation.py|--dataset imdb --seed 123 --teachers bert-base-uncased,roberta-base,distilroberta-base
+run_set_distill.py|--dataset imdb --ratio 0.5 --seed 123 --methods none,lead,csp,evidence_topk,mmr --outdir results/parallel/e8_mmr_sweep
+run_set_distill.py|--dataset imdb --ratio 0.7 --seed 123 --methods none,lead,csp,evidence_topk,mmr --outdir results/parallel/e8_mmr_sweep
+run_set_distill.py|--dataset amazon --ratio 0.5 --seed 123 --methods none,lead,csp,evidence_topk,mmr --outdir results/parallel/e8_mmr_sweep
+run_set_distill.py|--dataset amazon --ratio 0.7 --seed 123 --methods none,lead,csp,evidence_topk,mmr --outdir results/parallel/e8_mmr_sweep
+run_set_distill.py|--dataset newsgroups --ratio 0.5 --seed 123 --methods none,lead,csp,evidence_topk,mmr --outdir results/parallel/e8_mmr_sweep
+run_set_distill.py|--dataset newsgroups --ratio 0.7 --seed 123 --methods none,lead,csp,evidence_topk,mmr --outdir results/parallel/e8_mmr_sweep
+run_set_distill.py|--dataset imdb --ratio 0.5 --seed 456 --methods none,lead,csp,evidence_topk,mmr --outdir results/parallel/e8_mmr_sweep
+run_set_distill.py|--dataset imdb --ratio 0.7 --seed 456 --methods none,lead,csp,evidence_topk,mmr --outdir results/parallel/e8_mmr_sweep
+run_set_distill.py|--dataset amazon --ratio 0.5 --seed 456 --methods none,lead,csp,evidence_topk,mmr --outdir results/parallel/e8_mmr_sweep
+run_set_distill.py|--dataset amazon --ratio 0.7 --seed 456 --methods none,lead,csp,evidence_topk,mmr --outdir results/parallel/e8_mmr_sweep
+run_set_distill.py|--dataset newsgroups --ratio 0.5 --seed 456 --methods none,lead,csp,evidence_topk,mmr --outdir results/parallel/e8_mmr_sweep
+run_set_distill.py|--dataset newsgroups --ratio 0.7 --seed 456 --methods none,lead,csp,evidence_topk,mmr --outdir results/parallel/e8_mmr_sweep
+run_set_distill.py|--dataset newsgroups --ratio 0.7 --seed 42 --methods none,lead,csp,evidence_topk,mmr --outdir results/parallel/e8_mmr_sweep
+run_supervision_ablation.py|--dataset newsgroups --seed 123 --teachers bert-base-uncased,distilbert-base-uncased
+run_supervision_ablation.py|--dataset newsgroups --seed 123 --teachers bert-base-uncased,roberta-base,distilroberta-base
+run_supervision_ablation.py|--dataset mnli --seed 123 --teachers bert-base-uncased,distilbert-base-uncased
+run_supervision_ablation.py|--dataset mnli --seed 123 --teachers bert-base-uncased,roberta-base,distilroberta-base
+run_supervision_ablation.py|--dataset mrpc --seed 123 --teachers bert-base-uncased,distilbert-base-uncased
+run_supervision_ablation.py|--dataset mrpc --seed 123 --teachers bert-base-uncased,roberta-base,distilroberta-base
+run_supervision_ablation.py|--dataset sst2 --seed 123 --teachers bert-base-uncased,distilbert-base-uncased
+run_supervision_ablation.py|--dataset sst2 --seed 123 --teachers bert-base-uncased,roberta-base,distilroberta-base
+run_supervision_ablation.py|--dataset ag_news --seed 456 --teachers bert-base-uncased,distilbert-base-uncased
+run_qacd.py|--dataset imdb --seed 42 --encoder bert-base-uncased --out results/parallel/e15_qacd_encoder
+run_qacd.py|--dataset imdb --seed 42 --encoder roberta-base --out results/parallel/e15_qacd_encoder
+run_qacd.py|--dataset imdb --seed 42 --encoder google/bert_uncased_L-4_H-512_A-8 --out results/parallel/e15_qacd_encoder
+run_qacd.py|--dataset imdb --seed 123 --encoder bert-base-uncased --out results/parallel/e15_qacd_encoder
+run_qacd.py|--dataset imdb --seed 123 --encoder roberta-base --out results/parallel/e15_qacd_encoder
+run_qacd.py|--dataset imdb --seed 123 --encoder google/bert_uncased_L-4_H-512_A-8 --out results/parallel/e15_qacd_encoder
+run_repro_floor.py|--dataset imdb --ratio 0.5 --seed 42 --repeats 8
+run_repro_floor.py|--dataset amazon --ratio 0.5 --seed 42 --repeats 8
+run_repro_floor.py|--dataset newsgroups --ratio 0.5 --seed 42 --repeats 8
+run_repr_axis.py|--dataset imdb --seed 123
+run_repr_axis.py|--dataset newsgroups --seed 123
+run_repr_axis.py|--dataset amazon --seed 123
+run_repr_axis.py|--dataset imdb --seed 456
+run_repr_axis.py|--dataset newsgroups --seed 456
+run_repr_axis.py|--dataset amazon --seed 456
+run_qacd.py|--dataset imdb --seed 456 --encoder bert-base-uncased --out results/parallel/e15_qacd_encoder
+run_qacd.py|--dataset imdb --seed 456 --encoder roberta-base --out results/parallel/e15_qacd_encoder
+run_repro_floor.py|--dataset newsgroups --ratio 0.3 --bits 4 --seed 42 --repeats 8 --outdir results/parallel/e27_transition_floor
+run_repro_floor.py|--dataset amazon --ratio 0.3 --bits 3 --seed 42 --repeats 8 --outdir results/parallel/e27_transition_floor
+run_repro_floor.py|--dataset imdb --ratio 0.5 --bits 4 --seed 42 --repeats 8 --outdir results/parallel/e27_transition_floor
+run_repro_floor.py|--dataset newsgroups --ratio 0.5 --bits 3 --seed 42 --repeats 8 --outdir results/parallel/e27_transition_floor
+run_pipeline_headtohead.py|--dataset imdb --seed 123
+run_pipeline_headtohead.py|--dataset newsgroups --seed 123
+run_pipeline_headtohead.py|--dataset amazon --seed 123
+run_pipeline_headtohead.py|--dataset imdb --seed 456
+run_pipeline_headtohead.py|--dataset newsgroups --seed 456
+run_pipeline_headtohead.py|--dataset amazon --seed 456
+run_qacd.py|--dataset imdb --seed 456 --encoder google/bert_uncased_L-4_H-512_A-8 --out results/parallel/e15_qacd_encoder
+run_qacd.py|--dataset amazon --seed 42 --encoder bert-base-uncased --out results/parallel/e15_qacd_encoder
+run_qacd.py|--dataset newsgroups --seed 42 --encoder bert-base-uncased --out results/parallel/e15_qacd_encoder
+run_qacd.py|--dataset amazon --seed 123 --encoder bert-base-uncased --out results/parallel/e15_qacd_encoder
+run_selector_tight.py|--dataset newsgroups --seed 123
+run_selector_tight.py|--dataset imdb --seed 123
+run_selector_tight.py|--dataset amazon --seed 123
+run_selector_tight.py|--dataset newsgroups --seed 456
+run_selector_tight.py|--dataset imdb --seed 456
+run_selector_tight.py|--dataset amazon --seed 456
+run_repro_floor.py|--dataset amazon --ratio 0.5 --bits 4 --seed 42 --repeats 8 --outdir results/parallel/e27_transition_floor
+run_repro_floor.py|--dataset newsgroups --ratio 0.5 --bits 4 --seed 42 --repeats 8 --outdir results/parallel/e27_transition_floor
+run_subset_invariant.py|--dataset imdb --ratio 0.5 --seed 42
+run_subset_invariant.py|--dataset amazon --ratio 0.5 --seed 42
+run_subset_invariant.py|--dataset newsgroups --ratio 0.5 --seed 42
+run_subset_invariant.py|--dataset imdb --ratio 0.5 --seed 123
+run_subset_invariant.py|--dataset amazon --ratio 0.5 --seed 123
+run_subset_invariant.py|--dataset newsgroups --ratio 0.5 --seed 123
+run_quant_stable_encoder.py|--dataset imdb --ratio 0.3 --bits 4 --seed 42 --arms fp_ref,w8_noloss,w4_noloss
+run_quant_stable_encoder.py|--dataset imdb --ratio 0.3 --bits 3 --seed 42 --arms fp_ref,w8_noloss,w4_noloss
+run_quant_stable_encoder.py|--dataset newsgroups --ratio 0.5 --bits 3 --seed 42 --arms fp_ref,w8_noloss,w4_noloss
+run_quant_stable_encoder.py|--dataset newsgroups --ratio 0.3 --bits 4 --seed 42 --arms fp_ref,w8_noloss,w4_noloss
+run_quant_stable_encoder.py|--dataset amazon --ratio 0.3 --bits 4 --seed 42 --arms fp_ref,w8_noloss,w4_noloss
+run_quant_stable_encoder.py|--dataset imdb --ratio 0.5 --bits 3 --seed 42 --arms fp_ref,w8_noloss,w4_noloss
+run_quant_stable_encoder.py|--dataset imdb --ratio 0.3 --bits 4 --seed 123 --arms fp_ref,w8_noloss,w4_noloss
+run_quant_stable_encoder.py|--dataset imdb --ratio 0.3 --bits 3 --seed 123 --arms fp_ref,w8_noloss,w4_noloss
+run_quant_stable_encoder.py|--dataset newsgroups --ratio 0.5 --bits 3 --seed 123 --arms fp_ref,w8_noloss,w4_noloss
+run_quant_stable_encoder.py|--dataset newsgroups --ratio 0.3 --bits 4 --seed 123 --arms fp_ref,w8_noloss,w4_noloss
+run_quant_stable_encoder.py|--dataset amazon --ratio 0.3 --bits 4 --seed 123 --arms fp_ref,w8_noloss,w4_noloss
+run_quant_stable_encoder.py|--dataset imdb --ratio 0.5 --bits 3 --seed 123 --arms fp_ref,w8_noloss,w4_noloss
+run_quant_stable_encoder.py|--dataset imdb --ratio 0.3 --bits 4 --seed 456 --arms fp_ref,w8_noloss,w4_noloss
+run_quant_stable_encoder.py|--dataset imdb --ratio 0.3 --bits 3 --seed 456 --arms fp_ref,w8_noloss,w4_noloss
+run_quant_stable_encoder.py|--dataset newsgroups --ratio 0.5 --bits 3 --seed 456 --arms fp_ref,w8_noloss,w4_noloss
+run_quant_stable_encoder.py|--dataset newsgroups --ratio 0.3 --bits 4 --seed 456 --arms fp_ref,w8_noloss,w4_noloss
+run_quant_stable_encoder.py|--dataset amazon --ratio 0.3 --bits 4 --seed 456 --arms fp_ref,w8_noloss,w4_noloss
+run_quant_stable_encoder.py|--dataset imdb --ratio 0.5 --bits 3 --seed 456 --arms fp_ref,w8_noloss,w4_noloss
+run_subset_invariant.py|--dataset imdb --ratio 0.5 --seed 456
+run_subset_invariant.py|--dataset amazon --ratio 0.5 --seed 456
+run_subset_invariant.py|--dataset newsgroups --ratio 0.5 --seed 456
+run_subset_invariant.py|--dataset imdb --ratio 0.5 --seed 42 --sigma 0.15
+run_subset_invariant.py|--dataset imdb --ratio 0.5 --seed 42 --sigma 0.6
+run_subset_invariant.py|--dataset imdb --ratio 0.5 --seed 123 --sigma 0.15
+run_subset_invariant.py|--dataset imdb --ratio 0.5 --seed 123 --sigma 0.6
+run_qacd.py|--dataset newsgroups --seed 123 --encoder bert-base-uncased --out results/parallel/e15_qacd_encoder
+run_supervision_ablation.py|--dataset ag_news --seed 456 --teachers bert-base-uncased,roberta-base,distilroberta-base
+run_supervision_ablation.py|--dataset amazon --seed 456 --teachers bert-base-uncased,distilbert-base-uncased
+run_supervision_ablation.py|--dataset amazon --seed 456 --teachers bert-base-uncased,roberta-base,distilroberta-base
+run_supervision_ablation.py|--dataset imdb --seed 456 --teachers bert-base-uncased,distilbert-base-uncased
+run_supervision_ablation.py|--dataset imdb --seed 456 --teachers bert-base-uncased,roberta-base,distilroberta-base
+run_supervision_ablation.py|--dataset newsgroups --seed 456 --teachers bert-base-uncased,distilbert-base-uncased
+run_supervision_ablation.py|--dataset newsgroups --seed 456 --teachers bert-base-uncased,roberta-base,distilroberta-base
+run_supervision_ablation.py|--dataset mnli --seed 456 --teachers bert-base-uncased,distilbert-base-uncased
+run_supervision_ablation.py|--dataset mnli --seed 456 --teachers bert-base-uncased,roberta-base,distilroberta-base
+run_supervision_ablation.py|--dataset mrpc --seed 456 --teachers bert-base-uncased,distilbert-base-uncased
+run_supervision_ablation.py|--dataset mrpc --seed 456 --teachers bert-base-uncased,roberta-base,distilroberta-base
+run_supervision_ablation.py|--dataset sst2 --seed 456 --teachers bert-base-uncased,distilbert-base-uncased
+run_supervision_ablation.py|--dataset sst2 --seed 456 --teachers bert-base-uncased,roberta-base,distilroberta-base
+run_supervision_ablation.py|--dataset ag_news --seed 42 --tau 1.0
+run_supervision_ablation.py|--dataset ag_news --seed 42 --tau 4.0
+run_supervision_ablation.py|--dataset amazon --seed 42 --tau 1.0
+run_supervision_ablation.py|--dataset amazon --seed 42 --tau 4.0
+run_supervision_ablation.py|--dataset imdb --seed 42 --tau 1.0
+run_supervision_ablation.py|--dataset imdb --seed 42 --tau 4.0
+run_supervision_ablation.py|--dataset newsgroups --seed 42 --tau 1.0
+run_supervision_ablation.py|--dataset newsgroups --seed 42 --tau 4.0
+run_supervision_ablation.py|--dataset mnli --seed 42 --tau 1.0
+run_supervision_ablation.py|--dataset mnli --seed 42 --tau 4.0
+run_supervision_ablation.py|--dataset mrpc --seed 42 --tau 1.0
+run_supervision_ablation.py|--dataset mrpc --seed 42 --tau 4.0
+run_supervision_ablation.py|--dataset sst2 --seed 42 --tau 1.0
+run_supervision_ablation.py|--dataset sst2 --seed 42 --tau 4.0
+run_supervision_ablation.py|--dataset ag_news --seed 42 --student google/bert_uncased_L-4_H-512_A-8
+run_supervision_ablation.py|--dataset amazon --seed 42 --student google/bert_uncased_L-4_H-512_A-8
+run_supervision_ablation.py|--dataset imdb --seed 42 --student google/bert_uncased_L-4_H-512_A-8
+run_supervision_ablation.py|--dataset newsgroups --seed 42 --student google/bert_uncased_L-4_H-512_A-8
+run_supervision_ablation.py|--dataset mnli --seed 42 --student google/bert_uncased_L-4_H-512_A-8
+run_supervision_ablation.py|--dataset mrpc --seed 42 --student google/bert_uncased_L-4_H-512_A-8
+run_supervision_ablation.py|--dataset sst2 --seed 42 --student google/bert_uncased_L-4_H-512_A-8
+run_supervision_ablation.py|--dataset ag_news --seed 123 --student google/bert_uncased_L-4_H-512_A-8
+run_supervision_ablation.py|--dataset amazon --seed 123 --student google/bert_uncased_L-4_H-512_A-8
+run_supervision_ablation.py|--dataset imdb --seed 123 --student google/bert_uncased_L-4_H-512_A-8
+run_supervision_ablation.py|--dataset newsgroups --seed 123 --student google/bert_uncased_L-4_H-512_A-8
+run_supervision_ablation.py|--dataset mnli --seed 123 --student google/bert_uncased_L-4_H-512_A-8
+run_supervision_ablation.py|--dataset mrpc --seed 123 --student google/bert_uncased_L-4_H-512_A-8
+run_supervision_ablation.py|--dataset sst2 --seed 123 --student google/bert_uncased_L-4_H-512_A-8
+run_selection_quality.py|--dataset imdb --ratio 0.5 --seed 42
+run_selection_quality.py|--dataset imdb --ratio 0.7 --seed 42
+run_selection_quality.py|--dataset amazon --ratio 0.5 --seed 42
+run_selection_quality.py|--dataset amazon --ratio 0.7 --seed 42
+run_selection_quality.py|--dataset newsgroups --ratio 0.5 --seed 42
+run_selection_quality.py|--dataset newsgroups --ratio 0.7 --seed 42
+run_selection_quality.py|--dataset imdb --ratio 0.5 --seed 123
+run_selection_quality.py|--dataset imdb --ratio 0.7 --seed 123
+run_set_distill.py|--dataset imdb --ratio 0.5 --seed 42
+run_set_distill.py|--dataset imdb --ratio 0.7 --seed 42
+run_set_distill.py|--dataset amazon --ratio 0.5 --seed 42
+run_set_distill.py|--dataset amazon --ratio 0.7 --seed 42
+run_set_distill.py|--dataset newsgroups --ratio 0.5 --seed 42
+run_set_distill.py|--dataset newsgroups --ratio 0.7 --seed 42
+run_set_distill.py|--dataset imdb --ratio 0.5 --seed 123
+run_set_distill.py|--dataset imdb --ratio 0.7 --seed 123
+run_set_distill.py|--dataset amazon --ratio 0.5 --seed 123
+run_set_distill.py|--dataset amazon --ratio 0.7 --seed 123
+run_set_distill.py|--dataset newsgroups --ratio 0.5 --seed 123
+run_set_distill.py|--dataset newsgroups --ratio 0.7 --seed 123
+run_set_distill.py|--dataset imdb --ratio 0.5 --seed 456
+run_set_distill.py|--dataset imdb --ratio 0.7 --seed 456
+run_set_distill.py|--dataset amazon --ratio 0.5 --seed 456
+run_set_distill.py|--dataset amazon --ratio 0.7 --seed 456
+run_set_distill.py|--dataset newsgroups --ratio 0.5 --seed 456
+run_set_distill.py|--dataset newsgroups --ratio 0.7 --seed 456
+run_selection_quality.py|--dataset amazon --ratio 0.5 --seed 123
+run_selection_quality.py|--dataset amazon --ratio 0.7 --seed 123
+run_selection_quality.py|--dataset newsgroups --ratio 0.5 --seed 123
+run_selection_quality.py|--dataset newsgroups --ratio 0.7 --seed 123
+run_selection_quality.py|--dataset imdb --ratio 0.5 --seed 456
+run_selection_quality.py|--dataset imdb --ratio 0.7 --seed 456
+run_selection_quality.py|--dataset amazon --ratio 0.5 --seed 456
+run_selection_quality.py|--dataset amazon --ratio 0.7 --seed 456
+run_selection_quality.py|--dataset newsgroups --ratio 0.5 --seed 456
+run_selection_quality.py|--dataset newsgroups --ratio 0.7 --seed 456
+run_teacher_baseline.py|--dataset ag_news --model bert-large-uncased --seed 42 --train-size paper
+run_teacher_baseline.py|--dataset ag_news --model google/bert_uncased_L-4_H-512_A-8 --seed 42 --train-size paper
+run_teacher_baseline.py|--dataset amazon --model bert-large-uncased --seed 42 --train-size paper
+run_teacher_baseline.py|--dataset amazon --model google/bert_uncased_L-4_H-512_A-8 --seed 42 --train-size paper
+run_teacher_baseline.py|--dataset imdb --model bert-large-uncased --seed 42 --train-size paper
+run_teacher_baseline.py|--dataset imdb --model google/bert_uncased_L-4_H-512_A-8 --seed 42 --train-size paper
+run_teacher_baseline.py|--dataset newsgroups --model bert-large-uncased --seed 42 --train-size paper
+run_teacher_baseline.py|--dataset newsgroups --model google/bert_uncased_L-4_H-512_A-8 --seed 42 --train-size paper
+run_teacher_baseline.py|--dataset mnli --model bert-large-uncased --seed 42 --train-size paper
+run_teacher_baseline.py|--dataset mnli --model google/bert_uncased_L-4_H-512_A-8 --seed 42 --train-size paper
+run_teacher_baseline.py|--dataset mrpc --model bert-large-uncased --seed 42 --train-size paper
+run_teacher_baseline.py|--dataset mrpc --model google/bert_uncased_L-4_H-512_A-8 --seed 42 --train-size paper
+run_teacher_baseline.py|--dataset sst2 --model bert-large-uncased --seed 42 --train-size paper
+run_teacher_baseline.py|--dataset sst2 --model google/bert_uncased_L-4_H-512_A-8 --seed 42 --train-size paper
+run_teacher_baseline.py|--dataset ag_news --model bert-large-uncased --seed 123 --train-size paper
+run_teacher_baseline.py|--dataset ag_news --model google/bert_uncased_L-4_H-512_A-8 --seed 123 --train-size paper
+run_teacher_baseline.py|--dataset amazon --model bert-large-uncased --seed 123 --train-size paper
+run_teacher_baseline.py|--dataset amazon --model google/bert_uncased_L-4_H-512_A-8 --seed 123 --train-size paper
+run_teacher_baseline.py|--dataset imdb --model bert-large-uncased --seed 123 --train-size paper
+run_teacher_baseline.py|--dataset imdb --model google/bert_uncased_L-4_H-512_A-8 --seed 123 --train-size paper
+run_teacher_baseline.py|--dataset newsgroups --model bert-large-uncased --seed 123 --train-size paper
+run_teacher_baseline.py|--dataset newsgroups --model google/bert_uncased_L-4_H-512_A-8 --seed 123 --train-size paper
+run_teacher_baseline.py|--dataset mnli --model bert-large-uncased --seed 123 --train-size paper
+run_teacher_baseline.py|--dataset mnli --model google/bert_uncased_L-4_H-512_A-8 --seed 123 --train-size paper
+run_teacher_baseline.py|--dataset mrpc --model bert-large-uncased --seed 123 --train-size paper
+run_teacher_baseline.py|--dataset mrpc --model google/bert_uncased_L-4_H-512_A-8 --seed 123 --train-size paper
+run_teacher_baseline.py|--dataset sst2 --model bert-large-uncased --seed 123 --train-size paper
+run_teacher_baseline.py|--dataset sst2 --model google/bert_uncased_L-4_H-512_A-8 --seed 123 --train-size paper
+run_teacher_baseline.py|--dataset ag_news --model bert-large-uncased --seed 456 --train-size paper
+run_teacher_baseline.py|--dataset ag_news --model google/bert_uncased_L-4_H-512_A-8 --seed 456 --train-size paper
+run_teacher_baseline.py|--dataset amazon --model bert-large-uncased --seed 456 --train-size paper
+run_teacher_baseline.py|--dataset amazon --model google/bert_uncased_L-4_H-512_A-8 --seed 456 --train-size paper
+run_teacher_baseline.py|--dataset imdb --model bert-large-uncased --seed 456 --train-size paper
+run_teacher_baseline.py|--dataset imdb --model google/bert_uncased_L-4_H-512_A-8 --seed 456 --train-size paper
+run_teacher_baseline.py|--dataset newsgroups --model bert-large-uncased --seed 456 --train-size paper
+run_teacher_baseline.py|--dataset newsgroups --model google/bert_uncased_L-4_H-512_A-8 --seed 456 --train-size paper
+run_teacher_baseline.py|--dataset mnli --model bert-large-uncased --seed 456 --train-size paper
+run_teacher_baseline.py|--dataset mnli --model google/bert_uncased_L-4_H-512_A-8 --seed 456 --train-size paper
+run_teacher_baseline.py|--dataset mrpc --model bert-large-uncased --seed 456 --train-size paper
+run_teacher_baseline.py|--dataset mrpc --model google/bert_uncased_L-4_H-512_A-8 --seed 456 --train-size paper
+run_teacher_baseline.py|--dataset sst2 --model bert-large-uncased --seed 456 --train-size paper
+run_teacher_baseline.py|--dataset sst2 --model google/bert_uncased_L-4_H-512_A-8 --seed 456 --train-size paper
+run_retention_sweep.py|--dataset imdb --ratio 0.3 --seed 789
+run_prunediff_ablation.py|--dataset imdb --ratio 0.3 --seed 789
+run_retention_sweep.py|--dataset imdb --ratio 0.5 --seed 789
+run_prunediff_ablation.py|--dataset imdb --ratio 0.5 --seed 789
+run_retention_sweep.py|--dataset imdb --ratio 0.7 --seed 789
+run_prunediff_ablation.py|--dataset imdb --ratio 0.7 --seed 789
+run_retention_sweep.py|--dataset newsgroups --ratio 0.3 --seed 789
+run_harmful_flip.py|--dataset imdb --ratio 0.3 --seed 123
+run_harmful_flip.py|--dataset imdb --ratio 0.2 --seed 123
+run_harmful_flip.py|--dataset newsgroups --ratio 0.3 --seed 123
+run_harmful_flip.py|--dataset newsgroups --ratio 0.2 --seed 123
+run_harmful_flip.py|--dataset amazon --ratio 0.3 --seed 123
+run_harmful_flip.py|--dataset amazon --ratio 0.2 --seed 123
+run_harmful_flip.py|--dataset imdb --ratio 0.3 --seed 456
+run_w3_defense.py|--dataset imdb --seed 123
+run_w3_defense.py|--dataset newsgroups --seed 123
+run_w3_defense.py|--dataset amazon --seed 123
+run_w3_defense.py|--dataset imdb --seed 456
+run_w3_defense.py|--dataset newsgroups --seed 456
+run_w3_defense.py|--dataset amazon --seed 456
+run_harmful_flip.py|--dataset imdb --ratio 0.2 --seed 456
+run_harmful_flip.py|--dataset newsgroups --ratio 0.3 --seed 456
+run_harmful_flip.py|--dataset newsgroups --ratio 0.2 --seed 456
+run_harmful_flip.py|--dataset amazon --ratio 0.3 --seed 456
+run_harmful_flip.py|--dataset amazon --ratio 0.2 --seed 456
+run_harmful_flip.py|--dataset imdb --ratio 0.2 --seed 42
+run_harmful_flip.py|--dataset newsgroups --ratio 0.2 --seed 42
+run_harmful_flip.py|--dataset amazon --ratio 0.2 --seed 42
+run_prunediff_ablation.py|--dataset newsgroups --ratio 0.3 --seed 789
+run_retention_sweep.py|--dataset newsgroups --ratio 0.5 --seed 789
+run_prunediff_ablation.py|--dataset newsgroups --ratio 0.5 --seed 789
+run_retention_sweep.py|--dataset newsgroups --ratio 0.7 --seed 789
+run_prunediff_ablation.py|--dataset newsgroups --ratio 0.7 --seed 789
+run_retention_sweep.py|--dataset amazon --ratio 0.3 --seed 789
+run_prunediff_ablation.py|--dataset amazon --ratio 0.3 --seed 789
+run_retention_sweep.py|--dataset amazon --ratio 0.5 --seed 789
+run_prunediff_ablation.py|--dataset amazon --ratio 0.5 --seed 789
+run_retention_sweep.py|--dataset amazon --ratio 0.7 --seed 789
+run_prunediff_ablation.py|--dataset amazon --ratio 0.7 --seed 789
+run_supervision_ablation.py|--dataset ag_news --seed 789
+run_teacher_baseline.py|--dataset ag_news --model bert-base-uncased --seed 789 --train-size paper
+run_teacher_baseline.py|--dataset ag_news --model distilbert-base-uncased --seed 789 --train-size paper
+run_teacher_baseline.py|--dataset ag_news --model roberta-base --seed 789 --train-size paper
+run_supervision_ablation.py|--dataset amazon --seed 789
+run_teacher_baseline.py|--dataset amazon --model bert-base-uncased --seed 789 --train-size paper
+run_teacher_baseline.py|--dataset amazon --model distilbert-base-uncased --seed 789 --train-size paper
+run_teacher_baseline.py|--dataset amazon --model roberta-base --seed 789 --train-size paper
+run_supervision_ablation.py|--dataset imdb --seed 789
+run_teacher_baseline.py|--dataset imdb --model bert-base-uncased --seed 789 --train-size paper
+run_teacher_baseline.py|--dataset imdb --model distilbert-base-uncased --seed 789 --train-size paper
+run_teacher_baseline.py|--dataset imdb --model roberta-base --seed 789 --train-size paper
+run_supervision_ablation.py|--dataset newsgroups --seed 789
+run_teacher_baseline.py|--dataset newsgroups --model bert-base-uncased --seed 789 --train-size paper
+run_teacher_baseline.py|--dataset newsgroups --model distilbert-base-uncased --seed 789 --train-size paper
+run_teacher_baseline.py|--dataset newsgroups --model roberta-base --seed 789 --train-size paper
+run_supervision_ablation.py|--dataset mnli --seed 789
+run_teacher_baseline.py|--dataset mnli --model bert-base-uncased --seed 789 --train-size paper
+run_teacher_baseline.py|--dataset mnli --model distilbert-base-uncased --seed 789 --train-size paper
+run_teacher_baseline.py|--dataset mnli --model roberta-base --seed 789 --train-size paper
+run_supervision_ablation.py|--dataset mrpc --seed 789
+run_teacher_baseline.py|--dataset mrpc --model bert-base-uncased --seed 789 --train-size paper
+run_teacher_baseline.py|--dataset mrpc --model distilbert-base-uncased --seed 789 --train-size paper
+run_teacher_baseline.py|--dataset mrpc --model roberta-base --seed 789 --train-size paper
+run_supervision_ablation.py|--dataset sst2 --seed 789
+run_teacher_baseline.py|--dataset sst2 --model bert-base-uncased --seed 789 --train-size paper
+run_teacher_baseline.py|--dataset sst2 --model distilbert-base-uncased --seed 789 --train-size paper
+run_teacher_baseline.py|--dataset sst2 --model roberta-base --seed 789 --train-size paper
+run_retention_sweep.py|--dataset imdb --ratio 0.3 --seed 1011
+run_prunediff_ablation.py|--dataset imdb --ratio 0.3 --seed 1011
+run_retention_sweep.py|--dataset imdb --ratio 0.5 --seed 1011
+run_prunediff_ablation.py|--dataset imdb --ratio 0.5 --seed 1011
+run_retention_sweep.py|--dataset imdb --ratio 0.7 --seed 1011
+run_prunediff_ablation.py|--dataset imdb --ratio 0.7 --seed 1011
+run_retention_sweep.py|--dataset newsgroups --ratio 0.3 --seed 1011
+run_prunediff_ablation.py|--dataset newsgroups --ratio 0.3 --seed 1011
+run_retention_sweep.py|--dataset newsgroups --ratio 0.5 --seed 1011
+run_prunediff_ablation.py|--dataset newsgroups --ratio 0.5 --seed 1011
+run_retention_sweep.py|--dataset newsgroups --ratio 0.7 --seed 1011
+run_prunediff_ablation.py|--dataset newsgroups --ratio 0.7 --seed 1011
+run_retention_sweep.py|--dataset amazon --ratio 0.3 --seed 1011
+run_prunediff_ablation.py|--dataset amazon --ratio 0.3 --seed 1011
+run_retention_sweep.py|--dataset amazon --ratio 0.5 --seed 1011
+run_prunediff_ablation.py|--dataset amazon --ratio 0.5 --seed 1011
+run_retention_sweep.py|--dataset amazon --ratio 0.7 --seed 1011
+run_prunediff_ablation.py|--dataset amazon --ratio 0.7 --seed 1011
+run_supervision_ablation.py|--dataset ag_news --seed 1011
+run_teacher_baseline.py|--dataset ag_news --model bert-base-uncased --seed 1011 --train-size paper
+run_teacher_baseline.py|--dataset ag_news --model distilbert-base-uncased --seed 1011 --train-size paper
+run_teacher_baseline.py|--dataset ag_news --model roberta-base --seed 1011 --train-size paper
+run_supervision_ablation.py|--dataset amazon --seed 1011
+run_teacher_baseline.py|--dataset amazon --model bert-base-uncased --seed 1011 --train-size paper
+run_teacher_baseline.py|--dataset amazon --model distilbert-base-uncased --seed 1011 --train-size paper
+run_teacher_baseline.py|--dataset amazon --model roberta-base --seed 1011 --train-size paper
+run_supervision_ablation.py|--dataset imdb --seed 1011
+run_teacher_baseline.py|--dataset imdb --model bert-base-uncased --seed 1011 --train-size paper
+run_teacher_baseline.py|--dataset imdb --model distilbert-base-uncased --seed 1011 --train-size paper
+run_teacher_baseline.py|--dataset imdb --model roberta-base --seed 1011 --train-size paper
+run_supervision_ablation.py|--dataset newsgroups --seed 1011
+run_margin_adaptive.py|--dataset imdb --ratio 0.5 --seed 42
+run_margin_adaptive.py|--dataset imdb --ratio 0.7 --seed 42
+run_margin_adaptive.py|--dataset amazon --ratio 0.5 --seed 42
+run_margin_adaptive.py|--dataset amazon --ratio 0.7 --seed 42
+run_margin_adaptive.py|--dataset newsgroups --ratio 0.5 --seed 42
+run_margin_adaptive.py|--dataset newsgroups --ratio 0.7 --seed 42
+run_margin_adaptive.py|--dataset imdb --ratio 0.5 --seed 123
+run_margin_adaptive.py|--dataset imdb --ratio 0.7 --seed 123
+run_margin_adaptive.py|--dataset amazon --ratio 0.5 --seed 123
+run_margin_adaptive.py|--dataset amazon --ratio 0.7 --seed 123
+run_margin_adaptive.py|--dataset newsgroups --ratio 0.5 --seed 123
+run_margin_adaptive.py|--dataset newsgroups --ratio 0.7 --seed 123
+run_margin_adaptive.py|--dataset imdb --ratio 0.5 --seed 456
+run_margin_adaptive.py|--dataset imdb --ratio 0.7 --seed 456
+run_margin_adaptive.py|--dataset amazon --ratio 0.5 --seed 456
+run_margin_adaptive.py|--dataset amazon --ratio 0.7 --seed 456
+run_margin_adaptive.py|--dataset newsgroups --ratio 0.5 --seed 456
+run_margin_adaptive.py|--dataset newsgroups --ratio 0.7 --seed 456
+run_margin_adaptive.py|--dataset imdb --ratio 0.5 --seed 42 --strength 0.3
+run_margin_adaptive.py|--dataset imdb --ratio 0.5 --seed 42 --strength 1.0
+run_margin_adaptive.py|--dataset imdb --ratio 0.5 --seed 123 --strength 0.3
+run_margin_adaptive.py|--dataset imdb --ratio 0.5 --seed 123 --strength 1.0
+run_teacher_baseline.py|--dataset newsgroups --model bert-base-uncased --seed 1011 --train-size paper
+run_teacher_baseline.py|--dataset newsgroups --model distilbert-base-uncased --seed 1011 --train-size paper
+run_teacher_baseline.py|--dataset newsgroups --model roberta-base --seed 1011 --train-size paper
+run_supervision_ablation.py|--dataset mnli --seed 1011
+run_teacher_baseline.py|--dataset mnli --model bert-base-uncased --seed 1011 --train-size paper
+run_teacher_baseline.py|--dataset mnli --model distilbert-base-uncased --seed 1011 --train-size paper
+run_teacher_baseline.py|--dataset mnli --model roberta-base --seed 1011 --train-size paper
+run_supervision_ablation.py|--dataset mrpc --seed 1011
+run_teacher_baseline.py|--dataset mrpc --model bert-base-uncased --seed 1011 --train-size paper
+run_teacher_baseline.py|--dataset mrpc --model distilbert-base-uncased --seed 1011 --train-size paper
+run_teacher_baseline.py|--dataset mrpc --model roberta-base --seed 1011 --train-size paper
+run_supervision_ablation.py|--dataset sst2 --seed 1011
+run_teacher_baseline.py|--dataset sst2 --model bert-base-uncased --seed 1011 --train-size paper
+run_teacher_baseline.py|--dataset sst2 --model distilbert-base-uncased --seed 1011 --train-size paper
+run_teacher_baseline.py|--dataset sst2 --model roberta-base --seed 1011 --train-size paper
+run_retention_sweep.py|--dataset imdb --ratio 0.3 --seed 1213
+run_prunediff_ablation.py|--dataset imdb --ratio 0.3 --seed 1213
+run_retention_sweep.py|--dataset imdb --ratio 0.5 --seed 1213
+run_prunediff_ablation.py|--dataset imdb --ratio 0.5 --seed 1213
+run_retention_sweep.py|--dataset imdb --ratio 0.7 --seed 1213
+run_prunediff_ablation.py|--dataset imdb --ratio 0.7 --seed 1213
+run_retention_sweep.py|--dataset newsgroups --ratio 0.3 --seed 1213
+run_prunediff_ablation.py|--dataset newsgroups --ratio 0.3 --seed 1213
+run_retention_sweep.py|--dataset newsgroups --ratio 0.5 --seed 1213
+run_prunediff_ablation.py|--dataset newsgroups --ratio 0.5 --seed 1213
+run_retention_sweep.py|--dataset newsgroups --ratio 0.7 --seed 1213
+run_prunediff_ablation.py|--dataset newsgroups --ratio 0.7 --seed 1213
+run_retention_sweep.py|--dataset amazon --ratio 0.3 --seed 1213
+run_prunediff_ablation.py|--dataset amazon --ratio 0.3 --seed 1213
+run_retention_sweep.py|--dataset amazon --ratio 0.5 --seed 1213
+run_prunediff_ablation.py|--dataset amazon --ratio 0.5 --seed 1213
+run_retention_sweep.py|--dataset amazon --ratio 0.7 --seed 1213
+run_prunediff_ablation.py|--dataset amazon --ratio 0.7 --seed 1213
+run_supervision_ablation.py|--dataset ag_news --seed 1213
+run_teacher_baseline.py|--dataset ag_news --model bert-base-uncased --seed 1213 --train-size paper
+run_teacher_baseline.py|--dataset ag_news --model distilbert-base-uncased --seed 1213 --train-size paper
+run_teacher_baseline.py|--dataset ag_news --model roberta-base --seed 1213 --train-size paper
+run_supervision_ablation.py|--dataset amazon --seed 1213
+run_teacher_baseline.py|--dataset amazon --model bert-base-uncased --seed 1213 --train-size paper
+run_teacher_baseline.py|--dataset amazon --model distilbert-base-uncased --seed 1213 --train-size paper
+run_teacher_baseline.py|--dataset amazon --model roberta-base --seed 1213 --train-size paper
+run_supervision_ablation.py|--dataset imdb --seed 1213
+run_teacher_baseline.py|--dataset imdb --model bert-base-uncased --seed 1213 --train-size paper
+run_teacher_baseline.py|--dataset imdb --model distilbert-base-uncased --seed 1213 --train-size paper
+run_teacher_baseline.py|--dataset imdb --model roberta-base --seed 1213 --train-size paper
+run_supervision_ablation.py|--dataset newsgroups --seed 1213
+run_teacher_baseline.py|--dataset newsgroups --model bert-base-uncased --seed 1213 --train-size paper
+run_teacher_baseline.py|--dataset newsgroups --model distilbert-base-uncased --seed 1213 --train-size paper
+run_teacher_baseline.py|--dataset newsgroups --model roberta-base --seed 1213 --train-size paper
+run_supervision_ablation.py|--dataset mnli --seed 1213
+run_teacher_baseline.py|--dataset mnli --model bert-base-uncased --seed 1213 --train-size paper
+run_teacher_baseline.py|--dataset mnli --model distilbert-base-uncased --seed 1213 --train-size paper
+run_teacher_baseline.py|--dataset mnli --model roberta-base --seed 1213 --train-size paper
+run_supervision_ablation.py|--dataset mrpc --seed 1213
+run_teacher_baseline.py|--dataset mrpc --model bert-base-uncased --seed 1213 --train-size paper
+run_teacher_baseline.py|--dataset mrpc --model distilbert-base-uncased --seed 1213 --train-size paper
+run_teacher_baseline.py|--dataset mrpc --model roberta-base --seed 1213 --train-size paper
+run_supervision_ablation.py|--dataset sst2 --seed 1213
+run_teacher_baseline.py|--dataset sst2 --model bert-base-uncased --seed 1213 --train-size paper
+run_teacher_baseline.py|--dataset sst2 --model distilbert-base-uncased --seed 1213 --train-size paper
+run_teacher_baseline.py|--dataset sst2 --model roberta-base --seed 1213 --train-size paper
+run_retention_sweep.py|--dataset imdb --ratio 0.3 --seed 1415
+run_prunediff_ablation.py|--dataset imdb --ratio 0.3 --seed 1415
+run_retention_sweep.py|--dataset imdb --ratio 0.5 --seed 1415
+run_prunediff_ablation.py|--dataset imdb --ratio 0.5 --seed 1415
+run_retention_sweep.py|--dataset imdb --ratio 0.7 --seed 1415
+run_prunediff_ablation.py|--dataset imdb --ratio 0.7 --seed 1415
+run_retention_sweep.py|--dataset newsgroups --ratio 0.3 --seed 1415
+run_prunediff_ablation.py|--dataset newsgroups --ratio 0.3 --seed 1415
+run_retention_sweep.py|--dataset newsgroups --ratio 0.5 --seed 1415
+run_prunediff_ablation.py|--dataset newsgroups --ratio 0.5 --seed 1415
+run_retention_sweep.py|--dataset newsgroups --ratio 0.7 --seed 1415
+run_prunediff_ablation.py|--dataset newsgroups --ratio 0.7 --seed 1415
+run_retention_sweep.py|--dataset amazon --ratio 0.3 --seed 1415
+run_prunediff_ablation.py|--dataset amazon --ratio 0.3 --seed 1415
+run_retention_sweep.py|--dataset amazon --ratio 0.5 --seed 1415
+run_prunediff_ablation.py|--dataset amazon --ratio 0.5 --seed 1415
+run_retention_sweep.py|--dataset amazon --ratio 0.7 --seed 1415
+run_prunediff_ablation.py|--dataset amazon --ratio 0.7 --seed 1415
+run_supervision_ablation.py|--dataset ag_news --seed 1415
+run_teacher_baseline.py|--dataset ag_news --model bert-base-uncased --seed 1415 --train-size paper
+run_teacher_baseline.py|--dataset ag_news --model distilbert-base-uncased --seed 1415 --train-size paper
+run_teacher_baseline.py|--dataset ag_news --model roberta-base --seed 1415 --train-size paper
+run_supervision_ablation.py|--dataset amazon --seed 1415
+run_teacher_baseline.py|--dataset amazon --model bert-base-uncased --seed 1415 --train-size paper
+run_teacher_baseline.py|--dataset amazon --model distilbert-base-uncased --seed 1415 --train-size paper
+run_teacher_baseline.py|--dataset amazon --model roberta-base --seed 1415 --train-size paper
+run_supervision_ablation.py|--dataset imdb --seed 1415
+run_teacher_baseline.py|--dataset imdb --model bert-base-uncased --seed 1415 --train-size paper
+run_teacher_baseline.py|--dataset imdb --model distilbert-base-uncased --seed 1415 --train-size paper
+run_teacher_baseline.py|--dataset imdb --model roberta-base --seed 1415 --train-size paper
+run_supervision_ablation.py|--dataset newsgroups --seed 1415
+run_teacher_baseline.py|--dataset newsgroups --model bert-base-uncased --seed 1415 --train-size paper
+run_teacher_baseline.py|--dataset newsgroups --model distilbert-base-uncased --seed 1415 --train-size paper
+run_teacher_baseline.py|--dataset newsgroups --model roberta-base --seed 1415 --train-size paper
+run_supervision_ablation.py|--dataset mnli --seed 1415
+run_teacher_baseline.py|--dataset mnli --model bert-base-uncased --seed 1415 --train-size paper
+run_teacher_baseline.py|--dataset mnli --model distilbert-base-uncased --seed 1415 --train-size paper
+run_teacher_baseline.py|--dataset mnli --model roberta-base --seed 1415 --train-size paper
+run_supervision_ablation.py|--dataset mrpc --seed 1415
+run_teacher_baseline.py|--dataset mrpc --model bert-base-uncased --seed 1415 --train-size paper
+run_teacher_baseline.py|--dataset mrpc --model distilbert-base-uncased --seed 1415 --train-size paper
+run_teacher_baseline.py|--dataset mrpc --model roberta-base --seed 1415 --train-size paper
+run_supervision_ablation.py|--dataset sst2 --seed 1415
+run_teacher_baseline.py|--dataset sst2 --model bert-base-uncased --seed 1415 --train-size paper
+run_teacher_baseline.py|--dataset sst2 --model distilbert-base-uncased --seed 1415 --train-size paper
+run_teacher_baseline.py|--dataset sst2 --model roberta-base --seed 1415 --train-size paper
+run_supervision_ablation.py|--dataset ag_news --seed 42 --teacher-train-size full
+run_supervision_ablation.py|--dataset amazon --seed 42 --teacher-train-size full
+run_supervision_ablation.py|--dataset imdb --seed 42 --teacher-train-size full
+run_supervision_ablation.py|--dataset mnli --seed 42 --teacher-train-size full
+run_supervision_ablation.py|--dataset sst2 --seed 42 --teacher-train-size full
+run_supervision_ablation.py|--dataset newsgroups --seed 42 --teacher-train-size full
+run_supervision_ablation.py|--dataset mrpc --seed 42 --teacher-train-size full
+run_supervision_ablation.py|--dataset ag_news --seed 123 --teacher-train-size full
+run_supervision_ablation.py|--dataset amazon --seed 123 --teacher-train-size full
+run_supervision_ablation.py|--dataset imdb --seed 123 --teacher-train-size full
+run_supervision_ablation.py|--dataset mnli --seed 123 --teacher-train-size full
+run_supervision_ablation.py|--dataset sst2 --seed 123 --teacher-train-size full
+run_supervision_ablation.py|--dataset newsgroups --seed 123 --teacher-train-size full
+run_supervision_ablation.py|--dataset mrpc --seed 123 --teacher-train-size full
+run_supervision_ablation.py|--dataset ag_news --seed 456 --teacher-train-size full
+run_supervision_ablation.py|--dataset amazon --seed 456 --teacher-train-size full
+run_supervision_ablation.py|--dataset imdb --seed 456 --teacher-train-size full
+run_supervision_ablation.py|--dataset mnli --seed 456 --teacher-train-size full
+run_supervision_ablation.py|--dataset sst2 --seed 456 --teacher-train-size full
+run_supervision_ablation.py|--dataset newsgroups --seed 456 --teacher-train-size full
+run_supervision_ablation.py|--dataset mrpc --seed 456 --teacher-train-size full
+run_supervision_ablation.py|--dataset ag_news --seed 42 --student google/bert_uncased_L-4_H-256_A-4
+run_supervision_ablation.py|--dataset ag_news --seed 42 --student google/bert_uncased_L-4_H-256_A-4 --teacher-train-size full
+run_supervision_ablation.py|--dataset amazon --seed 42 --student google/bert_uncased_L-4_H-256_A-4
+run_supervision_ablation.py|--dataset amazon --seed 42 --student google/bert_uncased_L-4_H-256_A-4 --teacher-train-size full
+run_supervision_ablation.py|--dataset imdb --seed 42 --student google/bert_uncased_L-4_H-256_A-4
+run_supervision_ablation.py|--dataset imdb --seed 42 --student google/bert_uncased_L-4_H-256_A-4 --teacher-train-size full
+run_supervision_ablation.py|--dataset mnli --seed 42 --student google/bert_uncased_L-4_H-256_A-4
+run_supervision_ablation.py|--dataset mnli --seed 42 --student google/bert_uncased_L-4_H-256_A-4 --teacher-train-size full
+run_supervision_ablation.py|--dataset sst2 --seed 42 --student google/bert_uncased_L-4_H-256_A-4
+run_supervision_ablation.py|--dataset sst2 --seed 42 --student google/bert_uncased_L-4_H-256_A-4 --teacher-train-size full
+run_supervision_ablation.py|--dataset ag_news --seed 123 --student google/bert_uncased_L-4_H-256_A-4
+run_supervision_ablation.py|--dataset ag_news --seed 123 --student google/bert_uncased_L-4_H-256_A-4 --teacher-train-size full
+run_supervision_ablation.py|--dataset amazon --seed 123 --student google/bert_uncased_L-4_H-256_A-4
+run_supervision_ablation.py|--dataset amazon --seed 123 --student google/bert_uncased_L-4_H-256_A-4 --teacher-train-size full
+run_supervision_ablation.py|--dataset imdb --seed 123 --student google/bert_uncased_L-4_H-256_A-4
+run_supervision_ablation.py|--dataset imdb --seed 123 --student google/bert_uncased_L-4_H-256_A-4 --teacher-train-size full
+run_supervision_ablation.py|--dataset mnli --seed 123 --student google/bert_uncased_L-4_H-256_A-4
+run_supervision_ablation.py|--dataset mnli --seed 123 --student google/bert_uncased_L-4_H-256_A-4 --teacher-train-size full
+run_supervision_ablation.py|--dataset sst2 --seed 123 --student google/bert_uncased_L-4_H-256_A-4
+run_supervision_ablation.py|--dataset sst2 --seed 123 --student google/bert_uncased_L-4_H-256_A-4 --teacher-train-size full
+run_supervision_ablation.py|--dataset ag_news --seed 456 --student google/bert_uncased_L-4_H-256_A-4
+run_supervision_ablation.py|--dataset ag_news --seed 456 --student google/bert_uncased_L-4_H-256_A-4 --teacher-train-size full
+run_supervision_ablation.py|--dataset amazon --seed 456 --student google/bert_uncased_L-4_H-256_A-4
+run_supervision_ablation.py|--dataset amazon --seed 456 --student google/bert_uncased_L-4_H-256_A-4 --teacher-train-size full
+run_supervision_ablation.py|--dataset imdb --seed 456 --student google/bert_uncased_L-4_H-256_A-4
+run_supervision_ablation.py|--dataset imdb --seed 456 --student google/bert_uncased_L-4_H-256_A-4 --teacher-train-size full
+run_supervision_ablation.py|--dataset mnli --seed 456 --student google/bert_uncased_L-4_H-256_A-4
+run_supervision_ablation.py|--dataset mnli --seed 456 --student google/bert_uncased_L-4_H-256_A-4 --teacher-train-size full
+run_supervision_ablation.py|--dataset sst2 --seed 456 --student google/bert_uncased_L-4_H-256_A-4
+run_supervision_ablation.py|--dataset sst2 --seed 456 --student google/bert_uncased_L-4_H-256_A-4 --teacher-train-size full
+bench_latency.py|--dataset imdb --ratio 0.3 --seed 42 --max-len 256 --bs 16
+bench_latency.py|--dataset imdb --ratio 0.3 --seed 42 --max-len 512 --bs 16
+bench_latency.py|--dataset imdb --ratio 0.3 --seed 42 --max-len 512 --bs 16 --sort-by-length
+bench_latency.py|--dataset imdb --ratio 0.3 --seed 42 --max-len 512 --bs 1
+bench_latency.py|--dataset imdb --ratio 0.3 --seed 42 --max-len 512 --bs 16 --device cpu --n-docs 60 --repeats 3
+bench_latency.py|--dataset imdb --ratio 0.3 --seed 42 --max-len 512 --bs 16 --student bert-base-uncased
+bench_latency.py|--dataset imdb --ratio 0.5 --seed 42 --max-len 256 --bs 16
+bench_latency.py|--dataset imdb --ratio 0.5 --seed 42 --max-len 512 --bs 16
+bench_latency.py|--dataset imdb --ratio 0.5 --seed 42 --max-len 512 --bs 16 --sort-by-length
+bench_latency.py|--dataset imdb --ratio 0.5 --seed 42 --max-len 512 --bs 1
+bench_latency.py|--dataset imdb --ratio 0.5 --seed 42 --max-len 512 --bs 16 --device cpu --n-docs 60 --repeats 3
+bench_latency.py|--dataset imdb --ratio 0.5 --seed 42 --max-len 512 --bs 16 --student bert-base-uncased
+bench_latency.py|--dataset imdb --ratio 0.7 --seed 42 --max-len 256 --bs 16
+bench_latency.py|--dataset imdb --ratio 0.7 --seed 42 --max-len 512 --bs 16
+bench_latency.py|--dataset imdb --ratio 0.7 --seed 42 --max-len 512 --bs 16 --sort-by-length
+bench_latency.py|--dataset imdb --ratio 0.7 --seed 42 --max-len 512 --bs 1
+bench_latency.py|--dataset imdb --ratio 0.7 --seed 42 --max-len 512 --bs 16 --device cpu --n-docs 60 --repeats 3
+bench_latency.py|--dataset imdb --ratio 0.7 --seed 42 --max-len 512 --bs 16 --student bert-base-uncased
+bench_latency.py|--dataset newsgroups --ratio 0.3 --seed 42 --max-len 256 --bs 16
+bench_latency.py|--dataset newsgroups --ratio 0.3 --seed 42 --max-len 512 --bs 16
+bench_latency.py|--dataset newsgroups --ratio 0.3 --seed 42 --max-len 512 --bs 16 --sort-by-length
+bench_latency.py|--dataset newsgroups --ratio 0.3 --seed 42 --max-len 512 --bs 1
+bench_latency.py|--dataset newsgroups --ratio 0.3 --seed 42 --max-len 512 --bs 16 --device cpu --n-docs 60 --repeats 3
+bench_latency.py|--dataset newsgroups --ratio 0.3 --seed 42 --max-len 512 --bs 16 --student bert-base-uncased
+bench_latency.py|--dataset newsgroups --ratio 0.5 --seed 42 --max-len 256 --bs 16
+bench_latency.py|--dataset newsgroups --ratio 0.5 --seed 42 --max-len 512 --bs 16
+bench_latency.py|--dataset newsgroups --ratio 0.5 --seed 42 --max-len 512 --bs 16 --sort-by-length
+bench_latency.py|--dataset newsgroups --ratio 0.5 --seed 42 --max-len 512 --bs 1
+bench_latency.py|--dataset newsgroups --ratio 0.5 --seed 42 --max-len 512 --bs 16 --device cpu --n-docs 60 --repeats 3
+bench_latency.py|--dataset newsgroups --ratio 0.5 --seed 42 --max-len 512 --bs 16 --student bert-base-uncased
+bench_latency.py|--dataset newsgroups --ratio 0.7 --seed 42 --max-len 256 --bs 16
+bench_latency.py|--dataset newsgroups --ratio 0.7 --seed 42 --max-len 512 --bs 16
+bench_latency.py|--dataset newsgroups --ratio 0.7 --seed 42 --max-len 512 --bs 16 --sort-by-length
+bench_latency.py|--dataset newsgroups --ratio 0.7 --seed 42 --max-len 512 --bs 1
+bench_latency.py|--dataset newsgroups --ratio 0.7 --seed 42 --max-len 512 --bs 16 --device cpu --n-docs 60 --repeats 3
+bench_latency.py|--dataset newsgroups --ratio 0.7 --seed 42 --max-len 512 --bs 16 --student bert-base-uncased
+bench_latency.py|--dataset amazon --ratio 0.3 --seed 42 --max-len 256 --bs 16
+bench_latency.py|--dataset amazon --ratio 0.3 --seed 42 --max-len 512 --bs 16
+bench_latency.py|--dataset amazon --ratio 0.3 --seed 42 --max-len 512 --bs 16 --sort-by-length
+bench_latency.py|--dataset amazon --ratio 0.3 --seed 42 --max-len 512 --bs 1
+bench_latency.py|--dataset amazon --ratio 0.3 --seed 42 --max-len 512 --bs 16 --device cpu --n-docs 60 --repeats 3
+bench_latency.py|--dataset amazon --ratio 0.3 --seed 42 --max-len 512 --bs 16 --student bert-base-uncased
+bench_latency.py|--dataset amazon --ratio 0.5 --seed 42 --max-len 256 --bs 16
+bench_latency.py|--dataset amazon --ratio 0.5 --seed 42 --max-len 512 --bs 16
+bench_latency.py|--dataset amazon --ratio 0.5 --seed 42 --max-len 512 --bs 16 --sort-by-length
+bench_latency.py|--dataset amazon --ratio 0.5 --seed 42 --max-len 512 --bs 1
+bench_latency.py|--dataset amazon --ratio 0.5 --seed 42 --max-len 512 --bs 16 --device cpu --n-docs 60 --repeats 3
+bench_latency.py|--dataset amazon --ratio 0.5 --seed 42 --max-len 512 --bs 16 --student bert-base-uncased
+bench_latency.py|--dataset amazon --ratio 0.7 --seed 42 --max-len 256 --bs 16
+bench_latency.py|--dataset amazon --ratio 0.7 --seed 42 --max-len 512 --bs 16
+bench_latency.py|--dataset amazon --ratio 0.7 --seed 42 --max-len 512 --bs 16 --sort-by-length
+bench_latency.py|--dataset amazon --ratio 0.7 --seed 42 --max-len 512 --bs 1
+bench_latency.py|--dataset amazon --ratio 0.7 --seed 42 --max-len 512 --bs 16 --device cpu --n-docs 60 --repeats 3
+bench_latency.py|--dataset amazon --ratio 0.7 --seed 42 --max-len 512 --bs 16 --student bert-base-uncased
+bench_latency.py|--dataset imdb --ratio 0.3 --seed 123 --max-len 256 --bs 16
+bench_latency.py|--dataset imdb --ratio 0.3 --seed 123 --max-len 512 --bs 16
+bench_latency.py|--dataset imdb --ratio 0.3 --seed 123 --max-len 512 --bs 16 --sort-by-length
+bench_latency.py|--dataset imdb --ratio 0.3 --seed 123 --max-len 512 --bs 1
+bench_latency.py|--dataset imdb --ratio 0.3 --seed 123 --max-len 512 --bs 16 --device cpu --n-docs 60 --repeats 3
+bench_latency.py|--dataset imdb --ratio 0.3 --seed 123 --max-len 512 --bs 16 --student bert-base-uncased
+bench_latency.py|--dataset imdb --ratio 0.5 --seed 123 --max-len 256 --bs 16
+bench_latency.py|--dataset imdb --ratio 0.5 --seed 123 --max-len 512 --bs 16
+bench_latency.py|--dataset imdb --ratio 0.5 --seed 123 --max-len 512 --bs 16 --sort-by-length
+bench_latency.py|--dataset imdb --ratio 0.5 --seed 123 --max-len 512 --bs 1
+bench_latency.py|--dataset imdb --ratio 0.5 --seed 123 --max-len 512 --bs 16 --device cpu --n-docs 60 --repeats 3
+bench_latency.py|--dataset imdb --ratio 0.5 --seed 123 --max-len 512 --bs 16 --student bert-base-uncased
+bench_latency.py|--dataset imdb --ratio 0.7 --seed 123 --max-len 256 --bs 16
+bench_latency.py|--dataset imdb --ratio 0.7 --seed 123 --max-len 512 --bs 16
+bench_latency.py|--dataset imdb --ratio 0.7 --seed 123 --max-len 512 --bs 16 --sort-by-length
+bench_latency.py|--dataset imdb --ratio 0.7 --seed 123 --max-len 512 --bs 1
+bench_latency.py|--dataset imdb --ratio 0.7 --seed 123 --max-len 512 --bs 16 --device cpu --n-docs 60 --repeats 3
+bench_latency.py|--dataset imdb --ratio 0.7 --seed 123 --max-len 512 --bs 16 --student bert-base-uncased
+bench_latency.py|--dataset newsgroups --ratio 0.3 --seed 123 --max-len 256 --bs 16
+bench_latency.py|--dataset newsgroups --ratio 0.3 --seed 123 --max-len 512 --bs 16
+bench_latency.py|--dataset newsgroups --ratio 0.3 --seed 123 --max-len 512 --bs 16 --sort-by-length
+bench_latency.py|--dataset newsgroups --ratio 0.3 --seed 123 --max-len 512 --bs 1
+bench_latency.py|--dataset newsgroups --ratio 0.3 --seed 123 --max-len 512 --bs 16 --device cpu --n-docs 60 --repeats 3
+bench_latency.py|--dataset newsgroups --ratio 0.3 --seed 123 --max-len 512 --bs 16 --student bert-base-uncased
+bench_latency.py|--dataset newsgroups --ratio 0.5 --seed 123 --max-len 256 --bs 16
+bench_latency.py|--dataset newsgroups --ratio 0.5 --seed 123 --max-len 512 --bs 16
+bench_latency.py|--dataset newsgroups --ratio 0.5 --seed 123 --max-len 512 --bs 16 --sort-by-length
+bench_latency.py|--dataset newsgroups --ratio 0.5 --seed 123 --max-len 512 --bs 1
+bench_latency.py|--dataset newsgroups --ratio 0.5 --seed 123 --max-len 512 --bs 16 --device cpu --n-docs 60 --repeats 3
+bench_latency.py|--dataset newsgroups --ratio 0.5 --seed 123 --max-len 512 --bs 16 --student bert-base-uncased
+bench_latency.py|--dataset newsgroups --ratio 0.7 --seed 123 --max-len 256 --bs 16
+bench_latency.py|--dataset newsgroups --ratio 0.7 --seed 123 --max-len 512 --bs 16
+bench_latency.py|--dataset newsgroups --ratio 0.7 --seed 123 --max-len 512 --bs 16 --sort-by-length
+bench_latency.py|--dataset newsgroups --ratio 0.7 --seed 123 --max-len 512 --bs 1
+bench_latency.py|--dataset newsgroups --ratio 0.7 --seed 123 --max-len 512 --bs 16 --device cpu --n-docs 60 --repeats 3
+bench_latency.py|--dataset newsgroups --ratio 0.7 --seed 123 --max-len 512 --bs 16 --student bert-base-uncased
+bench_latency.py|--dataset amazon --ratio 0.3 --seed 123 --max-len 256 --bs 16
+run_oracle_gap.py|--dataset imdb --seed 123
+run_oracle_gap.py|--dataset newsgroups --seed 123
+run_oracle_gap.py|--dataset amazon --seed 123
+run_oracle_gap.py|--dataset imdb --seed 456
+run_sensitivity_gate.py|--dataset imdb --ratio 0.3 --seed 42
+run_sensitivity_gate.py|--dataset imdb --ratio 0.5 --seed 42
+run_sensitivity_gate.py|--dataset newsgroups --ratio 0.3 --seed 42
+run_sensitivity_gate.py|--dataset newsgroups --ratio 0.5 --seed 42
+run_sensitivity_gate.py|--dataset amazon --ratio 0.3 --seed 42
+run_sensitivity_gate.py|--dataset amazon --ratio 0.5 --seed 42
+run_sensitivity_gate.py|--dataset imdb --ratio 0.3 --seed 123
+run_sensitivity_gate.py|--dataset imdb --ratio 0.5 --seed 123
+run_sensitivity_gate.py|--dataset newsgroups --ratio 0.3 --seed 123
+run_sensitivity_gate.py|--dataset newsgroups --ratio 0.5 --seed 123
+run_sensitivity_gate.py|--dataset amazon --ratio 0.3 --seed 123
+run_sensitivity_gate.py|--dataset amazon --ratio 0.5 --seed 123
+run_sensitivity_gate.py|--dataset imdb --ratio 0.3 --seed 456
+run_sensitivity_gate.py|--dataset imdb --ratio 0.5 --seed 456
+run_sensitivity_gate.py|--dataset newsgroups --ratio 0.3 --seed 456
+run_sensitivity_gate.py|--dataset newsgroups --ratio 0.5 --seed 456
+run_sensitivity_gate.py|--dataset amazon --ratio 0.3 --seed 456
+run_sensitivity_gate.py|--dataset amazon --ratio 0.5 --seed 456
+run_oracle_gap.py|--dataset newsgroups --seed 456
+run_oracle_gap.py|--dataset amazon --seed 456
+bench_latency.py|--dataset amazon --ratio 0.3 --seed 123 --max-len 512 --bs 16
+bench_latency.py|--dataset amazon --ratio 0.3 --seed 123 --max-len 512 --bs 16 --sort-by-length
+bench_latency.py|--dataset amazon --ratio 0.3 --seed 123 --max-len 512 --bs 1
+bench_latency.py|--dataset amazon --ratio 0.3 --seed 123 --max-len 512 --bs 16 --device cpu --n-docs 60 --repeats 3
+bench_latency.py|--dataset amazon --ratio 0.3 --seed 123 --max-len 512 --bs 16 --student bert-base-uncased
+bench_latency.py|--dataset amazon --ratio 0.5 --seed 123 --max-len 256 --bs 16
+bench_latency.py|--dataset amazon --ratio 0.5 --seed 123 --max-len 512 --bs 16
+bench_latency.py|--dataset amazon --ratio 0.5 --seed 123 --max-len 512 --bs 16 --sort-by-length
+bench_latency.py|--dataset amazon --ratio 0.5 --seed 123 --max-len 512 --bs 1
+bench_latency.py|--dataset amazon --ratio 0.5 --seed 123 --max-len 512 --bs 16 --device cpu --n-docs 60 --repeats 3
+bench_latency.py|--dataset amazon --ratio 0.5 --seed 123 --max-len 512 --bs 16 --student bert-base-uncased
+bench_latency.py|--dataset amazon --ratio 0.7 --seed 123 --max-len 256 --bs 16
+bench_latency.py|--dataset amazon --ratio 0.7 --seed 123 --max-len 512 --bs 16
+bench_latency.py|--dataset amazon --ratio 0.7 --seed 123 --max-len 512 --bs 16 --sort-by-length
+bench_latency.py|--dataset amazon --ratio 0.7 --seed 123 --max-len 512 --bs 1
+bench_latency.py|--dataset amazon --ratio 0.7 --seed 123 --max-len 512 --bs 16 --device cpu --n-docs 60 --repeats 3
+bench_latency.py|--dataset amazon --ratio 0.7 --seed 123 --max-len 512 --bs 16 --student bert-base-uncased
+run_subset_invariant.py|--dataset imdb --ratio 0.5 --seed 42 --arms none,hard,multi,multi_random,multi_full,multi_dropout --outdir results/parallel/e17_aug_control
+run_subset_invariant.py|--dataset amazon --ratio 0.5 --seed 42 --arms none,hard,multi,multi_random,multi_full,multi_dropout --outdir results/parallel/e17_aug_control
+run_subset_invariant.py|--dataset newsgroups --ratio 0.5 --seed 42 --arms none,hard,multi,multi_random,multi_full,multi_dropout --outdir results/parallel/e17_aug_control
+run_subset_invariant.py|--dataset imdb --ratio 0.5 --seed 123 --arms none,hard,multi,multi_random,multi_full,multi_dropout --outdir results/parallel/e17_aug_control
+run_subset_invariant.py|--dataset amazon --ratio 0.5 --seed 123 --arms none,hard,multi,multi_random,multi_full,multi_dropout --outdir results/parallel/e17_aug_control
+run_subset_invariant.py|--dataset newsgroups --ratio 0.5 --seed 123 --arms none,hard,multi,multi_random,multi_full,multi_dropout --outdir results/parallel/e17_aug_control
+run_subset_invariant.py|--dataset imdb --ratio 0.5 --seed 456 --arms none,hard,multi,multi_random,multi_full,multi_dropout --outdir results/parallel/e17_aug_control
+run_subset_invariant.py|--dataset amazon --ratio 0.5 --seed 456 --arms none,hard,multi,multi_random,multi_full,multi_dropout --outdir results/parallel/e17_aug_control
+run_subset_invariant.py|--dataset newsgroups --ratio 0.5 --seed 456 --arms none,hard,multi,multi_random,multi_full,multi_dropout --outdir results/parallel/e17_aug_control

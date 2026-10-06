@@ -1,0 +1,23 @@
+{
+  "config": {
+    "dataset": "amazon",
+    "seed": 42,
+    "n_docs": 150,
+    "max_sent": 20,
+    "distractors": 0,
+    "distractor_source": "newsgroups",
+    "teachers": "bert-base-uncased,roberta-base",
+    "teacher_epochs": 3,
+    "teacher_pool_mult": 3,
+    "max_len": 256,
+    "tag": "",
+    "out": "results/prunability"
+  },
+  "n_docs": 145,
+  "sentences_per_doc": 5.38,
+  "droppable": 0.9742432950191571,
+  "individually_sufficient": 0.8222438576748922,
+  "load_top1": 0.5739114778822866,
+  "gini": 0.46266193023810387,
+  "mean_importance": 0.030717121866906255
+}

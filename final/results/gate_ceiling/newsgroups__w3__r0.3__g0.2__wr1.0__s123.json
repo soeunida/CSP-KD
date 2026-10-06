@@ -1,0 +1,82 @@
+{
+  "config": {
+    "dataset": "newsgroups",
+    "seed": 123,
+    "ratio": 0.3,
+    "bits": 3,
+    "gate_frac": 0.2,
+    "w_rank": 1.0,
+    "arms": "random_gate,C_gate,oracle_gate,scorer_rankstab",
+    "encoder": "distilbert-base-uncased",
+    "student": "distilbert-base-uncased",
+    "teachers": "bert-base-uncased,roberta-base",
+    "scorer_epochs": 3,
+    "scorer_lr": 2e-05,
+    "scorer_bs": 4,
+    "epochs": 4,
+    "teacher_epochs": 3,
+    "teacher_pool_mult": 3,
+    "lr": 3e-05,
+    "bs": 16,
+    "max_len": 256,
+    "sent_len": 64,
+    "max_sent": 16,
+    "alts": 6,
+    "tag": "",
+    "limit": 0,
+    "out": "results/gate_ceiling"
+  },
+  "gate_budget": 586,
+  "oracle": {
+    "train_harmful_documents": 154,
+    "gate_budget": 586,
+    "oracle_purity_pct": 26.27986348122867,
+    "overlap_with_C_gate_pct": 18.771331058020476
+  },
+  "arms": {
+    "random_gate": {
+      "scorer": "fp",
+      "kd_documents": 586,
+      "acc_fp_subset": 65.30054644808743,
+      "acc_w3_subset": 65.7103825136612,
+      "acc_w4_subset": 64.89071038251366,
+      "harmful_transition_pct": 2.459016393442623,
+      "helpful_transition_pct": 2.8688524590163933,
+      "subset_moved_pct": 40.30054644808743,
+      "seconds": 332.63281655311584
+    },
+    "C_gate": {
+      "scorer": "fp",
+      "kd_documents": 586,
+      "acc_fp_subset": 65.7103825136612,
+      "acc_w3_subset": 67.07650273224044,
+      "acc_w4_subset": 65.57377049180327,
+      "harmful_transition_pct": 2.3224043715846996,
+      "helpful_transition_pct": 3.6885245901639343,
+      "subset_moved_pct": 40.30054644808743,
+      "seconds": 362.3131814002991
+    },
+    "oracle_gate": {
+      "scorer": "fp",
+      "kd_documents": 586,
+      "acc_fp_subset": 66.12021857923497,
+      "acc_w3_subset": 67.07650273224044,
+      "acc_w4_subset": 66.2568306010929,
+      "harmful_transition_pct": 2.3224043715846996,
+      "helpful_transition_pct": 3.278688524590164,
+      "subset_moved_pct": 40.30054644808743,
+      "seconds": 335.930543422699
+    },
+    "scorer_rankstab": {
+      "scorer": "stab",
+      "kd_documents": 586,
+      "acc_fp_subset": 65.30054644808743,
+      "acc_w3_subset": 65.02732240437157,
+      "acc_w4_subset": 64.48087431693989,
+      "harmful_transition_pct": 2.185792349726776,
+      "helpful_transition_pct": 1.912568306010929,
+      "subset_moved_pct": 30.327868852459016,
+      "seconds": 345.31827664375305
+    }
+  }
+}

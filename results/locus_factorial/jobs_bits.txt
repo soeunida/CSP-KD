@@ -1,0 +1,36 @@
+--dataset imdb --seed 42 --ratio 0.3 --bits 4 --gate-frac 0.2 --w-aux 50 --aux mse
+--dataset imdb --seed 123 --ratio 0.3 --bits 4 --gate-frac 0.2 --w-aux 50 --aux mse
+--dataset imdb --seed 456 --ratio 0.3 --bits 4 --gate-frac 0.2 --w-aux 50 --aux mse
+--dataset amazon --seed 42 --ratio 0.3 --bits 4 --gate-frac 0.2 --w-aux 50 --aux mse
+--dataset amazon --seed 123 --ratio 0.3 --bits 4 --gate-frac 0.2 --w-aux 50 --aux mse
+--dataset amazon --seed 456 --ratio 0.3 --bits 4 --gate-frac 0.2 --w-aux 50 --aux mse
+--dataset newsgroups --seed 42 --ratio 0.3 --bits 4 --gate-frac 0.2 --w-aux 50 --aux mse
+--dataset newsgroups --seed 123 --ratio 0.3 --bits 4 --gate-frac 0.2 --w-aux 50 --aux mse
+--dataset newsgroups --seed 456 --ratio 0.3 --bits 4 --gate-frac 0.2 --w-aux 50 --aux mse
+--dataset imdb --seed 42 --ratio 0.3 --bits 2 --gate-frac 0.2 --w-aux 50 --aux mse
+--dataset imdb --seed 123 --ratio 0.3 --bits 2 --gate-frac 0.2 --w-aux 50 --aux mse
+--dataset imdb --seed 456 --ratio 0.3 --bits 2 --gate-frac 0.2 --w-aux 50 --aux mse
+--dataset amazon --seed 42 --ratio 0.3 --bits 2 --gate-frac 0.2 --w-aux 50 --aux mse
+--dataset amazon --seed 123 --ratio 0.3 --bits 2 --gate-frac 0.2 --w-aux 50 --aux mse
+--dataset amazon --seed 456 --ratio 0.3 --bits 2 --gate-frac 0.2 --w-aux 50 --aux mse
+--dataset newsgroups --seed 42 --ratio 0.3 --bits 2 --gate-frac 0.2 --w-aux 50 --aux mse
+--dataset newsgroups --seed 123 --ratio 0.3 --bits 2 --gate-frac 0.2 --w-aux 50 --aux mse
+--dataset newsgroups --seed 456 --ratio 0.3 --bits 2 --gate-frac 0.2 --w-aux 50 --aux mse
+--dataset imdb --seed 42 --ratio 0.3 --bits 4 --gate-frac 0.025 --w-aux 50 --aux mse --arms aux_off,aux_random,aux_C,aux_QC,aux_oracle
+--dataset imdb --seed 123 --ratio 0.3 --bits 4 --gate-frac 0.025 --w-aux 50 --aux mse --arms aux_off,aux_random,aux_C,aux_QC,aux_oracle
+--dataset imdb --seed 456 --ratio 0.3 --bits 4 --gate-frac 0.025 --w-aux 50 --aux mse --arms aux_off,aux_random,aux_C,aux_QC,aux_oracle
+--dataset amazon --seed 42 --ratio 0.3 --bits 4 --gate-frac 0.025 --w-aux 50 --aux mse --arms aux_off,aux_random,aux_C,aux_QC,aux_oracle
+--dataset amazon --seed 123 --ratio 0.3 --bits 4 --gate-frac 0.025 --w-aux 50 --aux mse --arms aux_off,aux_random,aux_C,aux_QC,aux_oracle
+--dataset amazon --seed 456 --ratio 0.3 --bits 4 --gate-frac 0.025 --w-aux 50 --aux mse --arms aux_off,aux_random,aux_C,aux_QC,aux_oracle
+--dataset newsgroups --seed 42 --ratio 0.3 --bits 4 --gate-frac 0.025 --w-aux 50 --aux mse --arms aux_off,aux_random,aux_C,aux_QC,aux_oracle
+--dataset newsgroups --seed 123 --ratio 0.3 --bits 4 --gate-frac 0.025 --w-aux 50 --aux mse --arms aux_off,aux_random,aux_C,aux_QC,aux_oracle
+--dataset newsgroups --seed 456 --ratio 0.3 --bits 4 --gate-frac 0.025 --w-aux 50 --aux mse --arms aux_off,aux_random,aux_C,aux_QC,aux_oracle
+--dataset imdb --seed 42 --ratio 0.3 --bits 2 --gate-frac 0.16 --w-aux 50 --aux mse --arms aux_off,aux_random,aux_C,aux_QC,aux_oracle
+--dataset imdb --seed 123 --ratio 0.3 --bits 2 --gate-frac 0.16 --w-aux 50 --aux mse --arms aux_off,aux_random,aux_C,aux_QC,aux_oracle
+--dataset imdb --seed 456 --ratio 0.3 --bits 2 --gate-frac 0.16 --w-aux 50 --aux mse --arms aux_off,aux_random,aux_C,aux_QC,aux_oracle
+--dataset amazon --seed 42 --ratio 0.3 --bits 2 --gate-frac 0.16 --w-aux 50 --aux mse --arms aux_off,aux_random,aux_C,aux_QC,aux_oracle
+--dataset amazon --seed 123 --ratio 0.3 --bits 2 --gate-frac 0.16 --w-aux 50 --aux mse --arms aux_off,aux_random,aux_C,aux_QC,aux_oracle
+--dataset amazon --seed 456 --ratio 0.3 --bits 2 --gate-frac 0.16 --w-aux 50 --aux mse --arms aux_off,aux_random,aux_C,aux_QC,aux_oracle
+--dataset newsgroups --seed 42 --ratio 0.3 --bits 2 --gate-frac 0.16 --w-aux 50 --aux mse --arms aux_off,aux_random,aux_C,aux_QC,aux_oracle
+--dataset newsgroups --seed 123 --ratio 0.3 --bits 2 --gate-frac 0.16 --w-aux 50 --aux mse --arms aux_off,aux_random,aux_C,aux_QC,aux_oracle
+--dataset newsgroups --seed 456 --ratio 0.3 --bits 2 --gate-frac 0.16 --w-aux 50 --aux mse --arms aux_off,aux_random,aux_C,aux_QC,aux_oracle

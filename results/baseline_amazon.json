@@ -1,0 +1,613 @@
+{
+  "config": {
+    "datasets": "amazon",
+    "seeds": "42,123,456",
+    "teachers": "bert-base-uncased,roberta-base",
+    "student": "distilbert-base-uncased",
+    "arms": "baseline,kd,prune,csp_kd",
+    "ratio": 0.7,
+    "budget": "global",
+    "prunediff_anchor": "teacher_full",
+    "tau": 2.0,
+    "epochs": 4,
+    "teacher_epochs": 3,
+    "teacher_pool_mult": 3,
+    "lr": 3e-05,
+    "bs": 16,
+    "max_len": 256,
+    "out": "baseline_amazon"
+  },
+  "runs": [
+    {
+      "dataset": "amazon",
+      "seed": 42,
+      "meta": {
+        "tag": "amazon",
+        "n_labels": 2,
+        "multilabel": false,
+        "seed": 42,
+        "n_train": 1500,
+        "n_test": 375,
+        "avg_sentences": 4.916666666666667
+      },
+      "teachers": [
+        "bert-base-uncased",
+        "roberta-base"
+      ],
+      "student": "distilbert-base-uncased",
+      "config": {
+        "ratio": 0.7,
+        "budget": "global",
+        "tau": 2.0,
+        "epochs": 4,
+        "prunediff_anchor": "teacher_full",
+        "teacher_pool_mult": 3
+      },
+      "pruning": {
+        "sent_retention": 0.7021856476856477,
+        "avg_sentences": 5.064,
+        "tokens_full": 102.416,
+        "tokens_pruned": 75.71733333333333,
+        "prune_ratio_pct": 26.06884340988387
+      },
+      "teacher_disagreement": 0.16332468390464783,
+      "teacher_entropy": 0.027743550017476082,
+      "arms": {
+        "baseline": {
+          "accuracy": 0.9066666666666666,
+          "macro_f1": 0.9066427672150738,
+          "prunediff_eval": 0.13169926532109577,
+          "history": [
+            {
+              "epoch": 1,
+              "stage": 2,
+              "loss": 0.4709699631846966,
+              "hard": 0.4709699631846966,
+              "kd": 0.0,
+              "prunediff": 0.0
+            },
+            {
+              "epoch": 2,
+              "stage": 2,
+              "loss": 0.183506855305205,
+              "hard": 0.183506855305205,
+              "kd": 0.0,
+              "prunediff": 0.0
+            },
+            {
+              "epoch": 3,
+              "stage": 2,
+              "loss": 0.07962438474567805,
+              "hard": 0.07962438474567805,
+              "kd": 0.0,
+              "prunediff": 0.0
+            },
+            {
+              "epoch": 4,
+              "stage": 2,
+              "loss": 0.031190975207558022,
+              "hard": 0.031190975207558022,
+              "kd": 0.0,
+              "prunediff": 0.0
+            }
+          ],
+          "eval_input": "full"
+        },
+        "kd": {
+          "accuracy": 0.912,
+          "macro_f1": 0.9119599319868242,
+          "prunediff_eval": 0.16754624732335407,
+          "history": [
+            {
+              "epoch": 1,
+              "stage": 2,
+              "loss": 1.9002615581167506,
+              "hard": 0.48203748393249,
+              "kd": 1.4406522642424766,
+              "prunediff": 0.0
+            },
+            {
+              "epoch": 2,
+              "stage": 2,
+              "loss": 0.6737899304704463,
+              "hard": 0.22159843099739482,
+              "kd": 0.4595823711616562,
+              "prunediff": 0.0
+            },
+            {
+              "epoch": 3,
+              "stage": 2,
+              "loss": 0.3061017054009271,
+              "hard": 0.11869332553977345,
+              "kd": 0.19057862638951617,
+              "prunediff": 0.0
+            },
+            {
+              "epoch": 4,
+              "stage": 2,
+              "loss": 0.1275331874457287,
+              "hard": 0.05662585723466498,
+              "kd": 0.072251359634894,
+              "prunediff": 0.0
+            }
+          ],
+          "eval_input": "full"
+        },
+        "prune": {
+          "accuracy": 0.88,
+          "macro_f1": 0.879986345113044,
+          "prunediff_eval": 0.13759039799372355,
+          "history": [
+            {
+              "epoch": 1,
+              "stage": 2,
+              "loss": 0.46896290160874105,
+              "hard": 0.46896290160874105,
+              "kd": 0.0,
+              "prunediff": 0.0
+            },
+            {
+              "epoch": 2,
+              "stage": 2,
+              "loss": 0.20042949165911117,
+              "hard": 0.20042949165911117,
+              "kd": 0.0,
+              "prunediff": 0.0
+            },
+            {
+              "epoch": 3,
+              "stage": 2,
+              "loss": 0.0905870193952417,
+              "hard": 0.0905870193952417,
+              "kd": 0.0,
+              "prunediff": 0.0
+            },
+            {
+              "epoch": 4,
+              "stage": 2,
+              "loss": 0.04478074336781147,
+              "hard": 0.04478074336781147,
+              "kd": 0.0,
+              "prunediff": 0.0
+            }
+          ],
+          "eval_input": "pruned"
+        },
+        "csp_kd": {
+          "accuracy": 0.9013333333333333,
+          "macro_f1": 0.9013221059818362,
+          "prunediff_eval": 0.14011981644729773,
+          "history": [
+            {
+              "epoch": 1,
+              "stage": 1,
+              "loss": 1.9002615581167506,
+              "hard": 0.48203748393249,
+              "kd": 1.4406522642424766,
+              "prunediff": 0.0
+            },
+            {
+              "epoch": 2,
+              "stage": 1,
+              "loss": 0.6737899304704463,
+              "hard": 0.22159843099739482,
+              "kd": 0.4595823711616562,
+              "prunediff": 0.0
+            },
+            {
+              "epoch": 3,
+              "stage": 2,
+              "loss": 0.6029256189321267,
+              "hard": 0.18853488929341844,
+              "kd": 0.33749721656018433,
+              "prunediff": 0.14288758090201845
+            },
+            {
+              "epoch": 4,
+              "stage": 2,
+              "loss": 0.2849224705367963,
+              "hard": 0.09749008880734959,
+              "kd": 0.14608746250358193,
+              "prunediff": 0.07970527393069674
+            }
+          ],
+          "eval_input": "pruned"
+        }
+      }
+    },
+    {
+      "dataset": "amazon",
+      "seed": 123,
+      "meta": {
+        "tag": "amazon",
+        "n_labels": 2,
+        "multilabel": false,
+        "seed": 123,
+        "n_train": 1500,
+        "n_test": 375,
+        "avg_sentences": 4.952
+      },
+      "teachers": [
+        "bert-base-uncased",
+        "roberta-base"
+      ],
+      "student": "distilbert-base-uncased",
+      "config": {
+        "ratio": 0.7,
+        "budget": "global",
+        "tau": 2.0,
+        "epochs": 4,
+        "prunediff_anchor": "teacher_full",
+        "teacher_pool_mult": 3
+      },
+      "pruning": {
+        "sent_retention": 0.7157334332334334,
+        "avg_sentences": 5.04,
+        "tokens_full": 103.816,
+        "tokens_pruned": 79.25066666666666,
+        "prune_ratio_pct": 23.662377026020398
+      },
+      "teacher_disagreement": 0.21100392937660217,
+      "teacher_entropy": 0.029160240665078163,
+      "arms": {
+        "baseline": {
+          "accuracy": 0.92,
+          "macro_f1": 0.919953893442623,
+          "prunediff_eval": 0.13615188107887904,
+          "history": [
+            {
+              "epoch": 1,
+              "stage": 2,
+              "loss": 0.472857784242072,
+              "hard": 0.472857784242072,
+              "kd": 0.0,
+              "prunediff": 0.0
+            },
+            {
+              "epoch": 2,
+              "stage": 2,
+              "loss": 0.22217692151427904,
+              "hard": 0.22217692151427904,
+              "kd": 0.0,
+              "prunediff": 0.0
+            },
+            {
+              "epoch": 3,
+              "stage": 2,
+              "loss": 0.09684149744583571,
+              "hard": 0.09684149744583571,
+              "kd": 0.0,
+              "prunediff": 0.0
+            },
+            {
+              "epoch": 4,
+              "stage": 2,
+              "loss": 0.05378350369295383,
+              "hard": 0.05378350369295383,
+              "kd": 0.0,
+              "prunediff": 0.0
+            }
+          ],
+          "eval_input": "full"
+        },
+        "kd": {
+          "accuracy": 0.9093333333333333,
+          "macro_f1": 0.9093172119487909,
+          "prunediff_eval": 0.21441747093200683,
+          "history": [
+            {
+              "epoch": 1,
+              "stage": 2,
+              "loss": 1.8444677876665236,
+              "hard": 0.4811724488563994,
+              "kd": 1.3858648005952225,
+              "prunediff": 0.0
+            },
+            {
+              "epoch": 2,
+              "stage": 2,
+              "loss": 0.8052740278257493,
+              "hard": 0.29561597061779427,
+              "kd": 0.5190762088515182,
+              "prunediff": 0.0
+            },
+            {
+              "epoch": 3,
+              "stage": 2,
+              "loss": 0.3324520238006408,
+              "hard": 0.1480002258817586,
+              "kd": 0.18829419140882314,
+              "prunediff": 0.0
+            },
+            {
+              "epoch": 4,
+              "stage": 2,
+              "loss": 0.1771130825670317,
+              "hard": 0.08992104725342522,
+              "kd": 0.08888818681279713,
+              "prunediff": 0.0
+            }
+          ],
+          "eval_input": "full"
+        },
+        "prune": {
+          "accuracy": 0.8906666666666667,
+          "macro_f1": 0.8906542255474401,
+          "prunediff_eval": 0.118218962987264,
+          "history": [
+            {
+              "epoch": 1,
+              "stage": 2,
+              "loss": 0.4929442594739351,
+              "hard": 0.4929442594739351,
+              "kd": 0.0,
+              "prunediff": 0.0
+            },
+            {
+              "epoch": 2,
+              "stage": 2,
+              "loss": 0.21935414158283395,
+              "hard": 0.21935414158283395,
+              "kd": 0.0,
+              "prunediff": 0.0
+            },
+            {
+              "epoch": 3,
+              "stage": 2,
+              "loss": 0.1273611723445356,
+              "hard": 0.1273611723445356,
+              "kd": 0.0,
+              "prunediff": 0.0
+            },
+            {
+              "epoch": 4,
+              "stage": 2,
+              "loss": 0.07476829968273957,
+              "hard": 0.07476829968273957,
+              "kd": 0.0,
+              "prunediff": 0.0
+            }
+          ],
+          "eval_input": "pruned"
+        },
+        "csp_kd": {
+          "accuracy": 0.9013333333333333,
+          "macro_f1": 0.9012884085912878,
+          "prunediff_eval": 0.13663364052772523,
+          "history": [
+            {
+              "epoch": 1,
+              "stage": 1,
+              "loss": 1.8444677876665236,
+              "hard": 0.4811724488563994,
+              "kd": 1.3858648005952225,
+              "prunediff": 0.0
+            },
+            {
+              "epoch": 2,
+              "stage": 1,
+              "loss": 0.8052740278257493,
+              "hard": 0.29561597061779427,
+              "kd": 0.5190762088515182,
+              "prunediff": 0.0
+            },
+            {
+              "epoch": 3,
+              "stage": 2,
+              "loss": 0.8080651605541401,
+              "hard": 0.2730785451329095,
+              "kd": 0.4392045477821313,
+              "prunediff": 0.17462187323798525
+            },
+            {
+              "epoch": 4,
+              "stage": 2,
+              "loss": 0.3888803154745318,
+              "hard": 0.14239434335886084,
+              "kd": 0.2004671571776271,
+              "prunediff": 0.08839423675090075
+            }
+          ],
+          "eval_input": "pruned"
+        }
+      }
+    },
+    {
+      "dataset": "amazon",
+      "seed": 456,
+      "meta": {
+        "tag": "amazon",
+        "n_labels": 2,
+        "multilabel": false,
+        "seed": 456,
+        "n_train": 1500,
+        "n_test": 375,
+        "avg_sentences": 4.959333333333333
+      },
+      "teachers": [
+        "bert-base-uncased",
+        "roberta-base"
+      ],
+      "student": "distilbert-base-uncased",
+      "config": {
+        "ratio": 0.7,
+        "budget": "global",
+        "tau": 2.0,
+        "epochs": 4,
+        "prunediff_anchor": "teacher_full",
+        "teacher_pool_mult": 3
+      },
+      "pruning": {
+        "sent_retention": 0.7033804491804492,
+        "avg_sentences": 5.002666666666666,
+        "tokens_full": 105.25333333333333,
+        "tokens_pruned": 78.232,
+        "prune_ratio_pct": 25.672662781859646
+      },
+      "teacher_disagreement": 0.17314986884593964,
+      "teacher_entropy": 0.036038994789123535,
+      "arms": {
+        "baseline": {
+          "accuracy": 0.9253333333333333,
+          "macro_f1": 0.9252690314866481,
+          "prunediff_eval": 0.17341202255090077,
+          "history": [
+            {
+              "epoch": 1,
+              "stage": 2,
+              "loss": 0.4444553802939171,
+              "hard": 0.4444553802939171,
+              "kd": 0.0,
+              "prunediff": 0.0
+            },
+            {
+              "epoch": 2,
+              "stage": 2,
+              "loss": 0.14312678221811323,
+              "hard": 0.14312678221811323,
+              "kd": 0.0,
+              "prunediff": 0.0
+            },
+            {
+              "epoch": 3,
+              "stage": 2,
+              "loss": 0.06767243974188224,
+              "hard": 0.06767243974188224,
+              "kd": 0.0,
+              "prunediff": 0.0
+            },
+            {
+              "epoch": 4,
+              "stage": 2,
+              "loss": 0.03713290836226116,
+              "hard": 0.03713290836226116,
+              "kd": 0.0,
+              "prunediff": 0.0
+            }
+          ],
+          "eval_input": "full"
+        },
+        "kd": {
+          "accuracy": 0.9253333333333333,
+          "macro_f1": 0.9253200568990043,
+          "prunediff_eval": 0.20373152999083202,
+          "history": [
+            {
+              "epoch": 1,
+              "stage": 2,
+              "loss": 1.7151792287192447,
+              "hard": 0.44835521122242544,
+              "kd": 1.2939331363490287,
+              "prunediff": 0.0
+            },
+            {
+              "epoch": 2,
+              "stage": 2,
+              "loss": 0.4501989940577682,
+              "hard": 0.16265552760438717,
+              "kd": 0.2945738718349566,
+              "prunediff": 0.0
+            },
+            {
+              "epoch": 3,
+              "stage": 2,
+              "loss": 0.18986846004771266,
+              "hard": 0.08230846689300651,
+              "kd": 0.11032030655645785,
+              "prunediff": 0.0
+            },
+            {
+              "epoch": 4,
+              "stage": 2,
+              "loss": 0.10727919739710683,
+              "hard": 0.06072085560547148,
+              "kd": 0.04766382837786953,
+              "prunediff": 0.0
+            }
+          ],
+          "eval_input": "full"
+        },
+        "prune": {
+          "accuracy": 0.9306666666666666,
+          "macro_f1": 0.9306543385490754,
+          "prunediff_eval": 0.22658566845953465,
+          "history": [
+            {
+              "epoch": 1,
+              "stage": 2,
+              "loss": 0.4463709893220283,
+              "hard": 0.4463709893220283,
+              "kd": 0.0,
+              "prunediff": 0.0
+            },
+            {
+              "epoch": 2,
+              "stage": 2,
+              "loss": 0.18717700607599097,
+              "hard": 0.18717700607599097,
+              "kd": 0.0,
+              "prunediff": 0.0
+            },
+            {
+              "epoch": 3,
+              "stage": 2,
+              "loss": 0.07564618233393164,
+              "hard": 0.07564618233393164,
+              "kd": 0.0,
+              "prunediff": 0.0
+            },
+            {
+              "epoch": 4,
+              "stage": 2,
+              "loss": 0.030513901270906182,
+              "hard": 0.030513901270906182,
+              "kd": 0.0,
+              "prunediff": 0.0
+            }
+          ],
+          "eval_input": "pruned"
+        },
+        "csp_kd": {
+          "accuracy": 0.9306666666666666,
+          "macro_f1": 0.9306622290493258,
+          "prunediff_eval": 0.21762082720113296,
+          "history": [
+            {
+              "epoch": 1,
+              "stage": 1,
+              "loss": 1.7151792287192447,
+              "hard": 0.44835521122242544,
+              "kd": 1.2939331363490287,
+              "prunediff": 0.0
+            },
+            {
+              "epoch": 2,
+              "stage": 1,
+              "loss": 0.4501989940577682,
+              "hard": 0.16265552760438717,
+              "kd": 0.2945738718349566,
+              "prunediff": 0.0
+            },
+            {
+              "epoch": 3,
+              "stage": 2,
+              "loss": 0.4335292957207941,
+              "hard": 0.14178505488869517,
+              "kd": 0.2362600269063594,
+              "prunediff": 0.10870347633720079
+            },
+            {
+              "epoch": 4,
+              "stage": 2,
+              "loss": 0.23649903408628195,
+              "hard": 0.09069314553214118,
+              "kd": 0.11210289306225295,
+              "prunediff": 0.06727423956815867
+            }
+          ],
+          "eval_input": "pruned"
+        }
+      }
+    }
+  ]
+}

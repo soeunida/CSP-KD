@@ -1,0 +1,45 @@
+{
+  "dataset": "amazon",
+  "ratio": 0.3,
+  "wide_ratio": 0.4,
+  "seed": 42,
+  "n_train": 1500,
+  "n_test": 375,
+  "arms": {
+    "none": {
+      "accuracy": 90.4,
+      "macro_f1": 90.39993173284788,
+      "tokens_test": 102.42
+    },
+    "w4": {
+      "accuracy": 88.0,
+      "macro_f1": 88.0,
+      "tokens_test": 35.26
+    },
+    "w3": {
+      "accuracy": 84.0,
+      "macro_f1": 83.9166237776634,
+      "tokens_test": 34.89
+    },
+    "w3_train_on_q": {
+      "accuracy": 83.46666666666667,
+      "macro_f1": 83.46560846560847,
+      "tokens_test": 34.89
+    },
+    "w3_multiview": {
+      "accuracy": 87.2,
+      "macro_f1": 87.19918074756785,
+      "tokens_test": 34.89
+    },
+    "w3_budget04": {
+      "accuracy": 84.53333333333333,
+      "macro_f1": 84.52794218074209,
+      "tokens_test": 41.86
+    }
+  },
+  "w3_minus_w4": -4.0,
+  "best_defense": "w3_multiview",
+  "best_defense_minus_w3": 3.2,
+  "best_defense_minus_w4": -0.8,
+  "runtime_s": 1074.2
+}

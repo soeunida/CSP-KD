@@ -1,0 +1,89 @@
+{
+  "dataset": "newsgroups",
+  "seed": 123,
+  "ratios": [
+    0.3,
+    0.2
+  ],
+  "head_val_rho": {
+    "evidence_head": 0.4761,
+    "loo_head": 0.1827
+  },
+  "n_train": 2930,
+  "n_test": 732,
+  "cells": {
+    "0.3": {
+      "arms": {
+        "random": {
+          "accuracy": 52.322404371584696,
+          "macro_f1": 49.33194970223268
+        },
+        "evidence_head": {
+          "accuracy": 62.704918032786885,
+          "macro_f1": 59.857952826449946
+        },
+        "loo_head": {
+          "accuracy": 60.10928961748634,
+          "macro_f1": 57.8810743635017
+        },
+        "oracle": {
+          "accuracy": 69.39890710382514,
+          "macro_f1": 66.46167272076205
+        },
+        "mmr": {
+          "accuracy": 62.704918032786885,
+          "macro_f1": 59.974719271626306
+        },
+        "none": {
+          "accuracy": 69.94535519125684,
+          "macro_f1": 67.07743908544843
+        }
+      },
+      "random_to_oracle_span": 17.077,
+      "pct_of_span_closed": {
+        "evidence_head": 60.8,
+        "loo_head": 45.6,
+        "mmr": 60.8
+      },
+      "loo_minus_evidence": -2.596,
+      "mmr_minus_evidence": 0.0
+    },
+    "0.2": {
+      "arms": {
+        "random": {
+          "accuracy": 48.36065573770492,
+          "macro_f1": 45.09737212135306
+        },
+        "evidence_head": {
+          "accuracy": 61.338797814207645,
+          "macro_f1": 58.73659112240263
+        },
+        "loo_head": {
+          "accuracy": 58.606557377049185,
+          "macro_f1": 56.12435452236908
+        },
+        "oracle": {
+          "accuracy": 69.53551912568307,
+          "macro_f1": 66.85406374242248
+        },
+        "mmr": {
+          "accuracy": 61.612021857923494,
+          "macro_f1": 58.92738599674669
+        },
+        "none": {
+          "accuracy": 69.94535519125684,
+          "macro_f1": 67.07743908544843
+        }
+      },
+      "random_to_oracle_span": 21.175,
+      "pct_of_span_closed": {
+        "evidence_head": 61.3,
+        "loo_head": 48.4,
+        "mmr": 62.6
+      },
+      "loo_minus_evidence": -2.732,
+      "mmr_minus_evidence": 0.273
+    }
+  },
+  "runtime_s": 6401.9
+}

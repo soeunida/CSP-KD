@@ -1,0 +1,98 @@
+{
+  "dataset": "imdb",
+  "ratio": 0.5,
+  "seed": 42,
+  "where": "all",
+  "bits_tested": [
+    8,
+    4,
+    3
+  ],
+  "n_test": 250,
+  "encoder": "distilbert-base-uncased",
+  "student": "distilbert-base-uncased",
+  "rank_head_val_rho": 0.363010228057111,
+  "margin": {
+    "mean": -0.065275,
+    "median": -0.022025,
+    "p10": -0.551691,
+    "frac_below_0_01": 0.0488,
+    "n": 246
+  },
+  "mean_score_range": 1.0,
+  "arms": {
+    "head_w8": {
+      "where": "head",
+      "bits": 8,
+      "subset_overlap": 1.0,
+      "top1_agreement": 1.0,
+      "subset_changed_frac": 0.0,
+      "max_score_shift": 0.0
+    },
+    "head_w4": {
+      "where": "head",
+      "bits": 4,
+      "subset_overlap": 1.0,
+      "top1_agreement": 1.0,
+      "subset_changed_frac": 0.0,
+      "max_score_shift": 0.0
+    },
+    "head_w3": {
+      "where": "head",
+      "bits": 3,
+      "subset_overlap": 1.0,
+      "top1_agreement": 1.0,
+      "subset_changed_frac": 0.0,
+      "max_score_shift": 0.0
+    },
+    "encoder_w8": {
+      "where": "encoder",
+      "bits": 8,
+      "subset_overlap": 0.9876,
+      "top1_agreement": 0.9756,
+      "subset_changed_frac": 0.061,
+      "max_score_shift": 0.035415
+    },
+    "encoder_w4": {
+      "where": "encoder",
+      "bits": 4,
+      "subset_overlap": 0.7974,
+      "top1_agreement": 0.5203,
+      "subset_changed_frac": 0.6341,
+      "max_score_shift": 0.404904
+    },
+    "encoder_w3": {
+      "where": "encoder",
+      "bits": 3,
+      "subset_overlap": 0.6508,
+      "top1_agreement": 0.2642,
+      "subset_changed_frac": 0.8455,
+      "max_score_shift": 0.670369
+    },
+    "both_w8": {
+      "where": "both",
+      "bits": 8,
+      "subset_overlap": 0.9876,
+      "top1_agreement": 0.9756,
+      "subset_changed_frac": 0.061,
+      "max_score_shift": 0.035415
+    },
+    "both_w4": {
+      "where": "both",
+      "bits": 4,
+      "subset_overlap": 0.7974,
+      "top1_agreement": 0.5203,
+      "subset_changed_frac": 0.6341,
+      "max_score_shift": 0.404904
+    },
+    "both_w3": {
+      "where": "both",
+      "bits": 3,
+      "subset_overlap": 0.6508,
+      "top1_agreement": 0.2642,
+      "subset_changed_frac": 0.8455,
+      "max_score_shift": 0.670369
+    }
+  },
+  "runtime_s": 4559.1
+}

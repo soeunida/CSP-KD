@@ -1,0 +1,67 @@
+{
+  "config": {
+    "dataset": "imdb",
+    "seed": 42,
+    "ratio": 0.3,
+    "bits": 2,
+    "gate_frac": 0.2,
+    "w_rank": 50.0,
+    "arms": "random_gate,scorer_rankstab,scorer_stabmse",
+    "encoder": "distilbert-base-uncased",
+    "student": "distilbert-base-uncased",
+    "teachers": "bert-base-uncased,roberta-base",
+    "scorer_epochs": 3,
+    "scorer_lr": 2e-05,
+    "scorer_bs": 4,
+    "epochs": 4,
+    "teacher_epochs": 3,
+    "teacher_pool_mult": 3,
+    "lr": 3e-05,
+    "bs": 16,
+    "max_len": 256,
+    "sent_len": 64,
+    "max_sent": 16,
+    "alts": 6,
+    "tag": "",
+    "limit": 0,
+    "out": "results/gate_ceiling",
+    "print_out": false
+  },
+  "gate_budget": 300,
+  "oracle": {},
+  "arms": {
+    "random_gate": {
+      "scorer": "fp",
+      "kd_documents": 300,
+      "acc_fp_subset": 88.4,
+      "acc_w2_subset": 78.0,
+      "acc_w4_subset": 89.2,
+      "harmful_transition_pct": 15.6,
+      "helpful_transition_pct": 5.2,
+      "subset_moved_pct": 86.4,
+      "seconds": 190.560448884964
+    },
+    "scorer_rankstab": {
+      "scorer": "rank",
+      "kd_documents": 300,
+      "acc_fp_subset": 86.8,
+      "acc_w2_subset": 85.6,
+      "acc_w4_subset": 84.8,
+      "harmful_transition_pct": 4.8,
+      "helpful_transition_pct": 3.5999999999999996,
+      "subset_moved_pct": 53.6,
+      "seconds": 193.74939632415771
+    },
+    "scorer_stabmse": {
+      "scorer": "mse",
+      "kd_documents": 300,
+      "acc_fp_subset": 88.4,
+      "acc_w2_subset": 87.2,
+      "acc_w4_subset": 88.4,
+      "harmful_transition_pct": 3.2,
+      "helpful_transition_pct": 2.0,
+      "subset_moved_pct": 45.2,
+      "seconds": 202.31737780570984
+    }
+  }
+}

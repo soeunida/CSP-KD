@@ -1,0 +1,57 @@
+{
+  "config": {
+    "dataset": "imdb",
+    "seed": 42,
+    "ratio": 0.5,
+    "mults": "2.0",
+    "encoder": "distilbert-base-uncased",
+    "student": "distilbert-base-uncased",
+    "teachers": "bert-base-uncased,roberta-base",
+    "head_epochs": 5,
+    "epochs": 1,
+    "teacher_epochs": 1,
+    "teacher_pool_mult": 1,
+    "lr": 3e-05,
+    "bs": 16,
+    "max_len": 256,
+    "emb_len": 128,
+    "tag": "",
+    "out": "results/cascade/smoke"
+  },
+  "head_rho": 0.41374741486934286,
+  "gap_span": 4.800000000000011,
+  "arms": {
+    "evidence_learned": {
+      "accuracy": 0.88,
+      "macro_f1": 0.8797228815190199,
+      "teacher_calls_per_doc": 0.0,
+      "recall_of_teacher_selection": 0.6347917767417767,
+      "note": "head only, no teacher at serving",
+      "gap_recovered_pct": 0.0
+    },
+    "evidence_teacher": {
+      "accuracy": 0.928,
+      "macro_f1": 0.9279953917050692,
+      "teacher_calls_per_doc": 10.78,
+      "recall_of_teacher_selection": 1.0,
+      "note": "teacher scores every sentence",
+      "gap_recovered_pct": 100.0
+    },
+    "cascade_x2.0": {
+      "accuracy": 0.928,
+      "macro_f1": 0.9279953917050692,
+      "teacher_calls_per_doc": 10.78,
+      "recall_of_teacher_selection": 1.0,
+      "note": "head shortlist at 2.0x budget",
+      "gap_recovered_pct": 100.0
+    },
+    "cascade_x2.0_random": {
+      "accuracy": 0.928,
+      "macro_f1": 0.9279953917050692,
+      "teacher_calls_per_doc": 10.78,
+      "recall_of_teacher_selection": 1.0,
+      "note": "random shortlist \u2014 the control",
+      "gap_recovered_pct": 100.0
+    }
+  }
+}

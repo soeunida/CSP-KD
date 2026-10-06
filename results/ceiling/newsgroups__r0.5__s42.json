@@ -1,0 +1,124 @@
+{
+  "config": {
+    "dataset": "newsgroups",
+    "seed": 42,
+    "ratio": 0.5,
+    "encoder": "distilbert-base-uncased",
+    "student": "distilbert-base-uncased",
+    "teachers": "bert-base-uncased,roberta-base",
+    "candidates": 24,
+    "head_epochs": 20,
+    "head_hidden": 64,
+    "epochs": 4,
+    "teacher_epochs": 3,
+    "teacher_pool_mult": 3,
+    "lr": 3e-05,
+    "bs": 16,
+    "max_len": 256,
+    "emb_len": 128,
+    "tag": "",
+    "limit": 0,
+    "out": "results/ceiling"
+  },
+  "arms": {
+    "unpruned": {
+      "accuracy": 0.6602475928473177,
+      "macro_f1": 0.6328464728023551,
+      "tokens": 214.80880330123796,
+      "token_retention_pct": 83.67679365589669,
+      "head_rho": null,
+      "note": "reads everything"
+    },
+    "evidence_teacher": {
+      "accuracy": 0.6588720770288858,
+      "macro_f1": 0.6309040724172604,
+      "tokens": 106.1939477303989,
+      "token_retention_pct": 41.3668756362857,
+      "head_rho": null,
+      "note": "teacher-scored selection, not deployable at serving"
+    },
+    "oracle_select": {
+      "accuracy": 0.7414030261348006,
+      "macro_f1": 0.712687837166074,
+      "tokens": 104.89270976616231,
+      "token_retention_pct": 40.85999035524835,
+      "head_rho": null,
+      "note": "LOOSE BOUND: best subset per document, chosen using the label"
+    },
+    "oracle_teacher": {
+      "accuracy": 0.6671251719394773,
+      "macro_f1": 0.6384941089113582,
+      "tokens": 105.43878954607978,
+      "token_retention_pct": 41.07271071103252,
+      "head_rho": null,
+      "note": "BOUND: best subset per document by agreement with the teacher \u2014 no label used"
+    },
+    "head_on_oracle": {
+      "accuracy": 0.6052269601100413,
+      "macro_f1": 0.578330756432021,
+      "tokens": 103.92434662998625,
+      "token_retention_pct": 40.48277340191823,
+      "head_rho": 0.07711450640932248,
+      "note": "fitted to the label-oracle selection (loose bound)"
+    },
+    "head_on_teacher_oracle": {
+      "accuracy": 0.5983493810178817,
+      "macro_f1": 0.5762967765548626,
+      "tokens": 103.63686382393398,
+      "token_retention_pct": 40.370787118898356,
+      "head_rho": 0.05285529389158121,
+      "note": "fitted to the label-free oracle \u2014 the one a deployable selector could chase"
+    },
+    "head_on_evidence": {
+      "accuracy": 0.6341127922971114,
+      "macro_f1": 0.6065567560948706,
+      "tokens": 107.18156808803302,
+      "token_retention_pct": 41.75159406311954,
+      "head_rho": 0.5203330750191726,
+      "note": "fitted to teacher evidence \u2014 the deployable arm every attempt has used"
+    }
+  },
+  "decomposition": {
+    "representation_cost": 6.877579092159564,
+    "target_cost": -3.5763411279229658,
+    "total_gap": 3.3012379642365985,
+    "label_oracle_cost": 13.61760660247593,
+    "label_free_headroom": 0.8253094910591443
+  },
+  "oracle_search": {
+    "train": {
+      "improved_documents": 1083,
+      "n": 2918,
+      "mean_prob_gain": 0.01915358379483223,
+      "median_prob_gain": 0.00011730194091796875,
+      "correct_prob_sd": 0.27694976329803467,
+      "vacuous": false
+    },
+    "test": {
+      "improved_documents": 373,
+      "n": 727,
+      "mean_prob_gain": 0.06111938878893852,
+      "median_prob_gain": 0.0012417435646057129,
+      "correct_prob_sd": 0.34255337715148926,
+      "vacuous": false
+    },
+    "train_tf": {
+      "improved_documents": 985,
+      "n": 2918,
+      "mean_prob_gain": 0.006801309995353222,
+      "median_prob_gain": 0.00017417175695300102,
+      "correct_prob_sd": 0.04531282186508179,
+      "vacuous": false
+    },
+    "test_tf": {
+      "improved_documents": 350,
+      "n": 727,
+      "mean_prob_gain": 0.021376194432377815,
+      "median_prob_gain": 0.0007983236573636532,
+      "correct_prob_sd": 0.06321442872285843,
+      "vacuous": false
+    }
+  },
+  "ordering_holds": true,
+  "vacuous": false
+}

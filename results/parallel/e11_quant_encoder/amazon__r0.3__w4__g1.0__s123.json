@@ -1,0 +1,39 @@
+{
+  "dataset": "amazon",
+  "ratio": 0.3,
+  "seed": 123,
+  "bits": 4,
+  "margin_gamma": 1.0,
+  "encoder": "distilbert-base-uncased",
+  "n_test": 375,
+  "enc_docs": 600,
+  "enc_epochs": 2,
+  "arms": {
+    "fp_ref": {
+      "subset_overlap": 1.0,
+      "top1_agreement": 1.0,
+      "accuracy": 85.86666666666667,
+      "macro_f1": 85.86626464041645,
+      "tokens_test": 33.38
+    },
+    "w8_noloss": {
+      "subset_overlap": 0.978,
+      "top1_agreement": 0.969,
+      "accuracy": 86.4,
+      "macro_f1": 86.4,
+      "tokens_test": 33.28
+    },
+    "w4_noloss": {
+      "subset_overlap": 0.7932,
+      "top1_agreement": 0.7465,
+      "accuracy": 86.66666666666667,
+      "macro_f1": 86.66657185117761,
+      "tokens_test": 32.21
+    }
+  },
+  "best_w4_vs_w8": null,
+  "runtime_s": 997.8,
+  "measured_eps": 0.29533,
+  "margin": 0.29533,
+  "encoder_bytes_ratio_w4_over_w8": 0.5
+}

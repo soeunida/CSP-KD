@@ -1,0 +1,65 @@
+{
+  "dataset": "imdb",
+  "ratio": 0.3,
+  "seed": 1011,
+  "teachers": [
+    "bert-base-uncased",
+    "distilbert-base-uncased"
+  ],
+  "student": "distilbert-base-uncased",
+  "n_train": 1500,
+  "n_test": 250,
+  "arms": {
+    "s1_only": {
+      "pruned": {
+        "accuracy": 77.60000000000001,
+        "macro_f1": 77.42518059855522
+      },
+      "full": {
+        "accuracy": 88.4,
+        "macro_f1": 88.37749883774988
+      }
+    },
+    "s2_only": {
+      "pruned": {
+        "accuracy": 81.2,
+        "macro_f1": 81.18524923540056
+      },
+      "full": {
+        "accuracy": 88.8,
+        "macro_f1": 88.79928315412187
+      }
+    },
+    "two_stage": {
+      "pruned": {
+        "accuracy": 82.39999999999999,
+        "macro_f1": 82.38985655737704
+      },
+      "full": {
+        "accuracy": 88.0,
+        "macro_f1": 88.0
+      }
+    },
+    "prunediff": {
+      "pruned": {
+        "accuracy": 81.6,
+        "macro_f1": 81.59528839382881
+      },
+      "full": {
+        "accuracy": 85.6,
+        "macro_f1": 85.59907834101382
+      }
+    },
+    "prunediff_ad": {
+      "pruned": {
+        "accuracy": 81.2,
+        "macro_f1": 81.19729241010705
+      },
+      "full": {
+        "accuracy": 86.0,
+        "macro_f1": 85.99977599641595
+      }
+    }
+  },
+  "runtime_s": 311.9
+}

@@ -1,0 +1,20 @@
+{
+  "dataset": "newsgroups",
+  "model": "google/bert_uncased_L-4_H-512_A-8",
+  "train_size": "paper",
+  "seed": 42,
+  "n_train": 3000,
+  "n_train_paper": 3000,
+  "n_test": 749,
+  "n_labels": 20,
+  "params_M": 28.8,
+  "epochs": 3,
+  "lr": 2e-05,
+  "bs": 16,
+  "max_len": 256,
+  "paper_claim": null,
+  "delta_vs_paper": null,
+  "runtime_s": 32.8,
+  "accuracy": 53.13751668891856,
+  "macro_f1": 47.5595949226779
+}

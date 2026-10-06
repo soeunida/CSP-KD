@@ -1,0 +1,71 @@
+{
+  "config": {
+    "dataset": "newsgroups",
+    "seed": 42,
+    "ratio": 0.3,
+    "bits": 3,
+    "gate_frac": 0.03,
+    "w_rank": 1.0,
+    "arms": "random_gate,oracle_gate,C_gate",
+    "encoder": "distilbert-base-uncased",
+    "student": "distilbert-base-uncased",
+    "teachers": "bert-base-uncased,roberta-base",
+    "scorer_epochs": 3,
+    "scorer_lr": 2e-05,
+    "scorer_bs": 4,
+    "epochs": 4,
+    "teacher_epochs": 3,
+    "teacher_pool_mult": 3,
+    "lr": 3e-05,
+    "bs": 16,
+    "max_len": 256,
+    "sent_len": 64,
+    "max_sent": 16,
+    "alts": 6,
+    "tag": "",
+    "limit": 0,
+    "out": "results/gate_ceiling"
+  },
+  "gate_budget": 87,
+  "oracle": {
+    "train_harmful_documents": 133,
+    "gate_budget": 87,
+    "oracle_purity_pct": 100.0,
+    "overlap_with_C_gate_pct": 1.1494252873563218
+  },
+  "arms": {
+    "random_gate": {
+      "scorer": "fp",
+      "kd_documents": 87,
+      "acc_fp_subset": 64.0990371389271,
+      "acc_w3_subset": 63.68638239339752,
+      "acc_w4_subset": 63.68638239339752,
+      "harmful_transition_pct": 2.613480055020633,
+      "helpful_transition_pct": 2.200825309491059,
+      "subset_moved_pct": 36.86382393397524,
+      "seconds": 192.71504139900208
+    },
+    "oracle_gate": {
+      "scorer": "fp",
+      "kd_documents": 87,
+      "acc_fp_subset": 63.54883081155434,
+      "acc_w3_subset": 62.72352132049519,
+      "acc_w4_subset": 63.54883081155434,
+      "harmful_transition_pct": 3.0261348005502064,
+      "helpful_transition_pct": 2.200825309491059,
+      "subset_moved_pct": 36.86382393397524,
+      "seconds": 308.36502861976624
+    },
+    "C_gate": {
+      "scorer": "fp",
+      "kd_documents": 87,
+      "acc_fp_subset": 64.78679504814305,
+      "acc_w3_subset": 63.411279229711134,
+      "acc_w4_subset": 64.51169188445667,
+      "harmful_transition_pct": 3.1636863823933976,
+      "helpful_transition_pct": 1.7881705639614855,
+      "subset_moved_pct": 36.86382393397524,
+      "seconds": 334.77051615715027
+    }
+  }
+}

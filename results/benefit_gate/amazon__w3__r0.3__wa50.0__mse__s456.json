@@ -1,0 +1,144 @@
+{
+  "config": {
+    "dataset": "amazon",
+    "seed": 456,
+    "ratio": 0.3,
+    "bits": 3,
+    "w_aux": 50.0,
+    "aux": "mse",
+    "arms": "aux_random,aux_harm,aux_benefit,aux_pred",
+    "encoder": "distilbert-base-uncased",
+    "student": "distilbert-base-uncased",
+    "teachers": "bert-base-uncased,roberta-base",
+    "scorer_epochs": 3,
+    "scorer_lr": 2e-05,
+    "scorer_bs": 4,
+    "epochs": 4,
+    "teacher_epochs": 3,
+    "teacher_pool_mult": 3,
+    "lr": 3e-05,
+    "bs": 16,
+    "max_len": 256,
+    "sent_len": 64,
+    "max_sent": 16,
+    "alts": 6,
+    "kd_frac": 0.2,
+    "tag": "",
+    "limit": 0,
+    "out": "results/benefit_gate",
+    "print_out": false
+  },
+  "n_train": 1500,
+  "gate_k": 31,
+  "labels": {
+    "harm": 48,
+    "benefit": 31,
+    "overlap": 31,
+    "harm_prevalence": 0.032,
+    "benefit_prevalence": 0.020666666666666667
+  },
+  "prediction": {
+    "harm": {
+      "positives": 48,
+      "prevalence": 0.032,
+      "gate_k": 48,
+      "auroc": {
+        "Q": 0.5839502984389348,
+        "C": 0.5704918503213958,
+        "QxC": 0.6141528925619835,
+        "n_sent": 0.610221533516988,
+        "neg_margin": 0.6105084940312213,
+        "subset_moved": 0.8489152892561983,
+        "learned": 0.8152622450810358
+      },
+      "auprc": {
+        "Q": 0.045362225015015134,
+        "C": 0.05052964349067515,
+        "QxC": 0.04115646087999602,
+        "n_sent": 0.05238176873148176,
+        "neg_margin": 0.08783230047354941,
+        "subset_moved": 0.10413102514302149,
+        "learned": 0.20029254839690083
+      },
+      "prec_at_k": {
+        "Q": 0.10416666666666667,
+        "C": 0.10416666666666667,
+        "QxC": 0.020833333333333332,
+        "n_sent": 0.10416666666666667,
+        "neg_margin": 0.08333333333333333,
+        "subset_moved": 0.0625,
+        "learned": 0.13043478260869565
+      }
+    },
+    "benefit": {
+      "positives": 31,
+      "prevalence": 0.020666666666666667,
+      "gate_k": 31,
+      "auroc": {
+        "Q": 0.6231801313160148,
+        "C": 0.5171830738487889,
+        "QxC": 0.5953797843606579,
+        "n_sent": 0.5673598454072334,
+        "neg_margin": 0.5786688333077142,
+        "subset_moved": 0.851358176508048,
+        "learned": 0.8767029972752044
+      },
+      "auprc": {
+        "Q": 0.03714798748145745,
+        "C": 0.028155713934832762,
+        "QxC": 0.02620281062862259,
+        "n_sent": 0.03168658424968795,
+        "neg_margin": 0.0939089910855106,
+        "subset_moved": 0.06270312382438609,
+        "learned": 0.10474330564048297
+      },
+      "prec_at_k": {
+        "Q": 0.06451612903225806,
+        "C": 0.06451612903225806,
+        "QxC": 0.0,
+        "n_sent": 0.06451612903225806,
+        "neg_margin": 0.12903225806451613,
+        "subset_moved": 0.06451612903225806,
+        "learned": 0.125
+      }
+    }
+  },
+  "arms": {
+    "aux_random": {
+      "aux_documents": 31,
+      "gate_benefit_purity_pct": 0.0,
+      "acc_fp_subset": 89.06666666666668,
+      "acc_w3_subset": 88.8,
+      "harmful_transition_pct": 2.933333333333333,
+      "subset_moved_pct": 33.86666666666667,
+      "seconds": 280.1637282371521
+    },
+    "aux_harm": {
+      "aux_documents": 31,
+      "gate_benefit_purity_pct": 61.29032258064516,
+      "acc_fp_subset": 88.26666666666667,
+      "acc_w3_subset": 87.2,
+      "harmful_transition_pct": 4.533333333333333,
+      "subset_moved_pct": 34.4,
+      "seconds": 330.9256954193115
+    },
+    "aux_benefit": {
+      "aux_documents": 31,
+      "gate_benefit_purity_pct": 100.0,
+      "acc_fp_subset": 87.2,
+      "acc_w3_subset": 86.4,
+      "harmful_transition_pct": 3.2,
+      "subset_moved_pct": 34.13333333333333,
+      "seconds": 383.17509746551514
+    },
+    "aux_pred": {
+      "aux_documents": 31,
+      "gate_benefit_purity_pct": 6.451612903225806,
+      "acc_fp_subset": 90.4,
+      "acc_w3_subset": 87.46666666666667,
+      "harmful_transition_pct": 4.533333333333333,
+      "subset_moved_pct": 38.4,
+      "seconds": 388.67882657051086
+    }
+  }
+}

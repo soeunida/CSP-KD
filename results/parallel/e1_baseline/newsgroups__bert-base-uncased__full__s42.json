@@ -1,0 +1,20 @@
+{
+  "dataset": "newsgroups",
+  "model": "bert-base-uncased",
+  "train_size": "full",
+  "seed": 42,
+  "n_train": 11314,
+  "n_train_paper": 3000,
+  "n_test": 749,
+  "n_labels": 20,
+  "params_M": 109.5,
+  "epochs": 3,
+  "lr": 2e-05,
+  "bs": 16,
+  "max_len": 256,
+  "paper_claim": null,
+  "delta_vs_paper": null,
+  "runtime_s": 392.0,
+  "accuracy": 71.02803738317756,
+  "macro_f1": 69.2297366758883
+}

@@ -1,0 +1,97 @@
+{
+  "config": {
+    "dataset": "newsgroups",
+    "seed": 123,
+    "ratio": 0.5,
+    "methods": "none,csp,lead,random,evidence_teacher,evidence_learned",
+    "teachers": "bert-base-uncased,roberta-base",
+    "student": "distilbert-base-uncased",
+    "encoder": "distilbert-base-uncased",
+    "budget": "global",
+    "evidence_weight": 0.5,
+    "evidence_mode": "support",
+    "ridge": 1.0,
+    "evidence_head": "finetune",
+    "ft_epochs": 3,
+    "ft_lr": 2e-05,
+    "ft_bs": 4,
+    "ft_sent_len": 64,
+    "ft_max_sent": 24,
+    "head_epochs": 25,
+    "distractors": 0,
+    "distractor_mode": "irrelevant",
+    "distractor_source": "newsgroups",
+    "head_oracle": false,
+    "head_hidden": 64,
+    "evidence_target": "score",
+    "target_shrink": 0.5,
+    "global_pair_weight": 0.1,
+    "run_index": 0,
+    "tag": "ft",
+    "tau": 2.0,
+    "epochs": 4,
+    "teacher_epochs": 3,
+    "teacher_pool_mult": 3,
+    "lr": 3e-05,
+    "bs": 16,
+    "max_len": 256,
+    "outdir": "results/evidence"
+  },
+  "dataset": "newsgroups",
+  "seed": 123,
+  "ratio": 0.5,
+  "evidence_weight": 0.5,
+  "evidence_mode": "support",
+  "evidence_head": "finetune",
+  "head_quality": NaN,
+  "tokens_full": 349.9617486338798,
+  "teachers": [
+    "bert-base-uncased",
+    "roberta-base"
+  ],
+  "teacher_disagreement": 0.35432642698287964,
+  "methods": {
+    "none": {
+      "accuracy": 0.6926229508196722,
+      "macro_f1": 0.6611173345173182,
+      "tokens_test": 349.9617486338798,
+      "token_retention_pct": 100.0,
+      "sentences_kept": 9.183060109289617
+    },
+    "csp": {
+      "accuracy": 0.6147540983606558,
+      "macro_f1": 0.5825912982089636,
+      "tokens_test": 138.0068306010929,
+      "token_retention_pct": 39.43483284668114,
+      "sentences_kept": 4.648907103825136
+    },
+    "lead": {
+      "accuracy": 0.6215846994535519,
+      "macro_f1": 0.5886264517572996,
+      "tokens_test": 132.46448087431693,
+      "token_retention_pct": 37.85113127117718,
+      "sentences_kept": 5.215846994535519
+    },
+    "random": {
+      "accuracy": 0.6079234972677595,
+      "macro_f1": 0.5720864943396315,
+      "tokens_test": 131.87841530054644,
+      "token_retention_pct": 37.68366566213325,
+      "sentences_kept": 5.244535519125683
+    },
+    "evidence_teacher": {
+      "accuracy": 0.7021857923497268,
+      "macro_f1": 0.6714756360973648,
+      "tokens_test": 135.47267759562843,
+      "token_retention_pct": 38.710709991724315,
+      "sentences_kept": 4.698087431693989
+    },
+    "evidence_learned": {
+      "accuracy": 0.6707650273224044,
+      "macro_f1": 0.6397683613893211,
+      "tokens_test": 135.70081967213116,
+      "token_retention_pct": 38.77590056680668,
+      "sentences_kept": 4.756830601092896
+    }
+  }
+}

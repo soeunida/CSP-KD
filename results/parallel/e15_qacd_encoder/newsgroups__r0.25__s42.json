@@ -1,0 +1,182 @@
+{
+  "config": {
+    "dataset": "newsgroups",
+    "seed": 42,
+    "ratio": 0.25,
+    "bits": "8,4,3",
+    "train_bits": 4,
+    "encoder": "bert-base-uncased",
+    "student": "distilbert-base-uncased",
+    "teachers": "bert-base-uncased,roberta-base",
+    "arms": "fp_kd,stability,qacd_norank,qacd",
+    "scorer_epochs": 3,
+    "scorer_lr": 2e-05,
+    "scorer_bs": 4,
+    "epochs": 4,
+    "teacher_epochs": 3,
+    "teacher_pool_mult": 3,
+    "lr": 3e-05,
+    "bs": 16,
+    "max_len": 256,
+    "sent_len": 64,
+    "max_sent": 16,
+    "bit_curriculum": "",
+    "tag": "",
+    "limit": 0,
+    "out": "results/parallel/e15_qacd_encoder"
+  },
+  "arms": {
+    "fp_kd": {
+      "fp32": {
+        "accuracy": 0.6286107290233838,
+        "macro_f1": 0.6013056521301157,
+        "tau_teacher": 0.39707646236929844,
+        "exact_match_vs_fp": 100.0,
+        "jaccard_vs_fp": 1.0,
+        "tokens_test": 64.66437414030261,
+        "token_retention_pct": 25.189412205969028
+      },
+      "int8": {
+        "accuracy": 0.6272352132049519,
+        "macro_f1": 0.5999870125071718,
+        "tau_teacher": 0.3914766492064086,
+        "exact_match_vs_fp": 98.34938101788171,
+        "jaccard_vs_fp": 0.9860958276020174,
+        "tokens_test": 64.58046767537827,
+        "token_retention_pct": 25.156727214274234
+      },
+      "int4": {
+        "accuracy": 0.6231086657496562,
+        "macro_f1": 0.5963851109647795,
+        "tau_teacher": 0.3891028430529733,
+        "exact_match_vs_fp": 80.46767537826685,
+        "jaccard_vs_fp": 0.8577860833190956,
+        "tokens_test": 65.0343878954608,
+        "token_retention_pct": 25.333547661147723
+      },
+      "int3": {
+        "accuracy": 0.609353507565337,
+        "macro_f1": 0.5816777805377782,
+        "tau_teacher": 0.3732961098922455,
+        "exact_match_vs_fp": 56.2585969738652,
+        "jaccard_vs_fp": 0.662629203671157,
+        "tokens_test": 65.01788170563961,
+        "token_retention_pct": 25.32711782671596
+      }
+    },
+    "stability": {
+      "fp32": {
+        "accuracy": 0.6258596973865199,
+        "macro_f1": 0.6001040741947917,
+        "tau_teacher": 0.4133951251248485,
+        "exact_match_vs_fp": 100.0,
+        "jaccard_vs_fp": 1.0,
+        "tokens_test": 64.49656121045392,
+        "token_retention_pct": 25.124042222579433
+      },
+      "int8": {
+        "accuracy": 0.6286107290233838,
+        "macro_f1": 0.6027740569231066,
+        "tau_teacher": 0.41271693026836437,
+        "exact_match_vs_fp": 97.93672627235213,
+        "jaccard_vs_fp": 0.9852819807427785,
+        "tokens_test": 64.5515818431912,
+        "token_retention_pct": 25.145475004018646
+      },
+      "int4": {
+        "accuracy": 0.6286107290233838,
+        "macro_f1": 0.6033068668307419,
+        "tau_teacher": 0.4099221555341643,
+        "exact_match_vs_fp": 85.14442916093536,
+        "jaccard_vs_fp": 0.8961779852426345,
+        "tokens_test": 64.83081155433287,
+        "token_retention_pct": 25.25424636982264
+      },
+      "int3": {
+        "accuracy": 0.6107290233837689,
+        "macro_f1": 0.5836473637860744,
+        "tau_teacher": 0.3693683374117665,
+        "exact_match_vs_fp": 66.02475928473177,
+        "jaccard_vs_fp": 0.7366324156689478,
+        "tokens_test": 65.0949105914718,
+        "token_retention_pct": 25.357123720730854
+      }
+    },
+    "qacd_norank": {
+      "fp32": {
+        "accuracy": 0.624484181568088,
+        "macro_f1": 0.5968859640563691,
+        "tau_teacher": 0.3850865748093416,
+        "exact_match_vs_fp": 100.0,
+        "jaccard_vs_fp": 1.0,
+        "tokens_test": 64.78954607977992,
+        "token_retention_pct": 25.238171783743233
+      },
+      "int8": {
+        "accuracy": 0.6231086657496562,
+        "macro_f1": 0.595483944584999,
+        "tau_teacher": 0.38278200829262976,
+        "exact_match_vs_fp": 98.62448418156808,
+        "jaccard_vs_fp": 0.99045326521255,
+        "tokens_test": 64.828060522696,
+        "token_retention_pct": 25.25317473075068
+      },
+      "int4": {
+        "accuracy": 0.6217331499312242,
+        "macro_f1": 0.5939177124432884,
+        "tau_teacher": 0.37494673970524534,
+        "exact_match_vs_fp": 83.63136176066025,
+        "jaccard_vs_fp": 0.8922917344138721,
+        "tokens_test": 64.61760660247593,
+        "token_retention_pct": 25.1711943417457
+      },
+      "int3": {
+        "accuracy": 0.6189821182943603,
+        "macro_f1": 0.5920900384337874,
+        "tau_teacher": 0.38173715759979876,
+        "exact_match_vs_fp": 62.86107290233838,
+        "jaccard_vs_fp": 0.7152453378179568,
+        "tokens_test": 64.78817056396149,
+        "token_retention_pct": 25.237635964207254
+      }
+    },
+    "qacd": {
+      "fp32": {
+        "accuracy": 0.6231086657496562,
+        "macro_f1": 0.5956334992236009,
+        "tau_teacher": 0.38424834454202517,
+        "exact_match_vs_fp": 100.0,
+        "jaccard_vs_fp": 1.0,
+        "tokens_test": 64.67950481430536,
+        "token_retention_pct": 25.19530622086481
+      },
+      "int8": {
+        "accuracy": 0.624484181568088,
+        "macro_f1": 0.5973429847941024,
+        "tau_teacher": 0.3837736105849856,
+        "exact_match_vs_fp": 97.93672627235213,
+        "jaccard_vs_fp": 0.985111678784306,
+        "tokens_test": 64.7111416781293,
+        "token_retention_pct": 25.20763007019236
+      },
+      "int4": {
+        "accuracy": 0.624484181568088,
+        "macro_f1": 0.5984569060272877,
+        "tau_teacher": 0.38164711592991857,
+        "exact_match_vs_fp": 83.90646492434664,
+        "jaccard_vs_fp": 0.8900953750648305,
+        "tokens_test": 64.8101788170564,
+        "token_retention_pct": 25.246209076782936
+      },
+      "int3": {
+        "accuracy": 0.6162310866574966,
+        "macro_f1": 0.5901029833058546,
+        "tau_teacher": 0.3887705914514178,
+        "exact_match_vs_fp": 62.72352132049519,
+        "jaccard_vs_fp": 0.7168634593598182,
+        "tokens_test": 64.76341127922971,
+        "token_retention_pct": 25.22799121255961
+      }
+    }
+  }
+}

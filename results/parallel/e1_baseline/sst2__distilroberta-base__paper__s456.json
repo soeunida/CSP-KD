@@ -1,0 +1,20 @@
+{
+  "dataset": "sst2",
+  "model": "distilroberta-base",
+  "train_size": "paper",
+  "seed": 456,
+  "n_train": 1500,
+  "n_train_paper": 1500,
+  "n_test": 375,
+  "n_labels": 2,
+  "params_M": 82.1,
+  "epochs": 3,
+  "lr": 2e-05,
+  "bs": 16,
+  "max_len": 256,
+  "paper_claim": 84.9,
+  "delta_vs_paper": 2.3,
+  "runtime_s": 18.9,
+  "accuracy": 87.2,
+  "macro_f1": 87.18897682628253
+}

@@ -1,0 +1,105 @@
+{
+  "config": {
+    "dataset": "imdb",
+    "seed": 42,
+    "ratio": 0.5,
+    "mults": "1.0,1.5,2.0,3.0,99",
+    "encoder": "distilbert-base-uncased",
+    "student": "distilbert-base-uncased",
+    "teachers": "bert-base-uncased,roberta-base",
+    "head_epochs": 20,
+    "epochs": 4,
+    "teacher_epochs": 3,
+    "teacher_pool_mult": 3,
+    "lr": 3e-05,
+    "bs": 16,
+    "max_len": 256,
+    "emb_len": 128,
+    "tag": "",
+    "out": "results/cascade"
+  },
+  "head_rho": 0.3751213512836686,
+  "gap_span": 0.4000000000000057,
+  "arms": {
+    "evidence_learned": {
+      "accuracy": 0.924,
+      "macro_f1": 0.9239987839805437,
+      "teacher_calls_per_doc": 0.0,
+      "recall_of_teacher_selection": 0.6316408313908314,
+      "note": "head only, no teacher at serving",
+      "gap_recovered_pct": 0.0
+    },
+    "evidence_teacher": {
+      "accuracy": 0.928,
+      "macro_f1": 0.9279953917050692,
+      "teacher_calls_per_doc": 10.78,
+      "recall_of_teacher_selection": 1.0,
+      "note": "teacher scores every sentence",
+      "gap_recovered_pct": 100.0
+    },
+    "cascade_x1.0": {
+      "accuracy": 0.916,
+      "macro_f1": 0.9159879022579251,
+      "teacher_calls_per_doc": 5.184,
+      "recall_of_teacher_selection": 0.713924802974803,
+      "note": "head shortlist at 1.0x budget",
+      "gap_recovered_pct": -199.99999999999645
+    },
+    "cascade_x1.0_random": {
+      "accuracy": 0.9,
+      "macro_f1": 0.8999983999743996,
+      "teacher_calls_per_doc": 5.856,
+      "recall_of_teacher_selection": 0.6292487678987679,
+      "note": "random shortlist \u2014 the control",
+      "gap_recovered_pct": -599.999999999993
+    },
+    "cascade_x1.5": {
+      "accuracy": 0.928,
+      "macro_f1": 0.9279815632801998,
+      "teacher_calls_per_doc": 7.944,
+      "recall_of_teacher_selection": 0.8591990398490399,
+      "note": "head shortlist at 1.5x budget",
+      "gap_recovered_pct": 100.0
+    },
+    "cascade_x1.5_random": {
+      "accuracy": 0.928,
+      "macro_f1": 0.9279953917050692,
+      "teacher_calls_per_doc": 8.632,
+      "recall_of_teacher_selection": 0.8277131646131646,
+      "note": "random shortlist \u2014 the control",
+      "gap_recovered_pct": 100.0
+    },
+    "cascade_x2.0": {
+      "accuracy": 0.928,
+      "macro_f1": 0.9279953917050692,
+      "teacher_calls_per_doc": 10.78,
+      "recall_of_teacher_selection": 1.0,
+      "note": "head shortlist at 2.0x budget",
+      "gap_recovered_pct": 100.0
+    },
+    "cascade_x2.0_random": {
+      "accuracy": 0.928,
+      "macro_f1": 0.9279953917050692,
+      "teacher_calls_per_doc": 10.78,
+      "recall_of_teacher_selection": 1.0,
+      "note": "random shortlist \u2014 the control",
+      "gap_recovered_pct": 100.0
+    },
+    "cascade_x3.0": {
+      "accuracy": 0.928,
+      "macro_f1": 0.9279953917050692,
+      "teacher_calls_per_doc": 10.78,
+      "recall_of_teacher_selection": 1.0,
+      "note": "head shortlist at 3.0x budget",
+      "gap_recovered_pct": 100.0
+    },
+    "cascade_x3.0_random": {
+      "accuracy": 0.928,
+      "macro_f1": 0.9279953917050692,
+      "teacher_calls_per_doc": 10.78,
+      "recall_of_teacher_selection": 1.0,
+      "note": "random shortlist \u2014 the control",
+      "gap_recovered_pct": 100.0
+    }
+  }
+}

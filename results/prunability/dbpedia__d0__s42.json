@@ -1,0 +1,23 @@
+{
+  "config": {
+    "dataset": "dbpedia",
+    "seed": 42,
+    "n_docs": 150,
+    "max_sent": 20,
+    "distractors": 0,
+    "distractor_source": "newsgroups",
+    "teachers": "bert-base-uncased,roberta-base",
+    "teacher_epochs": 3,
+    "teacher_pool_mult": 3,
+    "max_len": 256,
+    "tag": "",
+    "out": "results/prunability"
+  },
+  "n_docs": 114,
+  "sentences_per_doc": 2.486666666666667,
+  "droppable": 0.9780701754385965,
+  "individually_sufficient": 0.91687552213868,
+  "load_top1": 0.8672883578559809,
+  "gini": 0.5145416007959573,
+  "mean_importance": 0.030016068325334856
+}

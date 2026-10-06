@@ -1,0 +1,122 @@
+{
+  "config": {
+    "datasets": "imdb",
+    "seeds": "42",
+    "teachers": "bert-base-uncased",
+    "student": "distilbert-base-uncased",
+    "arms": "baseline,kd,prune,csp_kd",
+    "ratio": 0.7,
+    "budget": "global",
+    "prunediff_anchor": "teacher_full",
+    "tau": 2.0,
+    "epochs": 1,
+    "teacher_epochs": 1,
+    "teacher_pool_mult": 1,
+    "lr": 3e-05,
+    "bs": 16,
+    "max_len": 128,
+    "out": "smoke"
+  },
+  "runs": [
+    {
+      "dataset": "imdb",
+      "seed": 42,
+      "meta": {
+        "tag": "imdb",
+        "n_labels": 2,
+        "multilabel": false,
+        "seed": 42,
+        "n_train": 1500,
+        "n_test": 250,
+        "avg_sentences": 10.735333333333333
+      },
+      "teachers": [
+        "bert-base-uncased"
+      ],
+      "student": "distilbert-base-uncased",
+      "config": {
+        "ratio": 0.7,
+        "budget": "global",
+        "tau": 2.0,
+        "epochs": 1,
+        "prunediff_anchor": "teacher_full",
+        "teacher_pool_mult": 1
+      },
+      "pruning": {
+        "sent_retention": 0.7078916714250886,
+        "avg_sentences": 10.78,
+        "tokens_full": 299.024,
+        "tokens_pruned": 239.076,
+        "prune_ratio_pct": 20.04788913264487
+      },
+      "teacher_disagreement": 0.0,
+      "teacher_entropy": 0.6572542786598206,
+      "arms": {
+        "baseline": {
+          "accuracy": 0.816,
+          "macro_f1": 0.8158939549180328,
+          "prunediff_eval": 0.019275098562240602,
+          "history": [
+            {
+              "epoch": 1,
+              "stage": 2,
+              "loss": 0.5852902452362344,
+              "hard": 0.5852902452362344,
+              "kd": 0.0,
+              "prunediff": 0.0
+            }
+          ],
+          "eval_input": "full"
+        },
+        "kd": {
+          "accuracy": 0.852,
+          "macro_f1": 0.8517129162057744,
+          "prunediff_eval": 0.012685460269451141,
+          "history": [
+            {
+              "epoch": 1,
+              "stage": 2,
+              "loss": 0.6043397334027798,
+              "hard": 0.5803679887284624,
+              "kd": 0.039723386195428825,
+              "prunediff": 0.0
+            }
+          ],
+          "eval_input": "full"
+        },
+        "prune": {
+          "accuracy": 0.848,
+          "macro_f1": 0.8475218284540318,
+          "prunediff_eval": 0.02166286301612854,
+          "history": [
+            {
+              "epoch": 1,
+              "stage": 2,
+              "loss": 0.581341619821305,
+              "hard": 0.581341619821305,
+              "kd": 0.0,
+              "prunediff": 0.0
+            }
+          ],
+          "eval_input": "pruned"
+        },
+        "csp_kd": {
+          "accuracy": 0.852,
+          "macro_f1": 0.8518079430942501,
+          "prunediff_eval": 0.011555318295955658,
+          "history": [
+            {
+              "epoch": 1,
+              "stage": 2,
+              "loss": 0.6187797857725874,
+              "hard": 0.5804858778385406,
+              "kd": 0.03687623252180663,
+              "prunediff": 0.031233131159790494
+            }
+          ],
+          "eval_input": "pruned"
+        }
+      }
+    }
+  ]
+}

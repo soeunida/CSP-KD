@@ -1,0 +1,51 @@
+{
+  "dataset": "imdb",
+  "ratio": 0.7,
+  "seed": 123,
+  "strength": 0.6,
+  "quant_bits": 4,
+  "n_train": 1500,
+  "n_test": 250,
+  "policies": {
+    "none": {
+      "accuracy": 90.8,
+      "macro_f1": 90.79631852741097,
+      "token_retention_pct": 99.98,
+      "median_margin": null,
+      "stability_w4": null
+    },
+    "fixed": {
+      "accuracy": 92.4,
+      "macro_f1": 92.39403692494916,
+      "token_retention_pct": 79.81,
+      "median_margin": -0.01101,
+      "stability_w4": 0.8605
+    },
+    "margin": {
+      "accuracy": 89.60000000000001,
+      "macro_f1": 89.59733691825107,
+      "token_retention_pct": 78.99,
+      "median_margin": -0.01692,
+      "stability_w4": 0.8681
+    },
+    "inverse": {
+      "accuracy": 90.4,
+      "macro_f1": 90.39015952335191,
+      "token_retention_pct": 78.87,
+      "median_margin": -0.00619,
+      "stability_w4": 0.8529
+    },
+    "random": {
+      "accuracy": 87.6,
+      "macro_f1": 87.59980159682554,
+      "token_retention_pct": 79.83,
+      "median_margin": 0.00041,
+      "stability_w4": 0.8655
+    }
+  },
+  "margin_minus_fixed": -2.8,
+  "inverse_minus_fixed": -2.0,
+  "random_minus_fixed": -4.8,
+  "stability_margin_minus_fixed": 0.0076,
+  "runtime_s": 517.1
+}

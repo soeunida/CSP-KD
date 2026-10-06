@@ -1,0 +1,48 @@
+{
+  "dataset": "sst2",
+  "teachers": [
+    "bert-base-uncased",
+    "distilbert-base-uncased"
+  ],
+  "student": "distilbert-base-uncased",
+  "seed": 123,
+  "tau": 2.0,
+  "alpha": 1.0,
+  "epochs": 3,
+  "n_train": 1500,
+  "n_test": 375,
+  "teacher_accuracy": {
+    "bert-base-uncased": 89.60000000000001,
+    "distilbert-base-uncased": 86.66666666666667
+  },
+  "best_teacher": "bert-base-uncased",
+  "worst_teacher": "distilbert-base-uncased",
+  "teacher_disagreement": 0.13092641532421112,
+  "arms": {
+    "hard": {
+      "accuracy": 89.06666666666668,
+      "macro_f1": 89.0588863191603
+    },
+    "single_best": {
+      "accuracy": 88.0,
+      "macro_f1": 87.9986345113044
+    },
+    "single_worst": {
+      "accuracy": 88.53333333333333,
+      "macro_f1": 88.53333333333333
+    },
+    "uniform": {
+      "accuracy": 88.8,
+      "macro_f1": 88.7999203549892
+    },
+    "entropy": {
+      "accuracy": 88.8,
+      "macro_f1": 88.79800853485065
+    },
+    "oracle": {
+      "accuracy": 88.53333333333333,
+      "macro_f1": 88.53039711499477
+    }
+  },
+  "runtime_s": 82.1
+}

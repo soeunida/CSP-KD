@@ -1,0 +1,50 @@
+{
+  "dataset": "mrpc",
+  "teachers": [
+    "bert-base-uncased",
+    "roberta-base",
+    "distilroberta-base"
+  ],
+  "student": "distilbert-base-uncased",
+  "seed": 456,
+  "tau": 2.0,
+  "alpha": 1.0,
+  "epochs": 3,
+  "n_train": 2400,
+  "n_test": 408,
+  "teacher_accuracy": {
+    "bert-base-uncased": 84.31372549019608,
+    "roberta-base": 85.5392156862745,
+    "distilroberta-base": 84.06862745098039
+  },
+  "best_teacher": "roberta-base",
+  "worst_teacher": "distilroberta-base",
+  "teacher_disagreement": 0.17046504219373068,
+  "arms": {
+    "hard": {
+      "accuracy": 84.80392156862744,
+      "macro_f1": 81.70138888888889
+    },
+    "single_best": {
+      "accuracy": 83.57843137254902,
+      "macro_f1": 80.5497249951972
+    },
+    "single_worst": {
+      "accuracy": 83.82352941176471,
+      "macro_f1": 80.32729398012857
+    },
+    "uniform": {
+      "accuracy": 83.08823529411765,
+      "macro_f1": 79.68464730290457
+    },
+    "entropy": {
+      "accuracy": 83.57843137254902,
+      "macro_f1": 79.97876002490204
+    },
+    "oracle": {
+      "accuracy": 83.82352941176471,
+      "macro_f1": 80.22733280465239
+    }
+  },
+  "runtime_s": 197.8
+}

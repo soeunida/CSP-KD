@@ -1,0 +1,66 @@
+{
+  "config": {
+    "dataset": "newsgroups",
+    "seed": 42,
+    "ratio": 0.5,
+    "teachers": "bert-base-uncased,roberta-base",
+    "student": "distilbert-base-uncased",
+    "encoder": "distilbert-base-uncased",
+    "max_sent": 20,
+    "head_epochs": 20,
+    "epochs": 4,
+    "teacher_epochs": 3,
+    "teacher_pool_mult": 3,
+    "lr": 3e-05,
+    "bs": 16,
+    "max_len": 256,
+    "outdir": "results/diag"
+  },
+  "marginal_head_acc": 0.239130437374115,
+  "marginal_head_stop_acc": 0.2537950575351715,
+  "oracle_sentences": 3.261348005502063,
+  "variants": {
+    "none": {
+      "accuracy": 0.657496561210454,
+      "macro_f1": 0.6293361401269812,
+      "tokens_test": 256.71251719394775,
+      "token_retention_pct": 100.0
+    },
+    "set_teacher": {
+      "accuracy": 0.6602475928473177,
+      "macro_f1": 0.6315021486396823,
+      "tokens_test": 78.93122420907841,
+      "token_retention_pct": 30.746932433156513
+    },
+    "set_learned": {
+      "accuracy": 0.6299862448418156,
+      "macro_f1": 0.6023125227458099,
+      "tokens_test": 116.70426409903713,
+      "token_retention_pct": 45.46107271071103
+    },
+    "set_learned_ncap": {
+      "accuracy": 0.6107290233837689,
+      "macro_f1": 0.5842066780719211,
+      "tokens_test": 80.00137551581844,
+      "token_retention_pct": 31.163800032149172
+    },
+    "set_learned_tf1": {
+      "accuracy": 0.6629986244841816,
+      "macro_f1": 0.6345788972827872,
+      "tokens_test": 115.9656121045392,
+      "token_retention_pct": 45.173337619889615
+    },
+    "set_learned_tf2": {
+      "accuracy": 0.6616231086657497,
+      "macro_f1": 0.6329433489534845,
+      "tokens_test": 116.38376891334251,
+      "token_retention_pct": 45.33622675882762
+    },
+    "set_learned_stop": {
+      "accuracy": 0.609353507565337,
+      "macro_f1": 0.5808109050650128,
+      "tokens_test": 82.4002751031637,
+      "token_retention_pct": 32.098269302898785
+    }
+  }
+}

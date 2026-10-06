@@ -1,0 +1,20 @@
+{
+  "dataset": "sst2",
+  "model": "roberta-base",
+  "train_size": "paper",
+  "seed": 1011,
+  "n_train": 1500,
+  "n_train_paper": 1500,
+  "n_test": 375,
+  "n_labels": 2,
+  "params_M": 124.6,
+  "epochs": 3,
+  "lr": 2e-05,
+  "bs": 16,
+  "max_len": 256,
+  "paper_claim": 95.3,
+  "delta_vs_paper": -4.63,
+  "runtime_s": 23.5,
+  "accuracy": 90.66666666666666,
+  "macro_f1": 90.66640117763349
+}

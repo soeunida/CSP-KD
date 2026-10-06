@@ -1,0 +1,108 @@
+{
+  "dataset": "imdb",
+  "seed": 42,
+  "head_val_rho": {
+    "generic": 0.3622271432322302,
+    "ft_doc": 0.43026297588387097,
+    "ft_sent": 0.499108418609995,
+    "ft_evidence": 0.6946587022937202,
+    "ft_larger": 0.5059062896580077
+  },
+  "ratios": [
+    0.3,
+    0.2
+  ],
+  "n_train": 1500,
+  "n_test": 250,
+  "cells": {
+    "0.3": {
+      "arms": {
+        "random": {
+          "accuracy": 85.6,
+          "macro_f1": 85.59170081967213
+        },
+        "generic": {
+          "accuracy": 89.60000000000001,
+          "macro_f1": 89.60000000000001
+        },
+        "ft_doc": {
+          "accuracy": 92.4,
+          "macro_f1": 92.39013761835338
+        },
+        "ft_sent": {
+          "accuracy": 91.60000000000001,
+          "macro_f1": 91.59663865546219
+        },
+        "ft_evidence": {
+          "accuracy": 90.8,
+          "macro_f1": 90.79867500920132
+        },
+        "ft_larger": {
+          "accuracy": 89.60000000000001,
+          "macro_f1": 89.59400614754098
+        },
+        "oracle": {
+          "accuracy": 92.80000000000001,
+          "macro_f1": 92.79261964251393
+        },
+        "none": {
+          "accuracy": 90.8,
+          "macro_f1": 90.77505575075003
+        }
+      },
+      "span": 7.2,
+      "pct_of_span_closed": {
+        "generic": 55.6,
+        "ft_doc": 94.4,
+        "ft_sent": 83.3,
+        "ft_evidence": 72.2,
+        "ft_larger": 55.6
+      }
+    },
+    "0.2": {
+      "arms": {
+        "random": {
+          "accuracy": 80.0,
+          "macro_f1": 79.98847336065573
+        },
+        "generic": {
+          "accuracy": 87.2,
+          "macro_f1": 87.2
+        },
+        "ft_doc": {
+          "accuracy": 91.2,
+          "macro_f1": 91.2
+        },
+        "ft_sent": {
+          "accuracy": 91.60000000000001,
+          "macro_f1": 91.59663865546219
+        },
+        "ft_evidence": {
+          "accuracy": 88.0,
+          "macro_f1": 87.99923195084484
+        },
+        "ft_larger": {
+          "accuracy": 88.8,
+          "macro_f1": 88.79713206580885
+        },
+        "oracle": {
+          "accuracy": 92.0,
+          "macro_f1": 91.9953893442623
+        },
+        "none": {
+          "accuracy": 90.8,
+          "macro_f1": 90.77505575075003
+        }
+      },
+      "span": 12.0,
+      "pct_of_span_closed": {
+        "generic": 60.0,
+        "ft_doc": 93.3,
+        "ft_sent": 96.7,
+        "ft_evidence": 66.7,
+        "ft_larger": 73.3
+      }
+    }
+  },
+  "runtime_s": 5177.9
+}

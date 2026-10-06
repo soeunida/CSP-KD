@@ -1,0 +1,53 @@
+{
+  "config": {
+    "dataset": "imdb",
+    "seed": 42,
+    "ratio": 0.5,
+    "n_docs": 200,
+    "encoder": "distilbert-base-uncased",
+    "student": "distilbert-base-uncased",
+    "teachers": "bert-base-uncased,roberta-base",
+    "teacher_epochs": 3,
+    "teacher_pool_mult": 3,
+    "bs": 32,
+    "sent_bs": 64,
+    "max_len": 256,
+    "sent_len": 64,
+    "repeats": 3,
+    "lengths": "",
+    "sweep_bs": "",
+    "tag": "",
+    "out": "results/cost"
+  },
+  "n_docs": 200,
+  "sentences_per_doc": 10.605,
+  "ms_per_document": {
+    "teacher_scoring": 53.93528188501175,
+    "head_scoring": 14.45804418142264,
+    "student_full": 5.2514818850128595,
+    "student_pruned": 5.183598519846177
+  },
+  "pruning_saving_ms": 0.06788336516668281,
+  "teacher_balance_ms": -53.86739851984507,
+  "head_balance_ms": -14.390160816255957,
+  "teacher_cost_as_pct_of_saving": 79452.87001105127,
+  "tokens_full": 293.765,
+  "tokens_pruned": 144.435,
+  "token_billing": {
+    "student_full": 293.765,
+    "student_pruned": 144.435,
+    "tokens_saved": 149.32999999999998,
+    "realised_prune_ratio": 0.5083314894558575,
+    "selector_tokens_head": 312.91,
+    "selector_tokens_teacher": 625.82,
+    "params_student": 66955010,
+    "params_head": 66362880,
+    "params_teachers": 234130948,
+    "price_ratio_head": 0.9911563003276379,
+    "price_ratio_teacher": 3.496839863066259,
+    "break_even_price_ratio": 0.5083314894558575,
+    "head_pays_on_tokens": false,
+    "teacher_pays_on_tokens": false,
+    "max_selector_params_to_pay": 34035339.959831834
+  }
+}

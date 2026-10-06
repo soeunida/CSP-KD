@@ -1,0 +1,24 @@
+run_set_selection.py|--dataset amazon --seed 42 --ratio 0.5 --methods none,csp,lead,evidence_teacher,evidence_learned,set_teacher,set_learned
+run_set_selection.py|--dataset amazon --seed 123 --ratio 0.5 --methods none,csp,lead,evidence_teacher,evidence_learned,set_teacher,set_learned
+run_set_selection.py|--dataset amazon --seed 456 --ratio 0.5 --methods none,csp,lead,evidence_teacher,evidence_learned,set_teacher,set_learned
+run_set_selection.py|--dataset newsgroups --seed 42 --ratio 0.5 --methods none,csp,lead,evidence_teacher,evidence_learned,set_teacher,set_learned
+run_set_selection.py|--dataset newsgroups --seed 123 --ratio 0.5 --methods none,csp,lead,evidence_teacher,evidence_learned,set_teacher,set_learned
+run_set_selection.py|--dataset newsgroups --seed 456 --ratio 0.5 --methods none,csp,lead,evidence_teacher,evidence_learned,set_teacher,set_learned
+gate_quant_accuracy.py|--dataset imdb --seed 42 --ratio 0.5 --bits 8,4,3
+gate_quant_accuracy.py|--dataset imdb --seed 123 --ratio 0.5 --bits 8,4,3
+gate_quant_accuracy.py|--dataset imdb --seed 456 --ratio 0.5 --bits 8,4,3
+gate_quant_accuracy.py|--dataset amazon --seed 42 --ratio 0.5 --bits 8,4,3
+gate_quant_accuracy.py|--dataset amazon --seed 123 --ratio 0.5 --bits 8,4,3
+gate_quant_accuracy.py|--dataset amazon --seed 456 --ratio 0.5 --bits 8,4,3
+gate_quant_accuracy.py|--dataset newsgroups --seed 42 --ratio 0.5 --bits 8,4,3
+gate_quant_accuracy.py|--dataset newsgroups --seed 123 --ratio 0.5 --bits 8,4,3
+gate_quant_accuracy.py|--dataset newsgroups --seed 456 --ratio 0.5 --bits 8,4,3
+run_counterfactual_target.py|--dataset amazon --seed 42 --ratio 0.5
+run_counterfactual_target.py|--dataset amazon --seed 123 --ratio 0.5
+run_counterfactual_target.py|--dataset amazon --seed 456 --ratio 0.5
+run_counterfactual_target.py|--dataset newsgroups --seed 42 --ratio 0.5
+run_counterfactual_target.py|--dataset newsgroups --seed 123 --ratio 0.5
+run_counterfactual_target.py|--dataset newsgroups --seed 456 --ratio 0.5
+run_set_selection.py|--dataset imdb --seed 42 --ratio 0.5 --methods none,csp,lead,evidence_teacher,evidence_learned,set_teacher,set_learned
+run_set_selection.py|--dataset imdb --seed 123 --ratio 0.5 --methods none,csp,lead,evidence_teacher,evidence_learned,set_teacher,set_learned
+run_set_selection.py|--dataset imdb --seed 456 --ratio 0.5 --methods none,csp,lead,evidence_teacher,evidence_learned,set_teacher,set_learned

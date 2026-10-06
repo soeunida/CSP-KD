@@ -1,0 +1,45 @@
+{
+  "dataset": "imdb",
+  "ratio": 0.3,
+  "wide_ratio": 0.4,
+  "seed": 42,
+  "n_train": 1500,
+  "n_test": 250,
+  "arms": {
+    "none": {
+      "accuracy": 90.4,
+      "macro_f1": 90.36979969183359,
+      "tokens_test": 201.28
+    },
+    "w4": {
+      "accuracy": 91.60000000000001,
+      "macro_f1": 91.59986559784956,
+      "tokens_test": 90.75
+    },
+    "w3": {
+      "accuracy": 84.8,
+      "macro_f1": 84.68137254901961,
+      "tokens_test": 88.12
+    },
+    "w3_train_on_q": {
+      "accuracy": 87.6,
+      "macro_f1": 87.59821414283657,
+      "tokens_test": 88.12
+    },
+    "w3_multiview": {
+      "accuracy": 86.4,
+      "macro_f1": 86.39912954429083,
+      "tokens_test": 88.12
+    },
+    "w3_budget04": {
+      "accuracy": 88.0,
+      "macro_f1": 87.99692721336663,
+      "tokens_test": 110.52
+    }
+  },
+  "w3_minus_w4": -6.8,
+  "best_defense": "w3_budget04",
+  "best_defense_minus_w3": 3.2,
+  "best_defense_minus_w4": -3.6,
+  "runtime_s": 2452.2
+}

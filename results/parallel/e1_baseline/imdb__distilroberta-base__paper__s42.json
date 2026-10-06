@@ -1,0 +1,20 @@
+{
+  "dataset": "imdb",
+  "model": "distilroberta-base",
+  "train_size": "paper",
+  "seed": 42,
+  "n_train": 1500,
+  "n_train_paper": 1500,
+  "n_test": 250,
+  "n_labels": 2,
+  "params_M": 82.1,
+  "epochs": 3,
+  "lr": 2e-05,
+  "bs": 16,
+  "max_len": 256,
+  "paper_claim": null,
+  "delta_vs_paper": null,
+  "runtime_s": 41.0,
+  "accuracy": 91.2,
+  "macro_f1": 91.19774662313553
+}

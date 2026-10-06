@@ -1,0 +1,20 @@
+{
+  "dataset": "mrpc",
+  "model": "distilroberta-base",
+  "train_size": "paper",
+  "seed": 123,
+  "n_train": 2400,
+  "n_train_paper": 2400,
+  "n_test": 408,
+  "n_labels": 2,
+  "params_M": 82.1,
+  "epochs": 3,
+  "lr": 2e-05,
+  "bs": 16,
+  "max_len": 256,
+  "paper_claim": 88.5,
+  "delta_vs_paper": -6.39,
+  "runtime_s": 27.4,
+  "accuracy": 82.1078431372549,
+  "macro_f1": 76.95004449947763
+}

@@ -1,0 +1,20 @@
+{
+  "dataset": "sst2",
+  "model": "bert-base-uncased",
+  "train_size": "paper",
+  "seed": 1011,
+  "n_train": 1500,
+  "n_train_paper": 1500,
+  "n_test": 375,
+  "n_labels": 2,
+  "params_M": 109.5,
+  "epochs": 3,
+  "lr": 2e-05,
+  "bs": 16,
+  "max_len": 256,
+  "paper_claim": 93.5,
+  "delta_vs_paper": -6.3,
+  "runtime_s": 23.9,
+  "accuracy": 87.2,
+  "macro_f1": 87.1955383564762
+}

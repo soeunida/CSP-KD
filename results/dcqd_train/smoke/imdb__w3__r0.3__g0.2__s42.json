@@ -1,0 +1,77 @@
+{
+  "config": {
+    "dataset": "imdb",
+    "seed": 42,
+    "ratio": 0.3,
+    "bits": 3,
+    "gate_frac": 0.2,
+    "arms": "qat,uniform_kd,random_gate,C_gate,Q_gate",
+    "encoder": "distilbert-base-uncased",
+    "student": "distilbert-base-uncased",
+    "teachers": "bert-base-uncased,roberta-base",
+    "scorer_epochs": 1,
+    "scorer_lr": 2e-05,
+    "scorer_bs": 4,
+    "epochs": 1,
+    "teacher_epochs": 1,
+    "teacher_pool_mult": 1,
+    "lr": 3e-05,
+    "bs": 16,
+    "max_len": 256,
+    "sent_len": 64,
+    "max_sent": 16,
+    "alts": 2,
+    "draws": 6,
+    "tag": "",
+    "limit": 300,
+    "out": "results/dcqd_train/smoke"
+  },
+  "gate_budget": 60,
+  "arms": {
+    "qat": {
+      "kd_documents": 0,
+      "acc_fp_subset": 83.33333333333334,
+      "acc_w3_subset": 83.33333333333334,
+      "acc_w4_subset": 83.33333333333334,
+      "harmful_transition_pct": 0.0,
+      "helpful_transition_pct": 0.0,
+      "seconds": 11.509247303009033
+    },
+    "uniform_kd": {
+      "kd_documents": 300,
+      "acc_fp_subset": 83.33333333333334,
+      "acc_w3_subset": 83.33333333333334,
+      "acc_w4_subset": 83.33333333333334,
+      "harmful_transition_pct": 0.0,
+      "helpful_transition_pct": 0.0,
+      "seconds": 12.212265968322754
+    },
+    "random_gate": {
+      "kd_documents": 60,
+      "acc_fp_subset": 83.33333333333334,
+      "acc_w3_subset": 83.33333333333334,
+      "acc_w4_subset": 83.33333333333334,
+      "harmful_transition_pct": 0.0,
+      "helpful_transition_pct": 0.0,
+      "seconds": 15.006195783615112
+    },
+    "C_gate": {
+      "kd_documents": 60,
+      "acc_fp_subset": 83.33333333333334,
+      "acc_w3_subset": 83.33333333333334,
+      "acc_w4_subset": 83.33333333333334,
+      "harmful_transition_pct": 0.0,
+      "helpful_transition_pct": 0.0,
+      "seconds": 14.966424703598022
+    },
+    "Q_gate": {
+      "kd_documents": 60,
+      "acc_fp_subset": 83.33333333333334,
+      "acc_w3_subset": 83.33333333333334,
+      "acc_w4_subset": 83.33333333333334,
+      "harmful_transition_pct": 0.0,
+      "helpful_transition_pct": 0.0,
+      "seconds": 14.997462749481201
+    }
+  }
+}

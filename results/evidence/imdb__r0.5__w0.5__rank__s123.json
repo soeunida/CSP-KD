@@ -1,0 +1,90 @@
+{
+  "config": {
+    "dataset": "imdb",
+    "seed": 123,
+    "ratio": 0.5,
+    "methods": "none,csp,lead,random,evidence_teacher,evidence_learned,csp_evidence",
+    "teachers": "bert-base-uncased,roberta-base",
+    "student": "distilbert-base-uncased",
+    "encoder": "distilbert-base-uncased",
+    "budget": "global",
+    "evidence_weight": 0.5,
+    "evidence_mode": "support",
+    "ridge": 1.0,
+    "evidence_head": "rank",
+    "head_epochs": 25,
+    "tag": "",
+    "tau": 2.0,
+    "epochs": 4,
+    "teacher_epochs": 3,
+    "teacher_pool_mult": 3,
+    "lr": 3e-05,
+    "bs": 16,
+    "max_len": 256,
+    "outdir": "results/evidence"
+  },
+  "dataset": "imdb",
+  "seed": 123,
+  "ratio": 0.5,
+  "evidence_weight": 0.5,
+  "evidence_mode": "support",
+  "evidence_head": "rank",
+  "head_quality": 0.39065659018738147,
+  "tokens_full": 310.16,
+  "teachers": [
+    "bert-base-uncased",
+    "roberta-base"
+  ],
+  "teacher_disagreement": 0.2578585147857666,
+  "methods": {
+    "none": {
+      "accuracy": 0.908,
+      "macro_f1": 0.9079278154072793,
+      "tokens_test": 310.16,
+      "token_retention_pct": 100.0,
+      "sentences_kept": 10.324
+    },
+    "csp": {
+      "accuracy": 0.876,
+      "macro_f1": 0.8759821414283657,
+      "tokens_test": 188.244,
+      "token_retention_pct": 60.69254578282177,
+      "sentences_kept": 5.196
+    },
+    "lead": {
+      "accuracy": 0.86,
+      "macro_f1": 0.8599977599641595,
+      "tokens_test": 176.904,
+      "token_retention_pct": 57.036368326025276,
+      "sentences_kept": 6.152
+    },
+    "random": {
+      "accuracy": 0.86,
+      "macro_f1": 0.8599798370965419,
+      "tokens_test": 176.38,
+      "token_retention_pct": 56.8674232654114,
+      "sentences_kept": 6.216
+    },
+    "evidence_teacher": {
+      "accuracy": 0.94,
+      "macro_f1": 0.9399759903961584,
+      "tokens_test": 179.556,
+      "token_retention_pct": 57.89141088470467,
+      "sentences_kept": 5.772
+    },
+    "evidence_learned": {
+      "accuracy": 0.908,
+      "macro_f1": 0.9079985279764475,
+      "tokens_test": 181.776,
+      "token_retention_pct": 58.607170492648955,
+      "sentences_kept": 5.64
+    },
+    "csp_evidence": {
+      "accuracy": 0.876,
+      "macro_f1": 0.8757594703345677,
+      "tokens_test": 177.192,
+      "token_retention_pct": 57.12922362651535,
+      "sentences_kept": 4.856
+    }
+  }
+}

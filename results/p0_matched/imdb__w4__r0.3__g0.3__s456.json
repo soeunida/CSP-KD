@@ -1,0 +1,99 @@
+{
+  "config": {
+    "dataset": "imdb",
+    "seed": 456,
+    "ratio": 0.3,
+    "bits": 4,
+    "gate_frac": 0.3,
+    "arms": "qat,uniform_kd,random_gate,difficulty_gate,C_gate,Q_gate",
+    "match": "tokens",
+    "encoder": "distilbert-base-uncased",
+    "student": "distilbert-base-uncased",
+    "teachers": "bert-base-uncased,roberta-base",
+    "scorer_epochs": 3,
+    "scorer_lr": 2e-05,
+    "scorer_bs": 4,
+    "epochs": 4,
+    "teacher_epochs": 3,
+    "teacher_pool_mult": 3,
+    "lr": 3e-05,
+    "bs": 16,
+    "max_len": 256,
+    "sent_len": 64,
+    "max_sent": 16,
+    "alts": 6,
+    "draws": 6,
+    "tag": "",
+    "limit": 0,
+    "out": "results/p0_matched"
+  },
+  "gate_budget": 450,
+  "arms": {
+    "qat": {
+      "kd_documents": 0,
+      "kd_coverage_pct": 0.0,
+      "teacher_tokens_gated": 0,
+      "teacher_tokens_pct": 0.0,
+      "acc_fp_subset": 83.6,
+      "acc_w4_subset": 84.8,
+      "harmful_transition_pct": 2.4,
+      "helpful_transition_pct": 3.5999999999999996,
+      "seconds": 131.96244549751282
+    },
+    "uniform_kd": {
+      "kd_documents": 1500,
+      "kd_coverage_pct": 100.0,
+      "teacher_tokens_gated": 109498,
+      "teacher_tokens_pct": 100.0,
+      "acc_fp_subset": 82.39999999999999,
+      "acc_w4_subset": 83.6,
+      "harmful_transition_pct": 2.4,
+      "helpful_transition_pct": 3.5999999999999996,
+      "seconds": 134.94426584243774
+    },
+    "random_gate": {
+      "kd_documents": 466,
+      "kd_coverage_pct": 31.066666666666663,
+      "teacher_tokens_gated": 32900,
+      "teacher_tokens_pct": 30.046210889696617,
+      "acc_fp_subset": 84.39999999999999,
+      "acc_w4_subset": 85.6,
+      "harmful_transition_pct": 2.4,
+      "helpful_transition_pct": 3.5999999999999996,
+      "seconds": 91.3453733921051
+    },
+    "difficulty_gate": {
+      "kd_documents": 346,
+      "kd_coverage_pct": 23.066666666666666,
+      "teacher_tokens_gated": 32886,
+      "teacher_tokens_pct": 30.033425268041427,
+      "acc_fp_subset": 84.39999999999999,
+      "acc_w4_subset": 84.39999999999999,
+      "harmful_transition_pct": 2.4,
+      "helpful_transition_pct": 2.4,
+      "seconds": 112.24353837966919
+    },
+    "C_gate": {
+      "kd_documents": 332,
+      "kd_coverage_pct": 22.133333333333333,
+      "teacher_tokens_gated": 32859,
+      "teacher_tokens_pct": 30.008767283420703,
+      "acc_fp_subset": 83.6,
+      "acc_w4_subset": 85.2,
+      "harmful_transition_pct": 2.8000000000000003,
+      "helpful_transition_pct": 4.3999999999999995,
+      "seconds": 138.7814588546753
+    },
+    "Q_gate": {
+      "kd_documents": 440,
+      "kd_coverage_pct": 29.333333333333332,
+      "teacher_tokens_gated": 32864,
+      "teacher_tokens_pct": 30.013333576868984,
+      "acc_fp_subset": 84.39999999999999,
+      "acc_w4_subset": 86.4,
+      "harmful_transition_pct": 2.4,
+      "helpful_transition_pct": 4.3999999999999995,
+      "seconds": 128.57040524482727
+    }
+  }
+}

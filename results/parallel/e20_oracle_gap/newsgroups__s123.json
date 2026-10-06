@@ -1,0 +1,97 @@
+{
+  "dataset": "newsgroups",
+  "seed": 123,
+  "head_val_rho": {
+    "head_emb": 0.4563898967534918,
+    "head_emb_ft": 0.5718791567141881,
+    "head_doc": 0.4654498768252168,
+    "head_sentlogit": 0.5069599504258538
+  },
+  "ratios": [
+    0.3,
+    0.2
+  ],
+  "n_train": 2930,
+  "n_test": 732,
+  "cells": {
+    "0.3": {
+      "arms": {
+        "random": {
+          "accuracy": 52.322404371584696,
+          "macro_f1": 49.33194970223268
+        },
+        "head_emb": {
+          "accuracy": 62.431693989071036,
+          "macro_f1": 60.11582475662608
+        },
+        "head_emb_ft": {
+          "accuracy": 66.39344262295081,
+          "macro_f1": 63.95289304925848
+        },
+        "head_doc": {
+          "accuracy": 62.568306010928964,
+          "macro_f1": 60.192398812747264
+        },
+        "head_sentlogit": {
+          "accuracy": 65.7103825136612,
+          "macro_f1": 62.61206112670875
+        },
+        "oracle": {
+          "accuracy": 70.21857923497268,
+          "macro_f1": 67.65791517645472
+        },
+        "none": {
+          "accuracy": 69.94535519125684,
+          "macro_f1": 67.07743908544843
+        }
+      },
+      "span": 17.896,
+      "pct_of_span_closed": {
+        "head_emb": 56.5,
+        "head_emb_ft": 78.6,
+        "head_doc": 57.3,
+        "head_sentlogit": 74.8
+      }
+    },
+    "0.2": {
+      "arms": {
+        "random": {
+          "accuracy": 48.36065573770492,
+          "macro_f1": 45.09737212135306
+        },
+        "head_emb": {
+          "accuracy": 61.338797814207645,
+          "macro_f1": 59.12682565983165
+        },
+        "head_emb_ft": {
+          "accuracy": 64.48087431693989,
+          "macro_f1": 61.62641701725056
+        },
+        "head_doc": {
+          "accuracy": 62.02185792349727,
+          "macro_f1": 59.31348048209812
+        },
+        "head_sentlogit": {
+          "accuracy": 65.30054644808743,
+          "macro_f1": 62.225674832706545
+        },
+        "oracle": {
+          "accuracy": 69.80874316939891,
+          "macro_f1": 66.79039549448319
+        },
+        "none": {
+          "accuracy": 69.94535519125684,
+          "macro_f1": 67.07743908544843
+        }
+      },
+      "span": 21.448,
+      "pct_of_span_closed": {
+        "head_emb": 60.5,
+        "head_emb_ft": 75.2,
+        "head_doc": 63.7,
+        "head_sentlogit": 79.0
+      }
+    }
+  },
+  "runtime_s": 4481.8
+}

@@ -1,0 +1,20 @@
+{
+  "dataset": "mrpc",
+  "model": "roberta-base",
+  "train_size": "paper",
+  "seed": 123,
+  "n_train": 2400,
+  "n_train_paper": 2400,
+  "n_test": 408,
+  "n_labels": 2,
+  "params_M": 124.6,
+  "epochs": 3,
+  "lr": 2e-05,
+  "bs": 16,
+  "max_len": 256,
+  "paper_claim": 90.2,
+  "delta_vs_paper": -3.93,
+  "runtime_s": 41.2,
+  "accuracy": 86.27450980392157,
+  "macro_f1": 83.47222222222223
+}

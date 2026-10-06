@@ -1,0 +1,88 @@
+{
+  "config": {
+    "dataset": "newsgroups",
+    "seed": 42,
+    "ratio": 0.3,
+    "bits": 4,
+    "gate_frac": -1.0,
+    "w_aux": 50.0,
+    "aux": "mse",
+    "arms": "aux_off,aux_random,aux_C,aux_QC,aux_oracle",
+    "encoder": "distilbert-base-uncased",
+    "student": "distilbert-base-uncased",
+    "teachers": "bert-base-uncased,roberta-base",
+    "scorer_epochs": 3,
+    "scorer_lr": 2e-05,
+    "scorer_bs": 4,
+    "epochs": 4,
+    "teacher_epochs": 3,
+    "teacher_pool_mult": 3,
+    "lr": 3e-05,
+    "bs": 16,
+    "max_len": 256,
+    "sent_len": 64,
+    "max_sent": 16,
+    "alts": 6,
+    "kd_frac": 0.2,
+    "tag": "",
+    "limit": 0,
+    "out": "results/locus_factorial",
+    "print_out": false
+  },
+  "gate_budget": 30,
+  "train_harmful_documents": 30,
+  "oracle_purity_pct": 100.0,
+  "gate_hit_rate_on_harmful_pct": {
+    "aux_random": 3.3333333333333335,
+    "aux_C": 0.0,
+    "aux_QC": 3.3333333333333335
+  },
+  "kd_documents": 583,
+  "arms": {
+    "aux_off": {
+      "aux_documents": 0,
+      "acc_fp_subset": 64.37414030261348,
+      "acc_w4_subset": 63.411279229711134,
+      "harmful_transition_pct": 1.7881705639614855,
+      "helpful_transition_pct": 0.8253094910591471,
+      "subset_moved_pct": 19.669876203576344,
+      "seconds": 520.9806940555573
+    },
+    "aux_random": {
+      "aux_documents": 30,
+      "acc_fp_subset": 63.68638239339752,
+      "acc_w4_subset": 64.0990371389271,
+      "harmful_transition_pct": 0.9628610729023385,
+      "helpful_transition_pct": 1.3755158184319118,
+      "subset_moved_pct": 16.91884456671252,
+      "seconds": 1387.2354955673218
+    },
+    "aux_C": {
+      "aux_documents": 30,
+      "acc_fp_subset": 63.54883081155434,
+      "acc_w4_subset": 63.823933975240706,
+      "harmful_transition_pct": 0.9628610729023385,
+      "helpful_transition_pct": 1.2379642365887207,
+      "subset_moved_pct": 18.844566712517192,
+      "seconds": 1338.5710935592651
+    },
+    "aux_QC": {
+      "aux_documents": 30,
+      "acc_fp_subset": 64.51169188445667,
+      "acc_w4_subset": 63.823933975240706,
+      "harmful_transition_pct": 1.3755158184319118,
+      "helpful_transition_pct": 0.6877579092159559,
+      "subset_moved_pct": 17.33149931224209,
+      "seconds": 1537.4806802272797
+    },
+    "aux_oracle": {
+      "aux_documents": 30,
+      "acc_fp_subset": 63.68638239339752,
+      "acc_w4_subset": 63.411279229711134,
+      "harmful_transition_pct": 1.3755158184319118,
+      "helpful_transition_pct": 1.1004126547455295,
+      "subset_moved_pct": 20.220082530949107,
+      "seconds": 1427.810106754303
+    }
+  }
+}

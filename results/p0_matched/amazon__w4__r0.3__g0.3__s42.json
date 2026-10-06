@@ -1,0 +1,99 @@
+{
+  "config": {
+    "dataset": "amazon",
+    "seed": 42,
+    "ratio": 0.3,
+    "bits": 4,
+    "gate_frac": 0.3,
+    "arms": "qat,uniform_kd,random_gate,difficulty_gate,C_gate,Q_gate",
+    "match": "tokens",
+    "encoder": "distilbert-base-uncased",
+    "student": "distilbert-base-uncased",
+    "teachers": "bert-base-uncased,roberta-base",
+    "scorer_epochs": 3,
+    "scorer_lr": 2e-05,
+    "scorer_bs": 4,
+    "epochs": 4,
+    "teacher_epochs": 3,
+    "teacher_pool_mult": 3,
+    "lr": 3e-05,
+    "bs": 16,
+    "max_len": 256,
+    "sent_len": 64,
+    "max_sent": 16,
+    "alts": 6,
+    "draws": 6,
+    "tag": "",
+    "limit": 0,
+    "out": "results/p0_matched"
+  },
+  "gate_budget": 450,
+  "arms": {
+    "qat": {
+      "kd_documents": 0,
+      "kd_coverage_pct": 0.0,
+      "teacher_tokens_gated": 0,
+      "teacher_tokens_pct": 0.0,
+      "acc_fp_subset": 88.53333333333333,
+      "acc_w4_subset": 87.73333333333333,
+      "harmful_transition_pct": 1.866666666666667,
+      "helpful_transition_pct": 1.0666666666666667,
+      "seconds": 71.47711277008057
+    },
+    "uniform_kd": {
+      "kd_documents": 1500,
+      "kd_coverage_pct": 100.0,
+      "teacher_tokens_gated": 41943,
+      "teacher_tokens_pct": 100.0,
+      "acc_fp_subset": 89.60000000000001,
+      "acc_w4_subset": 88.8,
+      "harmful_transition_pct": 1.3333333333333335,
+      "helpful_transition_pct": 0.5333333333333333,
+      "seconds": 83.72430443763733
+    },
+    "random_gate": {
+      "kd_documents": 439,
+      "kd_coverage_pct": 29.26666666666667,
+      "teacher_tokens_gated": 12604,
+      "teacher_tokens_pct": 30.05030636816632,
+      "acc_fp_subset": 88.8,
+      "acc_w4_subset": 87.46666666666667,
+      "harmful_transition_pct": 1.866666666666667,
+      "helpful_transition_pct": 0.5333333333333333,
+      "seconds": 83.07231593132019
+    },
+    "difficulty_gate": {
+      "kd_documents": 430,
+      "kd_coverage_pct": 28.666666666666668,
+      "teacher_tokens_gated": 12568,
+      "teacher_tokens_pct": 29.964475597835158,
+      "acc_fp_subset": 89.06666666666668,
+      "acc_w4_subset": 88.53333333333333,
+      "harmful_transition_pct": 1.866666666666667,
+      "helpful_transition_pct": 1.3333333333333335,
+      "seconds": 72.12473559379578
+    },
+    "C_gate": {
+      "kd_documents": 419,
+      "kd_coverage_pct": 27.933333333333334,
+      "teacher_tokens_gated": 12569,
+      "teacher_tokens_pct": 29.966859785899914,
+      "acc_fp_subset": 88.8,
+      "acc_w4_subset": 88.0,
+      "harmful_transition_pct": 1.866666666666667,
+      "helpful_transition_pct": 1.0666666666666667,
+      "seconds": 67.66095781326294
+    },
+    "Q_gate": {
+      "kd_documents": 451,
+      "kd_coverage_pct": 30.06666666666667,
+      "teacher_tokens_gated": 12583,
+      "teacher_tokens_pct": 30.000238418806475,
+      "acc_fp_subset": 89.33333333333333,
+      "acc_w4_subset": 88.26666666666667,
+      "harmful_transition_pct": 1.6,
+      "helpful_transition_pct": 0.5333333333333333,
+      "seconds": 78.1475477218628
+    }
+  }
+}

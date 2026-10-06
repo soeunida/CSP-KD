@@ -1,0 +1,95 @@
+{
+  "config": {
+    "datasets": "ag_news,sst2,mrpc,imdb,newsgroups,amazon",
+    "ratio": 0.3,
+    "fit_frac": 0.2,
+    "seed": 42,
+    "out": "results/corpus_manifest.json"
+  },
+  "rows": [
+    {
+      "dataset": "ag_news",
+      "ratio": 0.3,
+      "n_train_total": 1500,
+      "n_student_train": 1200,
+      "n_fit": 300,
+      "n_eval": 375,
+      "n_labels": 4,
+      "n_scored": 1500,
+      "sent_mean": 1.332,
+      "pct_single_sentence": 73.46666666666667,
+      "pct_zero_range": 73.46666666666667,
+      "pct_exchange_eligible": 26.533333333333335
+    },
+    {
+      "dataset": "sst2",
+      "ratio": 0.3,
+      "n_train_total": 1500,
+      "n_student_train": 1200,
+      "n_fit": 300,
+      "n_eval": 375,
+      "n_labels": 2,
+      "n_scored": 1500,
+      "sent_mean": 1.0,
+      "pct_single_sentence": 100.0,
+      "pct_zero_range": 100.0,
+      "pct_exchange_eligible": 0.0
+    },
+    {
+      "dataset": "mrpc",
+      "ratio": 0.3,
+      "n_train_total": 2400,
+      "n_student_train": 1920,
+      "n_fit": 480,
+      "n_eval": 408,
+      "n_labels": 2,
+      "n_scored": 2400,
+      "sent_mean": 2.07375,
+      "pct_single_sentence": 0.0,
+      "pct_zero_range": 0.0,
+      "pct_exchange_eligible": 100.0
+    },
+    {
+      "dataset": "imdb",
+      "ratio": 0.3,
+      "n_train_total": 1500,
+      "n_student_train": 1200,
+      "n_fit": 300,
+      "n_eval": 250,
+      "n_labels": 2,
+      "n_scored": 1500,
+      "sent_mean": 10.735333333333333,
+      "pct_single_sentence": 1.8,
+      "pct_zero_range": 1.8,
+      "pct_exchange_eligible": 98.2
+    },
+    {
+      "dataset": "newsgroups",
+      "ratio": 0.3,
+      "n_train_total": 2918,
+      "n_student_train": 2334,
+      "n_fit": 584,
+      "n_eval": 727,
+      "n_labels": 20,
+      "n_scored": 2918,
+      "sent_mean": 9.46470185058259,
+      "pct_single_sentence": 7.128169979437971,
+      "pct_zero_range": 7.128169979437971,
+      "pct_exchange_eligible": 92.87183002056203
+    },
+    {
+      "dataset": "amazon",
+      "ratio": 0.3,
+      "n_train_total": 1500,
+      "n_student_train": 1200,
+      "n_fit": 300,
+      "n_eval": 375,
+      "n_labels": 2,
+      "n_scored": 1500,
+      "sent_mean": 4.916666666666667,
+      "pct_single_sentence": 6.066666666666666,
+      "pct_zero_range": 6.066666666666666,
+      "pct_exchange_eligible": 93.93333333333334
+    }
+  ]
+}

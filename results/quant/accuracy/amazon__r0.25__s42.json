@@ -1,0 +1,75 @@
+{
+  "config": {
+    "dataset": "amazon",
+    "seed": 42,
+    "ratio": 0.25,
+    "bits": "8,4,3",
+    "encoder": "distilbert-base-uncased",
+    "student": "distilbert-base-uncased",
+    "teachers": "bert-base-uncased,roberta-base",
+    "selectors": "centrality,evidence",
+    "epochs": 4,
+    "teacher_epochs": 3,
+    "teacher_pool_mult": 3,
+    "lr": 3e-05,
+    "bs": 16,
+    "max_len": 256,
+    "emb_len": 128,
+    "out": "results/quant/accuracy"
+  },
+  "head_rho": 0.38953929119104685,
+  "selectors": {
+    "centrality": {
+      "fp32": {
+        "accuracy": 0.8293333333333334,
+        "macro_f1": 0.829302987197724,
+        "exact_set_match_vs_fp": 100.0,
+        "tokens_test": 35.776
+      },
+      "int8": {
+        "accuracy": 0.8293333333333334,
+        "macro_f1": 0.829302987197724,
+        "exact_set_match_vs_fp": 97.06666666666666,
+        "tokens_test": 35.757333333333335
+      },
+      "int4": {
+        "accuracy": 0.8213333333333334,
+        "macro_f1": 0.8213333333333334,
+        "exact_set_match_vs_fp": 78.13333333333333,
+        "tokens_test": 35.736
+      },
+      "int3": {
+        "accuracy": 0.8106666666666666,
+        "macro_f1": 0.8106666666666666,
+        "exact_set_match_vs_fp": 58.93333333333334,
+        "tokens_test": 35.944
+      }
+    },
+    "evidence": {
+      "fp32": {
+        "accuracy": 0.88,
+        "macro_f1": 0.879986345113044,
+        "exact_set_match_vs_fp": 100.0,
+        "tokens_test": 34.653333333333336
+      },
+      "int8": {
+        "accuracy": 0.8746666666666667,
+        "macro_f1": 0.8746345731173847,
+        "exact_set_match_vs_fp": 96.26666666666667,
+        "tokens_test": 34.78933333333333
+      },
+      "int4": {
+        "accuracy": 0.8746666666666667,
+        "macro_f1": 0.8745774773172033,
+        "exact_set_match_vs_fp": 66.66666666666666,
+        "tokens_test": 35.52
+      },
+      "int3": {
+        "accuracy": 0.864,
+        "macro_f1": 0.8639651750848217,
+        "exact_set_match_vs_fp": 49.6,
+        "tokens_test": 33.346666666666664
+      }
+    }
+  }
+}

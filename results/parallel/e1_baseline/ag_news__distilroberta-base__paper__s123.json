@@ -1,0 +1,20 @@
+{
+  "dataset": "ag_news",
+  "model": "distilroberta-base",
+  "train_size": "paper",
+  "seed": 123,
+  "n_train": 1500,
+  "n_train_paper": 1500,
+  "n_test": 375,
+  "n_labels": 4,
+  "params_M": 82.1,
+  "epochs": 3,
+  "lr": 2e-05,
+  "bs": 16,
+  "max_len": 256,
+  "paper_claim": 91.2,
+  "delta_vs_paper": -1.33,
+  "runtime_s": 43.4,
+  "accuracy": 89.86666666666666,
+  "macro_f1": 89.8582651240512
+}

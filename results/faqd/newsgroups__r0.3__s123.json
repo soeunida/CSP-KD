@@ -1,0 +1,146 @@
+{
+  "config": {
+    "dataset": "newsgroups",
+    "seed": 123,
+    "ratio": 0.3,
+    "bits": "8,6,4,3",
+    "encoder": "distilbert-base-uncased",
+    "student": "distilbert-base-uncased",
+    "teachers": "bert-base-uncased,roberta-base",
+    "scorer_epochs": 3,
+    "scorer_lr": 2e-05,
+    "scorer_bs": 4,
+    "epochs": 4,
+    "teacher_epochs": 3,
+    "teacher_pool_mult": 3,
+    "lr": 3e-05,
+    "bs": 16,
+    "max_len": 256,
+    "sent_len": 64,
+    "max_sent": 16,
+    "sr_samples": 4,
+    "n_sens": 200,
+    "tag": "",
+    "limit": 0,
+    "out": "results/faqd"
+  },
+  "fp_accuracy": 65.84699453551912,
+  "F1_sensitivity_fidelity": {
+    "int8": {
+      "per_sentence_rho": 0.9723647338238982,
+      "per_document_rho": 0.99707192679817,
+      "pred_mean": 0.0035484223626554012,
+      "measured_mean": 0.0035566987935453653,
+      "overprediction_ratio": 0.997672975063324,
+      "stochastic_rounding_sd": 0.002752635561628267,
+      "proxy_rho": {
+        "doc_tokens": 0.019715613941969683,
+        "n_sentences": -0.003579765522695975,
+        "score_spread": -0.07881292346246316
+      }
+    },
+    "int6": {
+      "per_sentence_rho": 0.8834650070751278,
+      "per_document_rho": 0.9549598739968501,
+      "pred_mean": 0.012731327675282955,
+      "measured_mean": 0.01368657872080803,
+      "overprediction_ratio": 0.9302052855491638,
+      "stochastic_rounding_sd": 0.009760516076348723,
+      "proxy_rho": {
+        "doc_tokens": 0.09099739139776261,
+        "n_sentences": 0.07500769856590814,
+        "score_spread": 0.03247629517684215
+      }
+    },
+    "int4": {
+      "per_sentence_rho": 0.3747219892379113,
+      "per_document_rho": 0.5793669841746045,
+      "pred_mean": 0.04388288035988808,
+      "measured_mean": 0.052483439445495605,
+      "overprediction_ratio": 0.8361281156539917,
+      "stochastic_rounding_sd": 0.042499339766800405,
+      "proxy_rho": {
+        "doc_tokens": 0.07126977677774866,
+        "n_sentences": 0.06968102556299173,
+        "score_spread": 0.041769274226775115
+      }
+    },
+    "int3": {
+      "per_sentence_rho": 0.08370752818804277,
+      "per_document_rho": 0.1023340583514588,
+      "pred_mean": 0.10862026363611221,
+      "measured_mean": 0.19852496683597565,
+      "overprediction_ratio": 0.5471365451812744,
+      "stochastic_rounding_sd": 0.09524399092420936,
+      "proxy_rho": {
+        "doc_tokens": 0.10561871750994237,
+        "n_sentences": -0.018017952076956282,
+        "score_spread": 0.17995179966059544
+      }
+    }
+  },
+  "F2_fragility_selectivity": {
+    "int8": {
+      "fragile_pct": 42.0,
+      "margin_median": 0.019885990768671036,
+      "sigma_median": 0.0029989860486239195,
+      "margin_over_sigma_median": 3.74681123212741
+    },
+    "int6": {
+      "fragile_pct": 44.5,
+      "margin_median": 0.019885990768671036,
+      "sigma_median": 0.011841297149658203,
+      "margin_over_sigma_median": 1.343782929186537
+    },
+    "int4": {
+      "fragile_pct": 51.5,
+      "margin_median": 0.019885990768671036,
+      "sigma_median": 0.041037432849407196,
+      "margin_over_sigma_median": 0.4282205017856621
+    },
+    "int3": {
+      "fragile_pct": 60.5,
+      "margin_median": 0.019885990768671036,
+      "sigma_median": 0.10015591979026794,
+      "margin_over_sigma_median": 0.13982047967841799
+    }
+  },
+  "F3_fragility_predicts_harm": {
+    "int8": {
+      "overall_delta": 0.0,
+      "fragile_n": 84,
+      "robust_n": 116,
+      "fragile_delta": 0.0,
+      "robust_delta": 0.0,
+      "same_subset_pct": 98.224043715847,
+      "fragile_minus_robust": 0.0
+    },
+    "int6": {
+      "overall_delta": -0.1366120218579181,
+      "fragile_n": 89,
+      "robust_n": 111,
+      "fragile_delta": 0.0,
+      "robust_delta": 0.0,
+      "same_subset_pct": 94.53551912568307,
+      "fragile_minus_robust": 0.0
+    },
+    "int4": {
+      "overall_delta": -0.95628415300546,
+      "fragile_n": 103,
+      "robust_n": 97,
+      "fragile_delta": -0.9708737864077666,
+      "robust_delta": -1.0309278350515427,
+      "same_subset_pct": 79.50819672131148,
+      "fragile_minus_robust": 0.06005404864377617
+    },
+    "int3": {
+      "overall_delta": -1.3661202185792254,
+      "fragile_n": 121,
+      "robust_n": 79,
+      "fragile_delta": -4.1322314049586755,
+      "robust_delta": 0.0,
+      "same_subset_pct": 58.879781420765035,
+      "fragile_minus_robust": -4.1322314049586755
+    }
+  }
+}

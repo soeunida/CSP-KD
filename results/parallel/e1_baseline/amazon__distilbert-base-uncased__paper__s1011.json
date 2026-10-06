@@ -1,0 +1,20 @@
+{
+  "dataset": "amazon",
+  "model": "distilbert-base-uncased",
+  "train_size": "paper",
+  "seed": 1011,
+  "n_train": 1500,
+  "n_train_paper": 1500,
+  "n_test": 375,
+  "n_labels": 2,
+  "params_M": 67.0,
+  "epochs": 3,
+  "lr": 2e-05,
+  "bs": 16,
+  "max_len": 256,
+  "paper_claim": 91.2,
+  "delta_vs_paper": -1.6,
+  "runtime_s": 66.4,
+  "accuracy": 89.60000000000001,
+  "macro_f1": 89.59970416936305
+}

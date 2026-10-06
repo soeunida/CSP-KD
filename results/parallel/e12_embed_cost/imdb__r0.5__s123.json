@@ -1,0 +1,101 @@
+{
+  "dataset": "imdb",
+  "ratio": 0.5,
+  "seed": 123,
+  "student_saving_ms": 6.7,
+  "n_test": 250,
+  "configs": {
+    "distilbert_w16_L128_cb256": {
+      "encoder": "distilbert",
+      "hf": "distilbert-base-uncased",
+      "bits": 16,
+      "sent_len": 128,
+      "cross_batch": 256,
+      "params_M": 66.4,
+      "embed_ms_per_doc": 16.168,
+      "net_saving_ms": -9.468,
+      "pays_for_itself": false,
+      "subset_overlap_vs_ref": 1.0,
+      "head_val_rho": 0.3774,
+      "accuracy": 89.2
+    },
+    "distilbert_w16_L32_cb256": {
+      "encoder": "distilbert",
+      "hf": "distilbert-base-uncased",
+      "bits": 16,
+      "sent_len": 32,
+      "cross_batch": 256,
+      "params_M": 66.4,
+      "embed_ms_per_doc": 4.913,
+      "net_saving_ms": 1.787,
+      "pays_for_itself": true,
+      "subset_overlap_vs_ref": 0.6859,
+      "head_val_rho": 0.3916,
+      "accuracy": 88.4
+    },
+    "minilm6_w16_L128_cb256": {
+      "encoder": "minilm6",
+      "hf": "sentence-transformers/all-MiniLM-L6-v2",
+      "bits": 16,
+      "sent_len": 128,
+      "cross_batch": 256,
+      "params_M": 22.7,
+      "embed_ms_per_doc": 5.395,
+      "net_saving_ms": 1.305,
+      "pays_for_itself": true,
+      "subset_overlap_vs_ref": 0.6062,
+      "head_val_rho": 0.342,
+      "accuracy": 88.8
+    },
+    "minilm6_w16_L32_cb256": {
+      "encoder": "minilm6",
+      "hf": "sentence-transformers/all-MiniLM-L6-v2",
+      "bits": 16,
+      "sent_len": 32,
+      "cross_batch": 256,
+      "params_M": 22.7,
+      "embed_ms_per_doc": 2.631,
+      "net_saving_ms": 4.069,
+      "pays_for_itself": true,
+      "subset_overlap_vs_ref": 0.5812,
+      "head_val_rho": 0.2842,
+      "accuracy": 78.4
+    },
+    "bert_tiny_w16_L128_cb256": {
+      "encoder": "bert_tiny",
+      "hf": "google/bert_uncased_L-2_H-128_A-2",
+      "bits": 16,
+      "sent_len": 128,
+      "cross_batch": 256,
+      "params_M": 4.4,
+      "embed_ms_per_doc": 1.91,
+      "net_saving_ms": 4.79,
+      "pays_for_itself": true,
+      "subset_overlap_vs_ref": 0.5881,
+      "head_val_rho": 0.3117,
+      "accuracy": 89.2
+    },
+    "bert_tiny_w16_L32_cb256": {
+      "encoder": "bert_tiny",
+      "hf": "google/bert_uncased_L-2_H-128_A-2",
+      "bits": 16,
+      "sent_len": 32,
+      "cross_batch": 256,
+      "params_M": 4.4,
+      "embed_ms_per_doc": 1.181,
+      "net_saving_ms": 5.519,
+      "pays_for_itself": true,
+      "subset_overlap_vs_ref": 0.5576,
+      "head_val_rho": 0.3321,
+      "accuracy": 87.6
+    }
+  },
+  "cheapest_at_90pct_overlap": {
+    "config": "distilbert_w16_L128_cb256",
+    "embed_ms_per_doc": 16.168,
+    "net_saving_ms": -9.468,
+    "subset_overlap_vs_ref": 1.0,
+    "params_M": 66.4
+  },
+  "runtime_s": 1422.0
+}

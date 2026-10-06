@@ -1,0 +1,53 @@
+{
+  "config": {
+    "dataset": "newsgroups",
+    "seed": 42,
+    "ratio": 0.5,
+    "n_docs": 200,
+    "encoder": "distilbert-base-uncased",
+    "student": "distilbert-base-uncased",
+    "teachers": "bert-base-uncased,roberta-base",
+    "teacher_epochs": 3,
+    "teacher_pool_mult": 3,
+    "bs": 32,
+    "sent_bs": 64,
+    "max_len": 256,
+    "sent_len": 64,
+    "repeats": 3,
+    "lengths": "",
+    "sweep_bs": "",
+    "tag": "",
+    "out": "results/cost"
+  },
+  "n_docs": 200,
+  "sentences_per_doc": 9.335,
+  "ms_per_document": {
+    "teacher_scoring": 31.35404084692709,
+    "head_scoring": 8.174679374787956,
+    "student_full": 3.4662899483616156,
+    "student_pruned": 3.3492933233113336
+  },
+  "pruning_saving_ms": 0.11699662505028208,
+  "teacher_balance_ms": -31.237044221876808,
+  "head_balance_ms": -8.057682749737674,
+  "teacher_cost_as_pct_of_saving": 26799.09854959658,
+  "tokens_full": 347.385,
+  "tokens_pruned": 113.21,
+  "token_billing": {
+    "student_full": 347.385,
+    "student_pruned": 113.21,
+    "tokens_saved": 234.175,
+    "realised_prune_ratio": 0.6741079781798294,
+    "selector_tokens_head": 241.425,
+    "selector_tokens_teacher": 482.85,
+    "params_student": 66968852,
+    "params_head": 66362880,
+    "params_teachers": 234158632,
+    "price_ratio_head": 0.9909514351537637,
+    "price_ratio_teacher": 3.4965304765863388,
+    "break_even_price_ratio": 0.6741079781798294,
+    "head_pays_on_tokens": false,
+    "teacher_pays_on_tokens": false,
+    "max_selector_params_to_pay": 45144237.42274422
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "dataset": "imdb",
+  "seed": 42,
+  "ratios": [
+    0.3,
+    0.2
+  ],
+  "head_val_rho": {
+    "evidence_head": 0.3618,
+    "loo_head": 0.1316
+  },
+  "n_train": 1500,
+  "n_test": 250,
+  "cells": {
+    "0.3": {
+      "arms": {
+        "random": {
+          "accuracy": 85.6,
+          "macro_f1": 85.59170081967213
+        },
+        "evidence_head": {
+          "accuracy": 88.0,
+          "macro_f1": 88.0
+        },
+        "loo_head": {
+          "accuracy": 84.8,
+          "macro_f1": 84.79902713773681
+        },
+        "oracle": {
+          "accuracy": 91.60000000000001,
+          "macro_f1": 91.59663865546219
+        },
+        "mmr": {
+          "accuracy": 86.0,
+          "macro_f1": 85.99798370965419
+        },
+        "none": {
+          "accuracy": 90.8,
+          "macro_f1": 90.77505575075003
+        }
+      },
+      "random_to_oracle_span": 6.0,
+      "pct_of_span_closed": {
+        "evidence_head": 40.0,
+        "loo_head": -13.3,
+        "mmr": 6.7
+      },
+      "loo_minus_evidence": -3.2,
+      "mmr_minus_evidence": -2.0
+    },
+    "0.2": {
+      "arms": {
+        "random": {
+          "accuracy": 80.0,
+          "macro_f1": 79.98847336065573
+        },
+        "evidence_head": {
+          "accuracy": 86.8,
+          "macro_f1": 86.79978879662075
+        },
+        "loo_head": {
+          "accuracy": 83.6,
+          "macro_f1": 83.59973759580153
+        },
+        "oracle": {
+          "accuracy": 91.60000000000001,
+          "macro_f1": 91.5890994729169
+        },
+        "mmr": {
+          "accuracy": 87.6,
+          "macro_f1": 87.59980159682554
+        },
+        "none": {
+          "accuracy": 90.8,
+          "macro_f1": 90.77505575075003
+        }
+      },
+      "random_to_oracle_span": 11.6,
+      "pct_of_span_closed": {
+        "evidence_head": 58.6,
+        "loo_head": 31.0,
+        "mmr": 65.5
+      },
+      "loo_minus_evidence": -3.2,
+      "mmr_minus_evidence": 0.8
+    }
+  },
+  "runtime_s": 2618.1
+}

@@ -1,0 +1,97 @@
+{
+  "dataset": "imdb",
+  "seed": 42,
+  "head_val_rho": {
+    "head_emb": 0.3872500283197759,
+    "head_emb_ft": 0.43105688508467493,
+    "head_doc": 0.38676720902266615,
+    "head_sentlogit": 0.39834698574079563
+  },
+  "ratios": [
+    0.3,
+    0.2
+  ],
+  "n_train": 1500,
+  "n_test": 250,
+  "cells": {
+    "0.3": {
+      "arms": {
+        "random": {
+          "accuracy": 85.6,
+          "macro_f1": 85.59170081967213
+        },
+        "head_emb": {
+          "accuracy": 88.0,
+          "macro_f1": 88.0
+        },
+        "head_emb_ft": {
+          "accuracy": 88.4,
+          "macro_f1": 88.3953581432573
+        },
+        "head_doc": {
+          "accuracy": 86.8,
+          "macro_f1": 86.76421042498917
+        },
+        "head_sentlogit": {
+          "accuracy": 86.8,
+          "macro_f1": 86.78964308017486
+        },
+        "oracle": {
+          "accuracy": 92.4,
+          "macro_f1": 92.39695878351341
+        },
+        "none": {
+          "accuracy": 90.8,
+          "macro_f1": 90.77505575075003
+        }
+      },
+      "span": 6.8,
+      "pct_of_span_closed": {
+        "head_emb": 35.3,
+        "head_emb_ft": 41.2,
+        "head_doc": 17.6,
+        "head_sentlogit": 17.6
+      }
+    },
+    "0.2": {
+      "arms": {
+        "random": {
+          "accuracy": 80.0,
+          "macro_f1": 79.98847336065573
+        },
+        "head_emb": {
+          "accuracy": 86.4,
+          "macro_f1": 86.4
+        },
+        "head_emb_ft": {
+          "accuracy": 87.6,
+          "macro_f1": 87.58390874573448
+        },
+        "head_doc": {
+          "accuracy": 83.6,
+          "macro_f1": 83.59973759580153
+        },
+        "head_sentlogit": {
+          "accuracy": 85.6,
+          "macro_f1": 85.59631265603996
+        },
+        "oracle": {
+          "accuracy": 93.60000000000001,
+          "macro_f1": 93.59343968223462
+        },
+        "none": {
+          "accuracy": 90.8,
+          "macro_f1": 90.77505575075003
+        }
+      },
+      "span": 13.6,
+      "pct_of_span_closed": {
+        "head_emb": 47.1,
+        "head_emb_ft": 55.9,
+        "head_doc": 26.5,
+        "head_sentlogit": 41.2
+      }
+    }
+  },
+  "runtime_s": 2489.3
+}

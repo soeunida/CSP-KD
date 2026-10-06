@@ -1,0 +1,20 @@
+{
+  "dataset": "imdb",
+  "model": "bert-base-uncased",
+  "train_size": "full",
+  "seed": 42,
+  "n_train": 25000,
+  "n_train_paper": 1500,
+  "n_test": 250,
+  "n_labels": 2,
+  "params_M": 109.5,
+  "epochs": 3,
+  "lr": 2e-05,
+  "bs": 16,
+  "max_len": 256,
+  "paper_claim": null,
+  "delta_vs_paper": null,
+  "runtime_s": 1396.0,
+  "accuracy": 93.2,
+  "macro_f1": 93.19989119825918
+}

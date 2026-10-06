@@ -1,0 +1,21 @@
+results/**/*.pt
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Run logs are a byproduct, not a result: 451 MB of the 512 MB in results/ is
+# .log, and 300 MB of that is two supervisor logs. The numbers the papers cite
+# live in the .json files next to them, which stay tracked.
+*.log
+logs/
+
+# Teacher/embedding cache, rebuilt on demand from the tracked code.
+cache/
+
+# Work-queue coordination state, not results: .claim records which worker pid
+# took a cell, .cursor is a queue position, .lock is an empty mutex. Committing
+# them would freeze a stale pid table into the history and mislead a restarted
+# queue about what is already taken.
+*.claim
+*.lock
+*.cursor

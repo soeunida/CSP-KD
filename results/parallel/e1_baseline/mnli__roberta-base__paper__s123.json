@@ -1,0 +1,20 @@
+{
+  "dataset": "mnli",
+  "model": "roberta-base",
+  "train_size": "paper",
+  "seed": 123,
+  "n_train": 3000,
+  "n_train_paper": 3000,
+  "n_test": 750,
+  "n_labels": 3,
+  "params_M": 124.6,
+  "epochs": 3,
+  "lr": 2e-05,
+  "bs": 16,
+  "max_len": 256,
+  "paper_claim": 87.6,
+  "delta_vs_paper": -14.53,
+  "runtime_s": 53.2,
+  "accuracy": 73.06666666666666,
+  "macro_f1": 73.1122550221195
+}

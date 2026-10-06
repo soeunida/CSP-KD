@@ -1,0 +1,49 @@
+{
+  "config": {
+    "dataset": "newsgroups",
+    "seed": 456,
+    "ratio": 0.3,
+    "bits": 3,
+    "w_aux": 50.0,
+    "encoder": "distilbert-base-uncased",
+    "student": "distilbert-base-uncased",
+    "bs": 16,
+    "scorer_bs": 4,
+    "max_len": 256,
+    "sent_len": 64,
+    "max_sent": 16,
+    "n_docs": 256,
+    "repeats": 7,
+    "out": "results/runtime",
+    "print_out": false
+  },
+  "n_docs": 256,
+  "device": "cuda",
+  "gpu": "NVIDIA RTX A6000",
+  "serving": {
+    "scorer_params": 66560001,
+    "deployed_artefact_identical": true,
+    "scorer_ms_per_doc": 13.416252128990891,
+    "scorer_quantized_ms_per_doc": 14.089649851484864,
+    "selection_ms_per_doc": 0.0030795436032349244,
+    "student_full_ms_per_doc": 9.376417847306584,
+    "student_pruned_ms_per_doc": 7.916835315882054,
+    "student_saving_ms_per_doc": 1.4595825314245303,
+    "selector_overhead_ms_per_doc": 13.419331672594126,
+    "net_ms_per_doc": 11.959749141169596,
+    "tokens_full": 205.61328125,
+    "tokens_pruned": 67.56640625,
+    "timing_sd_pct": {
+      "scorer": 3.3465206347073555,
+      "student_full": 3.08238738850501,
+      "student_pruned": 3.574536517124112,
+      "selection": 0.8475417500563939
+    }
+  },
+  "training": {
+    "scorer_epoch_ms_plain": 24152.290178928524,
+    "scorer_epoch_ms_with_term": 39496.02529313415,
+    "overhead_pct": 63.529110492354675,
+    "n_docs": 256
+  }
+}

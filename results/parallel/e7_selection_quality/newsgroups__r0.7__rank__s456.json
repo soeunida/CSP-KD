@@ -1,0 +1,82 @@
+{
+  "dataset": "newsgroups",
+  "seed": 456,
+  "ratio": 0.7,
+  "teachers": [
+    "bert-base-uncased",
+    "roberta-base"
+  ],
+  "evidence_head": "rank",
+  "evidence_mode": "support",
+  "head_quality": 0.467743621072336,
+  "n_test": 728,
+  "margin": 0.0,
+  "fidelity": {
+    "spearman": {
+      "mean": 0.474101665633727,
+      "std": 0.39989713049867337,
+      "n": 602
+    },
+    "pairwise": {
+      "mean": 0.6936579911899755,
+      "std": 0.1741207734734097,
+      "n": 601
+    },
+    "ndcg": {
+      "mean": 0.814694654323193,
+      "std": 0.1993091343281831,
+      "n": 601
+    },
+    "overlap": {
+      "mean": 0.7339590899122213,
+      "std": 0.22940379275427494,
+      "n": 602
+    },
+    "tok_overlap": {
+      "mean": 0.7447192791232102,
+      "std": 0.24081704132170947,
+      "n": 602
+    },
+    "top1": {
+      "mean": 0.38205980066445183,
+      "std": 0.4862951142893144,
+      "n": 602
+    },
+    "recall": {
+      "mean": 0.7339590899122213,
+      "std": 0.22940379275427494,
+      "n": 602
+    },
+    "shuffled_spearman": {
+      "mean": 0.46038568807461455,
+      "std": 0.40647327149169077,
+      "n": 602
+    }
+  },
+  "position": {
+    "teacher_mean": 0.48327311100369647,
+    "head_mean": 0.48140880788358,
+    "lead_overlap_head": {
+      "mean": 0.682061547023919,
+      "std": 0.24288944875694474,
+      "n": 602
+    },
+    "lead_overlap_teacher": {
+      "mean": 0.68653030588641,
+      "std": 0.24730752781850762,
+      "n": 602
+    }
+  },
+  "teacher_agreement_at_budget": {
+    "mean": 0.7915638190335893,
+    "std": 0.22600262654470704,
+    "n": 602
+  },
+  "evidence_validity": {
+    "loo_spearman_mean": 0.24081049215887823,
+    "loo_spearman_std": 0.5134155032148985,
+    "loo_top1_agreement": 0.5535714285714286,
+    "n_docs": 99
+  },
+  "runtime_s": 1330.5
+}

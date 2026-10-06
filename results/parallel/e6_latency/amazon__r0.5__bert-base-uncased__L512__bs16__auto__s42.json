@@ -1,0 +1,40 @@
+{
+  "device": "cuda",
+  "max_len": 512,
+  "sort_by_length": false,
+  "dataset": "amazon",
+  "ratio": 0.5,
+  "student": "bert-base-uncased",
+  "encoder": "distilbert-base-uncased",
+  "seed": 42,
+  "batch_size": 16,
+  "n_docs": 250,
+  "tokens_full": 100.0,
+  "tokens_pruned": 60.3,
+  "token_retention_pct": 60.31,
+  "latency_full_ms": 5.221,
+  "latency_pruned_ms": 3.86,
+  "latency_saved_ms": 1.362,
+  "latency_reduction_pct": 26.08,
+  "latency_full_bs1_ms": 13.344,
+  "latency_pruned_bs1_ms": 12.604,
+  "embed_ms_per_doc": 11.794,
+  "graph_cost_louvain": {
+    "graph_ms": 0.13483950169757009,
+    "cluster_ms": 0.39581296732649207,
+    "centrality_ms": 1.3625474530272186,
+    "total_ms": 1.8931999220512807,
+    "n_docs": 240
+  },
+  "graph_cost_no_clustering": {
+    "graph_ms": 0.12859399430453777,
+    "cluster_ms": 0.006170012056827545,
+    "centrality_ms": 1.129623968154192,
+    "total_ms": 1.2643879745155573,
+    "n_docs": 240
+  },
+  "clustering_ms": 0.3958,
+  "total_overhead_ms": 13.687,
+  "net_saving_ms": -12.325,
+  "net_positive": false
+}

@@ -1,0 +1,182 @@
+{
+  "config": {
+    "dataset": "imdb",
+    "seed": 42,
+    "ratio": 0.25,
+    "bits": "8,4,3",
+    "train_bits": 4,
+    "encoder": "google/bert_uncased_L-4_H-512_A-8",
+    "student": "distilbert-base-uncased",
+    "teachers": "bert-base-uncased,roberta-base",
+    "arms": "fp_kd,stability,qacd_norank,qacd",
+    "scorer_epochs": 3,
+    "scorer_lr": 2e-05,
+    "scorer_bs": 4,
+    "epochs": 4,
+    "teacher_epochs": 3,
+    "teacher_pool_mult": 3,
+    "lr": 3e-05,
+    "bs": 16,
+    "max_len": 256,
+    "sent_len": 64,
+    "max_sent": 16,
+    "bit_curriculum": "",
+    "tag": "",
+    "limit": 0,
+    "out": "results/parallel/e15_qacd_encoder"
+  },
+  "arms": {
+    "fp_kd": {
+      "fp32": {
+        "accuracy": 0.876,
+        "macro_f1": 0.8759503801520608,
+        "tau_teacher": 0.249463385296197,
+        "exact_match_vs_fp": 100.0,
+        "jaccard_vs_fp": 1.0,
+        "tokens_test": 82.792,
+        "token_retention_pct": 27.687409706244317
+      },
+      "int8": {
+        "accuracy": 0.872,
+        "macro_f1": 0.8719262295081966,
+        "tau_teacher": 0.2485246501992414,
+        "exact_match_vs_fp": 97.6,
+        "jaccard_vs_fp": 0.9903666666666667,
+        "tokens_test": 82.716,
+        "token_retention_pct": 27.661993686125523
+      },
+      "int4": {
+        "accuracy": 0.88,
+        "macro_f1": 0.8799308401639344,
+        "tau_teacher": 0.22760185779256817,
+        "exact_match_vs_fp": 75.6,
+        "jaccard_vs_fp": 0.8441873015873016,
+        "tokens_test": 83.264,
+        "token_retention_pct": 27.84525656803467
+      },
+      "int3": {
+        "accuracy": 0.848,
+        "macro_f1": 0.8473748473748474,
+        "tau_teacher": 0.20872902901801776,
+        "exact_match_vs_fp": 52.0,
+        "jaccard_vs_fp": 0.6544516594516595,
+        "tokens_test": 84.024,
+        "token_retention_pct": 28.099416769222536
+      }
+    },
+    "stability": {
+      "fp32": {
+        "accuracy": 0.868,
+        "macro_f1": 0.8678964308017485,
+        "tau_teacher": 0.2802725135906335,
+        "exact_match_vs_fp": 100.0,
+        "jaccard_vs_fp": 1.0,
+        "tokens_test": 82.364,
+        "token_retention_pct": 27.544277382417462
+      },
+      "int8": {
+        "accuracy": 0.864,
+        "macro_f1": 0.8638605932474854,
+        "tau_teacher": 0.2804557664552975,
+        "exact_match_vs_fp": 99.2,
+        "jaccard_vs_fp": 0.9954,
+        "tokens_test": 82.376,
+        "token_retention_pct": 27.548290438225695
+      },
+      "int4": {
+        "accuracy": 0.864,
+        "macro_f1": 0.863921618852459,
+        "tau_teacher": 0.27911100370153086,
+        "exact_match_vs_fp": 83.2,
+        "jaccard_vs_fp": 0.8813190476190476,
+        "tokens_test": 82.768,
+        "token_retention_pct": 27.679383594627854
+      },
+      "int3": {
+        "accuracy": 0.844,
+        "macro_f1": 0.84387760003843,
+        "tau_teacher": 0.27413576713328847,
+        "exact_match_vs_fp": 62.4,
+        "jaccard_vs_fp": 0.7443251082251081,
+        "tokens_test": 82.952,
+        "token_retention_pct": 27.74091711702071
+      }
+    },
+    "qacd_norank": {
+      "fp32": {
+        "accuracy": 0.888,
+        "macro_f1": 0.8878851944391057,
+        "tau_teacher": 0.2540686504758519,
+        "exact_match_vs_fp": 100.0,
+        "jaccard_vs_fp": 1.0,
+        "tokens_test": 81.996,
+        "token_retention_pct": 27.421210337631763
+      },
+      "int8": {
+        "accuracy": 0.888,
+        "macro_f1": 0.8878851944391057,
+        "tau_teacher": 0.2539248842255081,
+        "exact_match_vs_fp": 98.4,
+        "jaccard_vs_fp": 0.9904190476190475,
+        "tokens_test": 81.968,
+        "token_retention_pct": 27.4118465407459
+      },
+      "int4": {
+        "accuracy": 0.868,
+        "macro_f1": 0.8679471788715487,
+        "tau_teacher": 0.2512419163847713,
+        "exact_match_vs_fp": 77.2,
+        "jaccard_vs_fp": 0.8572365079365079,
+        "tokens_test": 82.008,
+        "token_retention_pct": 27.42522339343999
+      },
+      "int3": {
+        "accuracy": 0.852,
+        "macro_f1": 0.8518079430942501,
+        "tau_teacher": 0.2461752265721256,
+        "exact_match_vs_fp": 54.400000000000006,
+        "jaccard_vs_fp": 0.6793666666666667,
+        "tokens_test": 82.268,
+        "token_retention_pct": 27.512172935951625
+      }
+    },
+    "qacd": {
+      "fp32": {
+        "accuracy": 0.888,
+        "macro_f1": 0.8879713206580885,
+        "tau_teacher": 0.25517739569303216,
+        "exact_match_vs_fp": 100.0,
+        "jaccard_vs_fp": 1.0,
+        "tokens_test": 81.928,
+        "token_retention_pct": 27.398469688051794
+      },
+      "int8": {
+        "accuracy": 0.884,
+        "macro_f1": 0.8839832935942775,
+        "tau_teacher": 0.2571822869593094,
+        "exact_match_vs_fp": 97.6,
+        "jaccard_vs_fp": 0.9882489177489178,
+        "tokens_test": 81.848,
+        "token_retention_pct": 27.3717159826636
+      },
+      "int4": {
+        "accuracy": 0.896,
+        "macro_f1": 0.8959933435739887,
+        "tau_teacher": 0.25418888929125777,
+        "exact_match_vs_fp": 80.0,
+        "jaccard_vs_fp": 0.8749787878787879,
+        "tokens_test": 81.836,
+        "token_retention_pct": 27.36770292685537
+      },
+      "int3": {
+        "accuracy": 0.876,
+        "macro_f1": 0.8759027077228547,
+        "tau_teacher": 0.2560963275245984,
+        "exact_match_vs_fp": 56.00000000000001,
+        "jaccard_vs_fp": 0.7005422799422799,
+        "tokens_test": 82.468,
+        "token_retention_pct": 27.579057199422124
+      }
+    }
+  }
+}

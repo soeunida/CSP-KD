@@ -1,0 +1,27 @@
+{
+  "dataset": "newsgroups",
+  "ratio": 0.5,
+  "seed": 42,
+  "n_train": 2918,
+  "n_test": 727,
+  "note": "identical config repeated; only training nondeterminism varies",
+  "floor": {
+    "n_repeats": 8,
+    "accuracies": [
+      64.924,
+      63.411,
+      64.237,
+      65.199,
+      63.411,
+      64.512,
+      63.686,
+      64.512
+    ],
+    "mean": 64.237,
+    "sd": 0.678,
+    "range": 1.788,
+    "f1_range": 2.031,
+    "min_credible_difference": 1.788
+  },
+  "runtime_s": 3906.3
+}

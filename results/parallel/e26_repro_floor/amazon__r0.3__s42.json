@@ -1,0 +1,27 @@
+{
+  "dataset": "amazon",
+  "ratio": 0.3,
+  "seed": 42,
+  "n_train": 1500,
+  "n_test": 375,
+  "note": "identical config repeated; only training nondeterminism varies",
+  "floor": {
+    "n_repeats": 8,
+    "accuracies": [
+      87.2,
+      87.467,
+      88.267,
+      87.2,
+      87.467,
+      87.467,
+      86.933,
+      88.533
+    ],
+    "mean": 87.567,
+    "sd": 0.551,
+    "range": 1.6,
+    "f1_range": 1.595,
+    "min_credible_difference": 1.6
+  },
+  "runtime_s": 1504.6
+}

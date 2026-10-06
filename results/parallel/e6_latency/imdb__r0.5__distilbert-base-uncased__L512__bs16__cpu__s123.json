@@ -1,0 +1,40 @@
+{
+  "device": "cpu",
+  "max_len": 512,
+  "sort_by_length": false,
+  "dataset": "imdb",
+  "ratio": 0.5,
+  "student": "distilbert-base-uncased",
+  "encoder": "distilbert-base-uncased",
+  "seed": 123,
+  "batch_size": 16,
+  "n_docs": 60,
+  "tokens_full": 277.8,
+  "tokens_pruned": 179.1,
+  "token_retention_pct": 64.46,
+  "latency_full_ms": 210.281,
+  "latency_pruned_ms": 186.093,
+  "latency_saved_ms": 24.187,
+  "latency_reduction_pct": 11.5,
+  "latency_full_bs1_ms": 116.322,
+  "latency_pruned_bs1_ms": 78.656,
+  "embed_ms_per_doc": 284.277,
+  "graph_cost_louvain": {
+    "graph_ms": 0.19812403479591012,
+    "cluster_ms": 1.3425219804048538,
+    "centrality_ms": 2.3329915129579604,
+    "total_ms": 3.8736375281587243,
+    "n_docs": 60
+  },
+  "graph_cost_no_clustering": {
+    "graph_ms": 0.1724090543575585,
+    "cluster_ms": 0.006524962373077869,
+    "centrality_ms": 1.2650875141844153,
+    "total_ms": 1.4440215309150517,
+    "n_docs": 60
+  },
+  "clustering_ms": 1.3425,
+  "total_overhead_ms": 288.151,
+  "net_saving_ms": -263.964,
+  "net_positive": false
+}

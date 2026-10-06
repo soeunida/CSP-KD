@@ -1,0 +1,75 @@
+{
+  "config": {
+    "dataset": "newsgroups",
+    "seed": 42,
+    "ratio": 0.15,
+    "bits": "8,4,3",
+    "encoder": "distilbert-base-uncased",
+    "student": "distilbert-base-uncased",
+    "teachers": "bert-base-uncased,roberta-base",
+    "selectors": "centrality,evidence",
+    "epochs": 4,
+    "teacher_epochs": 3,
+    "teacher_pool_mult": 3,
+    "lr": 3e-05,
+    "bs": 16,
+    "max_len": 256,
+    "emb_len": 128,
+    "out": "results/quant/accuracy"
+  },
+  "head_rho": 0.5060459371045768,
+  "selectors": {
+    "centrality": {
+      "fp32": {
+        "accuracy": 0.515818431911967,
+        "macro_f1": 0.49009392250173517,
+        "exact_set_match_vs_fp": 100.0,
+        "tokens_test": 47.987620357634114
+      },
+      "int8": {
+        "accuracy": 0.5116918844566712,
+        "macro_f1": 0.4866708832837879,
+        "exact_set_match_vs_fp": 95.87345254470426,
+        "tokens_test": 48.00550206327373
+      },
+      "int4": {
+        "accuracy": 0.5048143053645117,
+        "macro_f1": 0.4794285868316379,
+        "exact_set_match_vs_fp": 72.48968363136176,
+        "tokens_test": 48.30261348005502
+      },
+      "int3": {
+        "accuracy": 0.515818431911967,
+        "macro_f1": 0.49469505597306174,
+        "exact_set_match_vs_fp": 57.49656121045392,
+        "tokens_test": 48.13067400275103
+      }
+    },
+    "evidence": {
+      "fp32": {
+        "accuracy": 0.6066024759284732,
+        "macro_f1": 0.5779173309147407,
+        "exact_set_match_vs_fp": 100.0,
+        "tokens_test": 51.86932599724897
+      },
+      "int8": {
+        "accuracy": 0.6038514442916093,
+        "macro_f1": 0.5750851840610098,
+        "exact_set_match_vs_fp": 96.42365887207703,
+        "tokens_test": 51.88720770288858
+      },
+      "int4": {
+        "accuracy": 0.5928473177441541,
+        "macro_f1": 0.5652030853224342,
+        "exact_set_match_vs_fp": 65.06189821182944,
+        "tokens_test": 53.18431911966988
+      },
+      "int3": {
+        "accuracy": 0.5777166437414031,
+        "macro_f1": 0.5524899867478962,
+        "exact_set_match_vs_fp": 47.18019257221458,
+        "tokens_test": 54.103163686382395
+      }
+    }
+  }
+}

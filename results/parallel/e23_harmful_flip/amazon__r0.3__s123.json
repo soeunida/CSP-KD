@@ -1,0 +1,56 @@
+{
+  "dataset": "amazon",
+  "ratio": 0.3,
+  "seed": 123,
+  "ft_encoder": true,
+  "samples": 8,
+  "n_test": 375,
+  "head_val_rho": 0.5793085737961483,
+  "cells": {
+    "4": {
+      "flip_rate": 0.33066666666666666,
+      "harmful_rate": 0.032,
+      "helpful_rate": 0.024,
+      "harmful_given_flip": 0.0967741935483871,
+      "net_accuracy_change": -0.8,
+      "auc_flip": {
+        "Q_grad": 0.5620025136154169,
+        "Q_sampled": 0.608533607505462,
+        "C_margin": 0.638353581901969,
+        "R_redund": 0.2812299190335432,
+        "n_sent": 0.6152808122349313
+      },
+      "auc_harmful": {
+        "Q_grad": 0.6027696793002916,
+        "Q_sampled": 0.8131313131313131,
+        "C_margin": 0.5177356656948494,
+        "R_redund": 0.39003673094582186,
+        "n_sent": 0.37718089990817266
+      },
+      "corr_Qgrad_Qsampled": -0.03629941747748073
+    },
+    "3": {
+      "flip_rate": 0.5733333333333334,
+      "harmful_rate": 0.08266666666666667,
+      "helpful_rate": 0.032,
+      "harmful_given_flip": 0.14418604651162792,
+      "net_accuracy_change": -5.066666666666666,
+      "auc_flip": {
+        "Q_grad": 0.5701993355481727,
+        "Q_sampled": 0.4686627906976744,
+        "C_margin": 0.6358139534883721,
+        "R_redund": 0.17005813953488372,
+        "n_sent": 0.6413372093023256
+      },
+      "auc_harmful": {
+        "Q_grad": 0.5746714456391876,
+        "Q_sampled": 0.5343210802700675,
+        "C_margin": 0.5558542413381123,
+        "R_redund": 0.31564141035258814,
+        "n_sent": 0.4824643660915229
+      },
+      "corr_Qgrad_Qsampled": -0.2678371679643816
+    }
+  },
+  "runtime_s": 949.0
+}

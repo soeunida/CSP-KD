@@ -1,0 +1,82 @@
+{
+  "config": {
+    "dataset": "amazon",
+    "seed": 123,
+    "ratio": 0.3,
+    "bits": 3,
+    "gate_frac": 0.2,
+    "w_rank": 1.0,
+    "arms": "random_gate,C_gate,oracle_gate,scorer_rankstab",
+    "encoder": "distilbert-base-uncased",
+    "student": "distilbert-base-uncased",
+    "teachers": "bert-base-uncased,roberta-base",
+    "scorer_epochs": 3,
+    "scorer_lr": 2e-05,
+    "scorer_bs": 4,
+    "epochs": 4,
+    "teacher_epochs": 3,
+    "teacher_pool_mult": 3,
+    "lr": 3e-05,
+    "bs": 16,
+    "max_len": 256,
+    "sent_len": 64,
+    "max_sent": 16,
+    "alts": 6,
+    "tag": "",
+    "limit": 0,
+    "out": "results/gate_ceiling"
+  },
+  "gate_budget": 300,
+  "oracle": {
+    "train_harmful_documents": 52,
+    "gate_budget": 300,
+    "oracle_purity_pct": 17.333333333333336,
+    "overlap_with_C_gate_pct": 21.666666666666668
+  },
+  "arms": {
+    "random_gate": {
+      "scorer": "fp",
+      "kd_documents": 300,
+      "acc_fp_subset": 88.26666666666667,
+      "acc_w3_subset": 87.2,
+      "acc_w4_subset": 87.46666666666667,
+      "harmful_transition_pct": 4.0,
+      "helpful_transition_pct": 2.933333333333333,
+      "subset_moved_pct": 36.8,
+      "seconds": 78.90079808235168
+    },
+    "C_gate": {
+      "scorer": "fp",
+      "kd_documents": 300,
+      "acc_fp_subset": 88.26666666666667,
+      "acc_w3_subset": 88.8,
+      "acc_w4_subset": 86.93333333333332,
+      "harmful_transition_pct": 3.733333333333334,
+      "helpful_transition_pct": 4.266666666666667,
+      "subset_moved_pct": 36.8,
+      "seconds": 79.9892885684967
+    },
+    "oracle_gate": {
+      "scorer": "fp",
+      "kd_documents": 300,
+      "acc_fp_subset": 89.06666666666668,
+      "acc_w3_subset": 88.53333333333333,
+      "acc_w4_subset": 87.73333333333333,
+      "harmful_transition_pct": 3.2,
+      "helpful_transition_pct": 2.666666666666667,
+      "subset_moved_pct": 36.8,
+      "seconds": 81.33839154243469
+    },
+    "scorer_rankstab": {
+      "scorer": "stab",
+      "kd_documents": 300,
+      "acc_fp_subset": 88.53333333333333,
+      "acc_w3_subset": 89.06666666666668,
+      "acc_w4_subset": 88.53333333333333,
+      "harmful_transition_pct": 1.866666666666667,
+      "helpful_transition_pct": 2.4,
+      "subset_moved_pct": 26.666666666666668,
+      "seconds": 78.92163014411926
+    }
+  }
+}

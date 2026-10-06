@@ -1,0 +1,54 @@
+{
+  "dataset": "newsgroups",
+  "ratio": 0.5,
+  "seed": 123,
+  "sigma": 0.34,
+  "lam_pd": 1.0,
+  "lam_sic": 1.0,
+  "n_train": 2930,
+  "n_test": 732,
+  "arms": {
+    "none": {
+      "accuracy": 68.44262295081968,
+      "macro_f1": 67.3078839867694
+    },
+    "hard": {
+      "accuracy": 65.57377049180327,
+      "macro_f1": 63.86698379315057,
+      "subset_pred_agreement": 0.8674863387978142,
+      "acc_on_sampled_subset": 63.25136612021858
+    },
+    "multi": {
+      "accuracy": 66.66666666666666,
+      "macro_f1": 64.45804445719162,
+      "subset_pred_agreement": 0.8661202185792349,
+      "acc_on_sampled_subset": 63.661202185792355
+    },
+    "multi_random": {
+      "accuracy": 68.16939890710383,
+      "macro_f1": 64.83450283417929,
+      "subset_pred_agreement": 0.8633879781420765,
+      "acc_on_sampled_subset": 64.89071038251366
+    },
+    "multi_full": {
+      "accuracy": 68.44262295081968,
+      "macro_f1": 65.83167569681673,
+      "subset_pred_agreement": 0.8674863387978142,
+      "acc_on_sampled_subset": 61.885245901639344
+    },
+    "multi_dropout": {
+      "accuracy": 67.21311475409836,
+      "macro_f1": 64.44266855884078,
+      "subset_pred_agreement": 0.8620218579234973,
+      "acc_on_sampled_subset": 63.114754098360656
+    }
+  },
+  "sic_minus_hard": null,
+  "sic_minus_multi": null,
+  "multi_minus_random": -1.503,
+  "multi_minus_full": -1.776,
+  "multi_minus_dropout": -0.546,
+  "sikd_minus_pd": null,
+  "gap_to_none": null,
+  "runtime_s": 3192.5
+}

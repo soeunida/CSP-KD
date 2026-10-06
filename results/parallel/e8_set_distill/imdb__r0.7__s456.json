@@ -1,0 +1,87 @@
+{
+  "dataset": "imdb",
+  "ratio": 0.7,
+  "seed": 456,
+  "teachers": [
+    "bert-base-uncased",
+    "roberta-base"
+  ],
+  "student": "distilbert-base-uncased",
+  "n_train": 1500,
+  "n_test": 250,
+  "tokens_full_test": 207.95,
+  "set_scorer_val_step_acc": 0.22481751824817517,
+  "oracles_run": true,
+  "oracle_target": "teacher_predicted_class",
+  "rank_head_val_rho": 0.411352690102436,
+  "methods": {
+    "none": {
+      "accuracy": 88.0,
+      "macro_f1": 87.99692721336663,
+      "tokens_test": 207.91,
+      "token_retention_pct": 99.98,
+      "sentences_kept": 10.51,
+      "overlap_with_set_oracle": 1.0
+    },
+    "lead": {
+      "accuracy": 86.0,
+      "macro_f1": 85.99439775910365,
+      "tokens_test": 162.46,
+      "token_retention_pct": 78.12,
+      "sentences_kept": 7.48,
+      "overlap_with_set_oracle": 0.6822
+    },
+    "csp": {
+      "accuracy": 87.6,
+      "macro_f1": 87.59821414283657,
+      "tokens_test": 183.76,
+      "token_retention_pct": 88.36,
+      "sentences_kept": 7.41,
+      "overlap_with_set_oracle": 0.6802
+    },
+    "evidence_topk": {
+      "accuracy": 87.6,
+      "macro_f1": 87.59503801520609,
+      "tokens_test": 167.32,
+      "token_retention_pct": 80.46,
+      "sentences_kept": 6.76,
+      "overlap_with_set_oracle": 0.6808
+    },
+    "mmr": {
+      "accuracy": 87.2,
+      "macro_f1": 87.19918074756785,
+      "tokens_test": 167.25,
+      "token_retention_pct": 80.43,
+      "sentences_kept": 6.8,
+      "overlap_with_set_oracle": 0.6871
+    },
+    "oracle_topk": {
+      "accuracy": 91.2,
+      "macro_f1": 91.19943676395289,
+      "tokens_test": 164.64,
+      "token_retention_pct": 79.17,
+      "sentences_kept": 7.18,
+      "overlap_with_set_oracle": 0.7857
+    },
+    "oracle_greedy": {
+      "accuracy": 91.2,
+      "macro_f1": 91.19943676395289,
+      "tokens_test": 163.76,
+      "token_retention_pct": 78.75,
+      "sentences_kept": 7.39,
+      "overlap_with_set_oracle": 1.0
+    },
+    "set_learned": {
+      "accuracy": 87.6,
+      "macro_f1": 87.59980159682554,
+      "tokens_test": 161.82,
+      "token_retention_pct": 77.82,
+      "sentences_kept": 7.73,
+      "overlap_with_set_oracle": 0.7514
+    }
+  },
+  "headroom_set_over_topk": 0.0,
+  "learned_vs_mmr": 0.4,
+  "learned_vs_independent": 0.0,
+  "runtime_s": 2005.2
+}

@@ -1,0 +1,54 @@
+{
+  "dataset": "imdb",
+  "ratio": 0.5,
+  "seed": 123,
+  "sigma": 0.34,
+  "lam_pd": 1.0,
+  "lam_sic": 1.0,
+  "n_train": 1500,
+  "n_test": 250,
+  "arms": {
+    "none": {
+      "accuracy": 88.4,
+      "macro_f1": 88.37749883774988
+    },
+    "hard": {
+      "accuracy": 89.60000000000001,
+      "macro_f1": 89.57598306498171,
+      "subset_pred_agreement": 0.908,
+      "acc_on_sampled_subset": 90.0
+    },
+    "multi": {
+      "accuracy": 90.4,
+      "macro_f1": 90.4,
+      "subset_pred_agreement": 0.916,
+      "acc_on_sampled_subset": 90.8
+    },
+    "multi_random": {
+      "accuracy": 92.4,
+      "macro_f1": 92.39987839805437,
+      "subset_pred_agreement": 0.928,
+      "acc_on_sampled_subset": 92.80000000000001
+    },
+    "multi_full": {
+      "accuracy": 90.4,
+      "macro_f1": 90.39015952335191,
+      "subset_pred_agreement": 0.908,
+      "acc_on_sampled_subset": 92.0
+    },
+    "multi_dropout": {
+      "accuracy": 91.60000000000001,
+      "macro_f1": 91.59879022579251,
+      "subset_pred_agreement": 0.932,
+      "acc_on_sampled_subset": 93.2
+    }
+  },
+  "sic_minus_hard": null,
+  "sic_minus_multi": null,
+  "multi_minus_random": -2.0,
+  "multi_minus_full": 0.0,
+  "multi_minus_dropout": -1.2,
+  "sikd_minus_pd": null,
+  "gap_to_none": null,
+  "runtime_s": 2192.9
+}

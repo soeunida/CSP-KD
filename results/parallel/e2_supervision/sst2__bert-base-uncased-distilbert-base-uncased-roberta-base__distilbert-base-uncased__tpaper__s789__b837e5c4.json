@@ -1,0 +1,52 @@
+{
+  "dataset": "sst2",
+  "teachers": [
+    "bert-base-uncased",
+    "distilbert-base-uncased",
+    "roberta-base"
+  ],
+  "student": "distilbert-base-uncased",
+  "seed": 789,
+  "tau": 2.0,
+  "alpha": 1.0,
+  "epochs": 3,
+  "teacher_train_size": "paper",
+  "n_teacher_train": 1500,
+  "n_train": 1500,
+  "n_test": 375,
+  "teacher_accuracy": {
+    "bert-base-uncased": 89.86666666666666,
+    "distilbert-base-uncased": 84.26666666666667,
+    "roberta-base": 90.13333333333333
+  },
+  "best_teacher": "roberta-base",
+  "worst_teacher": "distilbert-base-uncased",
+  "teacher_disagreement": 0.3058448036511739,
+  "arms": {
+    "hard": {
+      "accuracy": 85.06666666666666,
+      "macro_f1": 85.06656047331892
+    },
+    "single_best": {
+      "accuracy": 85.86666666666667,
+      "macro_f1": 85.8602315009142
+    },
+    "single_worst": {
+      "accuracy": 85.33333333333334,
+      "macro_f1": 85.33333333333334
+    },
+    "uniform": {
+      "accuracy": 86.13333333333333,
+      "macro_f1": 86.13323472522471
+    },
+    "entropy": {
+      "accuracy": 85.86666666666667,
+      "macro_f1": 85.86666666666667
+    },
+    "oracle": {
+      "accuracy": 85.86666666666667,
+      "macro_f1": 85.86666666666667
+    }
+  },
+  "runtime_s": 137.2
+}

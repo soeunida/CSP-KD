@@ -1,0 +1,68 @@
+{
+  "dataset": "amazon",
+  "ratio": 0.5,
+  "seed": 123,
+  "where": "encoder",
+  "bits_tested": [
+    8,
+    6,
+    4,
+    3,
+    2
+  ],
+  "n_test": 375,
+  "encoder": "distilbert-base-uncased",
+  "student": "distilbert-base-uncased",
+  "rank_head_val_rho": 0.41870175900814893,
+  "margin": {
+    "mean": 0.103434,
+    "median": 0.071937,
+    "p10": -0.560724,
+    "frac_below_0_01": 0.031,
+    "n": 355
+  },
+  "mean_score_range": 1.0,
+  "arms": {
+    "encoder_w8": {
+      "where": "encoder",
+      "bits": 8,
+      "subset_overlap": 0.9846,
+      "top1_agreement": 0.9859,
+      "subset_changed_frac": 0.031,
+      "max_score_shift": 0.026194
+    },
+    "encoder_w6": {
+      "where": "encoder",
+      "bits": 6,
+      "subset_overlap": 0.937,
+      "top1_agreement": 0.907,
+      "subset_changed_frac": 0.1211,
+      "max_score_shift": 0.095634
+    },
+    "encoder_w4": {
+      "where": "encoder",
+      "bits": 4,
+      "subset_overlap": 0.7948,
+      "top1_agreement": 0.6704,
+      "subset_changed_frac": 0.3662,
+      "max_score_shift": 0.339949
+    },
+    "encoder_w3": {
+      "where": "encoder",
+      "bits": 3,
+      "subset_overlap": 0.6224,
+      "top1_agreement": 0.462,
+      "subset_changed_frac": 0.6028,
+      "max_score_shift": 0.589715
+    },
+    "encoder_w2": {
+      "where": "encoder",
+      "bits": 2,
+      "subset_overlap": 0.5256,
+      "top1_agreement": 0.2676,
+      "subset_changed_frac": 0.7521,
+      "max_score_shift": 0.750701
+    }
+  },
+  "runtime_s": 473.9
+}

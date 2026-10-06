@@ -1,0 +1,63 @@
+{
+  "dataset": "imdb",
+  "ratio": 0.5,
+  "seed": 456,
+  "teachers": [
+    "bert-base-uncased",
+    "roberta-base"
+  ],
+  "student": "distilbert-base-uncased",
+  "n_train": 1500,
+  "n_test": 250,
+  "tokens_full_test": 207.95,
+  "set_scorer_val_step_acc": null,
+  "oracles_run": false,
+  "oracle_target": "teacher_predicted_class",
+  "rank_head_val_rho": 0.4011629357707284,
+  "methods": {
+    "none": {
+      "accuracy": 88.0,
+      "macro_f1": 87.99692721336663,
+      "tokens_test": 207.91,
+      "token_retention_pct": 99.98,
+      "sentences_kept": 10.51,
+      "overlap_with_set_oracle": null
+    },
+    "lead": {
+      "accuracy": 82.0,
+      "macro_f1": 81.99740762669825,
+      "tokens_test": 130.08,
+      "token_retention_pct": 62.55,
+      "sentences_kept": 5.56,
+      "overlap_with_set_oracle": null
+    },
+    "csp": {
+      "accuracy": 83.6,
+      "macro_f1": 83.59763805988064,
+      "tokens_test": 155.56,
+      "token_retention_pct": 74.81,
+      "sentences_kept": 5.29,
+      "overlap_with_set_oracle": null
+    },
+    "evidence_topk": {
+      "accuracy": 85.6,
+      "macro_f1": 85.57692307692308,
+      "tokens_test": 135.02,
+      "token_retention_pct": 64.93,
+      "sentences_kept": 4.77,
+      "overlap_with_set_oracle": null
+    },
+    "mmr": {
+      "accuracy": 85.6,
+      "macro_f1": 85.5546995377504,
+      "tokens_test": 134.81,
+      "token_retention_pct": 64.83,
+      "sentences_kept": 4.86,
+      "overlap_with_set_oracle": null
+    }
+  },
+  "headroom_set_over_topk": null,
+  "learned_vs_mmr": null,
+  "learned_vs_independent": null,
+  "runtime_s": 1015.1
+}

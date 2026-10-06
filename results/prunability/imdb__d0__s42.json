@@ -1,0 +1,23 @@
+{
+  "config": {
+    "dataset": "imdb",
+    "seed": 42,
+    "n_docs": 150,
+    "max_sent": 20,
+    "distractors": 0,
+    "distractor_source": "newsgroups",
+    "teachers": "bert-base-uncased,roberta-base",
+    "teacher_epochs": 3,
+    "teacher_pool_mult": 3,
+    "max_len": 256,
+    "tag": "",
+    "out": "results/prunability"
+  },
+  "n_docs": 147,
+  "sentences_per_doc": 10.12,
+  "droppable": 0.9735385174160683,
+  "individually_sufficient": 0.7797223736694261,
+  "load_top1": 0.49901410531835494,
+  "gini": 0.5474983471281846,
+  "mean_importance": 0.029455487555739582
+}

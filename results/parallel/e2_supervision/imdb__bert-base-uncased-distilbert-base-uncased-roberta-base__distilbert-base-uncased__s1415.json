@@ -1,0 +1,50 @@
+{
+  "dataset": "imdb",
+  "teachers": [
+    "bert-base-uncased",
+    "distilbert-base-uncased",
+    "roberta-base"
+  ],
+  "student": "distilbert-base-uncased",
+  "seed": 1415,
+  "tau": 2.0,
+  "alpha": 1.0,
+  "epochs": 3,
+  "n_train": 1500,
+  "n_test": 250,
+  "teacher_accuracy": {
+    "bert-base-uncased": 88.0,
+    "distilbert-base-uncased": 89.2,
+    "roberta-base": 94.0
+  },
+  "best_teacher": "roberta-base",
+  "worst_teacher": "bert-base-uncased",
+  "teacher_disagreement": 0.17399414256215096,
+  "arms": {
+    "hard": {
+      "accuracy": 88.8,
+      "macro_f1": 88.79354508196722
+    },
+    "single_best": {
+      "accuracy": 88.4,
+      "macro_f1": 88.39981439703035
+    },
+    "single_worst": {
+      "accuracy": 89.60000000000001,
+      "macro_f1": 89.59733691825107
+    },
+    "uniform": {
+      "accuracy": 88.0,
+      "macro_f1": 88.0
+    },
+    "entropy": {
+      "accuracy": 88.8,
+      "macro_f1": 88.8
+    },
+    "oracle": {
+      "accuracy": 88.8,
+      "macro_f1": 88.8
+    }
+  },
+  "runtime_s": 326.3
+}

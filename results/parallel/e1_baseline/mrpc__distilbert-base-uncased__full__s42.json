@@ -1,0 +1,20 @@
+{
+  "dataset": "mrpc",
+  "model": "distilbert-base-uncased",
+  "train_size": "full",
+  "seed": 42,
+  "n_train": 3668,
+  "n_train_paper": 2400,
+  "n_test": 408,
+  "n_labels": 2,
+  "params_M": 67.0,
+  "epochs": 3,
+  "lr": 2e-05,
+  "bs": 16,
+  "max_len": 256,
+  "paper_claim": 87.5,
+  "delta_vs_paper": -1.72,
+  "runtime_s": 38.1,
+  "accuracy": 85.7843137254902,
+  "macro_f1": 82.44249888707523
+}

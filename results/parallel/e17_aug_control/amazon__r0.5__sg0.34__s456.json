@@ -1,0 +1,54 @@
+{
+  "dataset": "amazon",
+  "ratio": 0.5,
+  "seed": 456,
+  "sigma": 0.34,
+  "lam_pd": 1.0,
+  "lam_sic": 1.0,
+  "n_train": 1500,
+  "n_test": 375,
+  "arms": {
+    "none": {
+      "accuracy": 89.06666666666668,
+      "macro_f1": 89.02169954801533
+    },
+    "hard": {
+      "accuracy": 87.46666666666667,
+      "macro_f1": 87.45774773172033,
+      "subset_pred_agreement": 0.944,
+      "acc_on_sampled_subset": 86.4
+    },
+    "multi": {
+      "accuracy": 89.60000000000001,
+      "macro_f1": 89.59970416936305,
+      "subset_pred_agreement": 0.9466666666666667,
+      "acc_on_sampled_subset": 88.26666666666667
+    },
+    "multi_random": {
+      "accuracy": 88.26666666666667,
+      "macro_f1": 88.26658322903629,
+      "subset_pred_agreement": 0.952,
+      "acc_on_sampled_subset": 87.46666666666667
+    },
+    "multi_full": {
+      "accuracy": 92.53333333333333,
+      "macro_f1": 92.5290300546448,
+      "subset_pred_agreement": 0.9466666666666667,
+      "acc_on_sampled_subset": 88.53333333333333
+    },
+    "multi_dropout": {
+      "accuracy": 88.26666666666667,
+      "macro_f1": 88.26458036984353,
+      "subset_pred_agreement": 0.9466666666666667,
+      "acc_on_sampled_subset": 86.4
+    }
+  },
+  "sic_minus_hard": null,
+  "sic_minus_multi": null,
+  "multi_minus_random": 1.333,
+  "multi_minus_full": -2.933,
+  "multi_minus_dropout": 1.333,
+  "sikd_minus_pd": null,
+  "gap_to_none": null,
+  "runtime_s": 932.3
+}

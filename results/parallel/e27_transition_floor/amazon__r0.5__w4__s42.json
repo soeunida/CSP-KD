@@ -1,0 +1,41 @@
+{
+  "dataset": "amazon",
+  "ratio": 0.5,
+  "seed": 42,
+  "n_train": 1500,
+  "n_test": 375,
+  "note": "identical config repeated; only training nondeterminism varies",
+  "floor": {
+    "n_repeats": 8,
+    "accuracies": [
+      87.467,
+      88.8,
+      88.0,
+      88.533,
+      86.933,
+      88.8,
+      88.8,
+      87.733
+    ],
+    "mean": 88.133,
+    "sd": 0.713,
+    "range": 1.867,
+    "f1_range": 1.866,
+    "min_credible_difference": 1.867,
+    "harmful_transition_pct": [
+      1.333,
+      1.867,
+      1.867,
+      1.333,
+      1.867,
+      1.333,
+      2.667,
+      1.333
+    ],
+    "harmful_mean": 1.7,
+    "harmful_sd": 0.471,
+    "harmful_range": 1.333,
+    "bits": 4
+  },
+  "runtime_s": 1325.4
+}

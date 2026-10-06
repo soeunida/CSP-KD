@@ -1,0 +1,20 @@
+{
+  "dataset": "mnli",
+  "model": "bert-large-uncased",
+  "train_size": "paper",
+  "seed": 123,
+  "n_train": 3000,
+  "n_train_paper": 3000,
+  "n_test": 750,
+  "n_labels": 3,
+  "params_M": 335.1,
+  "epochs": 3,
+  "lr": 2e-05,
+  "bs": 16,
+  "max_len": 256,
+  "paper_claim": 86.7,
+  "delta_vs_paper": -19.1,
+  "runtime_s": 128.8,
+  "accuracy": 67.60000000000001,
+  "macro_f1": 67.53167079810497
+}

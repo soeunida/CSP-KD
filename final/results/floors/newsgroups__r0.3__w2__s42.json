@@ -1,0 +1,41 @@
+{
+  "dataset": "newsgroups",
+  "ratio": 0.3,
+  "seed": 42,
+  "n_train": 2918,
+  "n_test": 727,
+  "note": "identical config repeated; only training nondeterminism varies",
+  "floor": {
+    "n_repeats": 8,
+    "accuracies": [
+      61.623,
+      61.486,
+      61.348,
+      62.724,
+      62.724,
+      61.761,
+      61.761,
+      63.136
+    ],
+    "mean": 62.07,
+    "sd": 0.681,
+    "range": 1.788,
+    "f1_range": 1.47,
+    "min_credible_difference": 1.788,
+    "harmful_transition_pct": [
+      12.517,
+      11.967,
+      12.38,
+      12.655,
+      12.38,
+      11.829,
+      11.004,
+      12.38
+    ],
+    "harmful_mean": 12.139,
+    "harmful_sd": 0.534,
+    "harmful_range": 1.651,
+    "bits": 2
+  },
+  "runtime_s": 4428.9
+}

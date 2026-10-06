@@ -1,0 +1,144 @@
+{
+  "config": {
+    "dataset": "amazon",
+    "seed": 42,
+    "ratio": 0.3,
+    "bits": 3,
+    "w_aux": 50.0,
+    "aux": "mse",
+    "arms": "aux_random,aux_harm,aux_benefit,aux_pred",
+    "encoder": "distilbert-base-uncased",
+    "student": "distilbert-base-uncased",
+    "teachers": "bert-base-uncased,roberta-base",
+    "scorer_epochs": 3,
+    "scorer_lr": 2e-05,
+    "scorer_bs": 4,
+    "epochs": 4,
+    "teacher_epochs": 3,
+    "teacher_pool_mult": 3,
+    "lr": 3e-05,
+    "bs": 16,
+    "max_len": 256,
+    "sent_len": 64,
+    "max_sent": 16,
+    "alts": 6,
+    "kd_frac": 0.2,
+    "tag": "",
+    "limit": 0,
+    "out": "results/benefit_gate",
+    "print_out": false
+  },
+  "n_train": 1500,
+  "gate_k": 34,
+  "labels": {
+    "harm": 53,
+    "benefit": 34,
+    "overlap": 34,
+    "harm_prevalence": 0.035333333333333335,
+    "benefit_prevalence": 0.02266666666666667
+  },
+  "prediction": {
+    "harm": {
+      "positives": 53,
+      "prevalence": 0.035333333333333335,
+      "gate_k": 53,
+      "auroc": {
+        "Q": 0.3648276851260252,
+        "C": 0.5992489340339805,
+        "QxC": 0.462844401559505,
+        "n_sent": 0.5841493786754639,
+        "neg_margin": 0.5780730463809313,
+        "subset_moved": 0.8207742759906639,
+        "learned": 0.8333707209834448
+      },
+      "auprc": {
+        "Q": 0.026233226641810947,
+        "C": 0.046466784543552214,
+        "QxC": 0.030722857115973907,
+        "n_sent": 0.04914702049689737,
+        "neg_margin": 0.04766229115568843,
+        "subset_moved": 0.10925227437546445,
+        "learned": 0.1444188707139048
+      },
+      "prec_at_k": {
+        "Q": 0.0,
+        "C": 0.05660377358490566,
+        "QxC": 0.0,
+        "n_sent": 0.05660377358490566,
+        "neg_margin": 0.07547169811320754,
+        "subset_moved": 0.07547169811320754,
+        "learned": 0.1935483870967742
+      }
+    },
+    "benefit": {
+      "positives": 34,
+      "prevalence": 0.02266666666666667,
+      "gate_k": 34,
+      "auroc": {
+        "Q": 0.35113554289382876,
+        "C": 0.5774014926570902,
+        "QxC": 0.4427814782120215,
+        "n_sent": 0.5910641200545702,
+        "neg_margin": 0.5779030575395233,
+        "subset_moved": 0.8090241553647379,
+        "learned": 0.8351648351648352
+      },
+      "auprc": {
+        "Q": 0.016538926364843363,
+        "C": 0.028668153723755602,
+        "QxC": 0.0189781330708247,
+        "n_sent": 0.0331388618307441,
+        "neg_margin": 0.03221604834957514,
+        "subset_moved": 0.06439679701665925,
+        "learned": 0.10933427038872287
+      },
+      "prec_at_k": {
+        "Q": 0.0,
+        "C": 0.029411764705882353,
+        "QxC": 0.0,
+        "n_sent": 0.058823529411764705,
+        "neg_margin": 0.029411764705882353,
+        "subset_moved": 0.058823529411764705,
+        "learned": 0.13636363636363635
+      }
+    }
+  },
+  "arms": {
+    "aux_random": {
+      "aux_documents": 34,
+      "gate_benefit_purity_pct": 2.941176470588235,
+      "acc_fp_subset": 88.0,
+      "acc_w3_subset": 88.53333333333333,
+      "harmful_transition_pct": 1.3333333333333335,
+      "subset_moved_pct": 34.66666666666667,
+      "seconds": 416.41600155830383
+    },
+    "aux_harm": {
+      "aux_documents": 34,
+      "gate_benefit_purity_pct": 61.76470588235294,
+      "acc_fp_subset": 86.13333333333333,
+      "acc_w3_subset": 84.53333333333333,
+      "harmful_transition_pct": 4.8,
+      "subset_moved_pct": 37.6,
+      "seconds": 415.44884037971497
+    },
+    "aux_benefit": {
+      "aux_documents": 34,
+      "gate_benefit_purity_pct": 100.0,
+      "acc_fp_subset": 85.33333333333334,
+      "acc_w3_subset": 85.86666666666667,
+      "harmful_transition_pct": 2.666666666666667,
+      "subset_moved_pct": 41.333333333333336,
+      "seconds": 400.94552421569824
+    },
+    "aux_pred": {
+      "aux_documents": 34,
+      "gate_benefit_purity_pct": 14.705882352941178,
+      "acc_fp_subset": 88.8,
+      "acc_w3_subset": 86.93333333333332,
+      "harmful_transition_pct": 3.2,
+      "subset_moved_pct": 36.53333333333333,
+      "seconds": 433.59116435050964
+    }
+  }
+}

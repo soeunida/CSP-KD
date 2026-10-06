@@ -1,0 +1,48 @@
+{
+  "config": {
+    "dataset": "imdb",
+    "seed": 42,
+    "ratio": 0.25,
+    "bits": "4",
+    "train_bits": 4,
+    "encoder": "distilbert-base-uncased",
+    "student": "distilbert-base-uncased",
+    "teachers": "bert-base-uncased,roberta-base",
+    "arms": "qacd",
+    "scorer_epochs": 1,
+    "scorer_lr": 2e-05,
+    "scorer_bs": 4,
+    "epochs": 1,
+    "teacher_epochs": 1,
+    "teacher_pool_mult": 1,
+    "lr": 3e-05,
+    "bs": 16,
+    "max_len": 256,
+    "sent_len": 64,
+    "max_sent": 16,
+    "limit": 48,
+    "out": "results/qacd/smoke"
+  },
+  "arms": {
+    "qacd": {
+      "fp32": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "tau_teacher": 0.15128573561550415,
+        "exact_match_vs_fp": 100.0,
+        "jaccard_vs_fp": 1.0,
+        "tokens_test": 76.0,
+        "token_retention_pct": 28.196011748338226
+      },
+      "int4": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "tau_teacher": 0.1575133087720613,
+        "exact_match_vs_fp": 62.5,
+        "jaccard_vs_fp": 0.7256944444444443,
+        "tokens_test": 76.70833333333333,
+        "token_retention_pct": 28.458803524501466
+      }
+    }
+  }
+}

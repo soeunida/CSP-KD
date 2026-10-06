@@ -1,0 +1,140 @@
+{
+  "config": {
+    "dataset": "imdb",
+    "seed": 42,
+    "ratio": 0.3,
+    "bits": "4",
+    "encoder": "distilbert-base-uncased",
+    "student": "distilbert-base-uncased",
+    "teachers": "bert-base-uncased,roberta-base",
+    "scorer_epochs": 1,
+    "scorer_lr": 2e-05,
+    "scorer_bs": 4,
+    "epochs": 1,
+    "teacher_epochs": 1,
+    "teacher_pool_mult": 1,
+    "lr": 3e-05,
+    "bs": 16,
+    "max_len": 256,
+    "sent_len": 64,
+    "max_sent": 16,
+    "n_docs": 40,
+    "band_w": 1,
+    "tau": 0.05,
+    "tag": "smoke",
+    "limit": 120,
+    "out": "results/decision_risk"
+  },
+  "E1_harmful_cases": {
+    "w4": {
+      "n": 40,
+      "A_both_correct": 40,
+      "B_harmful": 0,
+      "C_repaired": 0,
+      "D_both_wrong": 0,
+      "subset_flip_rate": 0.125,
+      "harmful_rate": 0.0,
+      "harmful_given_flip": 0.0,
+      "fp_accuracy": 1.0,
+      "quantized_accuracy": 1.0
+    }
+  },
+  "E2_risk_prediction": {
+    "w4": [
+      {
+        "predictor": "n_sentences",
+        "auroc": NaN,
+        "auprc": NaN,
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "k": 8
+      },
+      {
+        "predictor": "margin_neg",
+        "auroc": NaN,
+        "auprc": NaN,
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "k": 8
+      },
+      {
+        "predictor": "susceptibility_sigma",
+        "auroc": NaN,
+        "auprc": NaN,
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "k": 8
+      },
+      {
+        "predictor": "sigma_minus_margin",
+        "auroc": NaN,
+        "auprc": NaN,
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "k": 8
+      },
+      {
+        "predictor": "Q_b",
+        "auroc": NaN,
+        "auprc": NaN,
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "k": 8
+      },
+      {
+        "predictor": "teacher_entropy",
+        "auroc": NaN,
+        "auprc": NaN,
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "k": 8
+      },
+      {
+        "predictor": "consequence_C",
+        "auroc": NaN,
+        "auprc": NaN,
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "k": 8
+      },
+      {
+        "predictor": "n_sentences_x_C",
+        "auroc": NaN,
+        "auprc": NaN,
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "k": 8
+      },
+      {
+        "predictor": "Q_x_C",
+        "auroc": NaN,
+        "auprc": NaN,
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "k": 8
+      },
+      {
+        "predictor": "sampled_R",
+        "auroc": NaN,
+        "auprc": NaN,
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "k": 8
+      }
+    ]
+  },
+  "E3_components": {
+    "w4": {
+      "factorization": {
+        "spearman_QxC_vs_sampled": 0.04081220642253023,
+        "spearman_Q_vs_C": -0.19643527204502817,
+        "auroc_gap_sampled_minus_product": NaN
+      },
+      "kl_is_a_surrogate_for_harm": {
+        "spearman_C_vs_harmful": NaN,
+        "spearman_sampledR_vs_harmful": NaN
+      },
+      "auroc_by_length_stratum": {}
+    }
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "config": {
+    "dataset": "imdb",
+    "seed": 42,
+    "ratio": 0.3,
+    "bits": 3,
+    "w_aux": 50.0,
+    "aux": "mse",
+    "arms": "aux_random,aux_harm,aux_benefit,aux_pred",
+    "encoder": "distilbert-base-uncased",
+    "student": "distilbert-base-uncased",
+    "teachers": "bert-base-uncased,roberta-base",
+    "scorer_epochs": 1,
+    "scorer_lr": 2e-05,
+    "scorer_bs": 4,
+    "epochs": 1,
+    "teacher_epochs": 1,
+    "teacher_pool_mult": 1,
+    "lr": 3e-05,
+    "bs": 16,
+    "max_len": 256,
+    "sent_len": 64,
+    "max_sent": 16,
+    "alts": 6,
+    "kd_frac": 0.2,
+    "tag": "",
+    "limit": 200,
+    "out": "results/benefit_gate/smoke",
+    "print_out": false
+  },
+  "n_train": 200,
+  "gate_k": 1,
+  "labels": {
+    "harm": 0,
+    "benefit": 0,
+    "overlap": 0,
+    "harm_prevalence": 0.0,
+    "benefit_prevalence": 0.0
+  },
+  "prediction": {
+    "harm": {
+      "positives": 0,
+      "prevalence": 0.0,
+      "gate_k": 1,
+      "auroc": {
+        "Q": null,
+        "C": null,
+        "QxC": null,
+        "n_sent": null,
+        "neg_margin": null,
+        "subset_moved": null
+      },
+      "auprc": {
+        "Q": null,
+        "C": null,
+        "QxC": null,
+        "n_sent": null,
+        "neg_margin": null,
+        "subset_moved": null
+      },
+      "prec_at_k": {
+        "Q": 0.0,
+        "C": 0.0,
+        "QxC": 0.0,
+        "n_sent": 0.0,
+        "neg_margin": 0.0,
+        "subset_moved": 0.0
+      }
+    },
+    "benefit": {
+      "positives": 0,
+      "prevalence": 0.0,
+      "gate_k": 1,
+      "auroc": {
+        "Q": null,
+        "C": null,
+        "QxC": null,
+        "n_sent": null,
+        "neg_margin": null,
+        "subset_moved": null
+      },
+      "auprc": {
+        "Q": null,
+        "C": null,
+        "QxC": null,
+        "n_sent": null,
+        "neg_margin": null,
+        "subset_moved": null
+      },
+      "prec_at_k": {
+        "Q": 0.0,
+        "C": 0.0,
+        "QxC": 0.0,
+        "n_sent": 0.0,
+        "neg_margin": 0.0,
+        "subset_moved": 0.0
+      }
+    }
+  },
+  "arms": {
+    "aux_random": {
+      "aux_documents": 1,
+      "gate_benefit_purity_pct": 0.0,
+      "acc_fp_subset": 100.0,
+      "acc_w3_subset": 100.0,
+      "harmful_transition_pct": 0.0,
+      "subset_moved_pct": 50.0,
+      "seconds": 43.661319971084595
+    },
+    "aux_harm": {
+      "aux_documents": 1,
+      "gate_benefit_purity_pct": 0.0,
+      "acc_fp_subset": 100.0,
+      "acc_w3_subset": 100.0,
+      "harmful_transition_pct": 0.0,
+      "subset_moved_pct": 51.0,
+      "seconds": 43.25712704658508
+    },
+    "aux_benefit": {
+      "aux_documents": 0,
+      "gate_benefit_purity_pct": null,
+      "acc_fp_subset": 100.0,
+      "acc_w3_subset": 100.0,
+      "harmful_transition_pct": 0.0,
+      "subset_moved_pct": 43.0,
+      "seconds": 40.003217458724976
+    },
+    "aux_pred": {
+      "aux_documents": 1,
+      "gate_benefit_purity_pct": 0.0,
+      "acc_fp_subset": 100.0,
+      "acc_w3_subset": 100.0,
+      "harmful_transition_pct": 0.0,
+      "subset_moved_pct": 48.0,
+      "seconds": 39.640658140182495
+    }
+  }
+}

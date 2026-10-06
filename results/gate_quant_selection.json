@@ -1,0 +1,43 @@
+{
+  "config": {
+    "dataset": "imdb",
+    "seed": 42,
+    "ratio": 0.5,
+    "bits": "8,4,3",
+    "encoder": "distilbert-base-uncased",
+    "n_docs": 250,
+    "max_len": 128,
+    "out": "results/gate_quant_selection.json"
+  },
+  "n_docs": 250,
+  "fp_margin_rel_median": 0.003845796173561705,
+  "by_bits": {
+    "8": {
+      "linears_quantized": 36,
+      "jaccard_mean": 0.9703396317260162,
+      "exact_set_match_pct": 90.4,
+      "kendall_tau_mean": 0.978576835717528,
+      "score_noise_rel_mean": 0.008292886493196313,
+      "margin_rel_median": 0.003845796173561705,
+      "pct_docs_margin_below_noise": 52.800000000000004
+    },
+    "4": {
+      "linears_quantized": 36,
+      "jaccard_mean": 0.778940318082181,
+      "exact_set_match_pct": 49.2,
+      "kendall_tau_mean": 0.7604042539242141,
+      "score_noise_rel_mean": 0.10861164178063899,
+      "margin_rel_median": 0.003845796173561705,
+      "pct_docs_margin_below_noise": 67.2
+    },
+    "3": {
+      "linears_quantized": 36,
+      "jaccard_mean": 0.5988158068144541,
+      "exact_set_match_pct": 24.0,
+      "kendall_tau_mean": 0.5616895942170245,
+      "score_noise_rel_mean": 0.19343916641249354,
+      "margin_rel_median": 0.003845796173561705,
+      "pct_docs_margin_below_noise": 80.0
+    }
+  }
+}

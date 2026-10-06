@@ -1,0 +1,182 @@
+{
+  "config": {
+    "dataset": "newsgroups",
+    "seed": 123,
+    "ratio": 0.25,
+    "bits": "8,4,3",
+    "train_bits": 4,
+    "encoder": "bert-base-uncased",
+    "student": "distilbert-base-uncased",
+    "teachers": "bert-base-uncased,roberta-base",
+    "arms": "fp_kd,stability,qacd_norank,qacd",
+    "scorer_epochs": 3,
+    "scorer_lr": 2e-05,
+    "scorer_bs": 4,
+    "epochs": 4,
+    "teacher_epochs": 3,
+    "teacher_pool_mult": 3,
+    "lr": 3e-05,
+    "bs": 16,
+    "max_len": 256,
+    "sent_len": 64,
+    "max_sent": 16,
+    "bit_curriculum": "",
+    "tag": "",
+    "limit": 0,
+    "out": "results/parallel/e15_qacd_encoder"
+  },
+  "arms": {
+    "fp_kd": {
+      "fp32": {
+        "accuracy": 0.6407103825136612,
+        "macro_f1": 0.6114460450637849,
+        "tau_teacher": 0.37311511131136516,
+        "exact_match_vs_fp": 100.0,
+        "jaccard_vs_fp": 1.0,
+        "tokens_test": 72.74453551912568,
+        "token_retention_pct": 20.786424745873862
+      },
+      "int8": {
+        "accuracy": 0.6420765027322405,
+        "macro_f1": 0.6123377955960769,
+        "tau_teacher": 0.3769506710397524,
+        "exact_match_vs_fp": 97.81420765027322,
+        "jaccard_vs_fp": 0.9852718273101592,
+        "tokens_test": 72.64617486338798,
+        "token_retention_pct": 20.758318629670693
+      },
+      "int4": {
+        "accuracy": 0.6311475409836066,
+        "macro_f1": 0.6002181588133748,
+        "tau_teacher": 0.3593205033788613,
+        "exact_match_vs_fp": 79.09836065573771,
+        "jaccard_vs_fp": 0.8509819889430545,
+        "tokens_test": 72.86065573770492,
+        "token_retention_pct": 20.819605577502617
+      },
+      "int3": {
+        "accuracy": 0.6407103825136612,
+        "macro_f1": 0.60892182944687,
+        "tau_teacher": 0.38084587346276333,
+        "exact_match_vs_fp": 57.103825136612016,
+        "jaccard_vs_fp": 0.6612591444860008,
+        "tokens_test": 73.02868852459017,
+        "token_retention_pct": 20.86762019268304
+      }
+    },
+    "stability": {
+      "fp32": {
+        "accuracy": 0.6229508196721312,
+        "macro_f1": 0.5913039458599503,
+        "tau_teacher": 0.38879813450405953,
+        "exact_match_vs_fp": 100.0,
+        "jaccard_vs_fp": 1.0,
+        "tokens_test": 72.89207650273224,
+        "token_retention_pct": 20.828583920178627
+      },
+      "int8": {
+        "accuracy": 0.6229508196721312,
+        "macro_f1": 0.5915159212509797,
+        "tau_teacher": 0.38790572579265353,
+        "exact_match_vs_fp": 98.49726775956285,
+        "jaccard_vs_fp": 0.9906998738965951,
+        "tokens_test": 72.88387978142076,
+        "token_retention_pct": 20.826241743828362
+      },
+      "int4": {
+        "accuracy": 0.6256830601092896,
+        "macro_f1": 0.5938221377618157,
+        "tau_teacher": 0.39538405007742633,
+        "exact_match_vs_fp": 87.56830601092896,
+        "jaccard_vs_fp": 0.9147288162657016,
+        "tokens_test": 73.08333333333333,
+        "token_retention_pct": 20.883234701684806
+      },
+      "int3": {
+        "accuracy": 0.6297814207650273,
+        "macro_f1": 0.5969044709450844,
+        "tau_teacher": 0.3962276386130257,
+        "exact_match_vs_fp": 64.48087431693989,
+        "jaccard_vs_fp": 0.7355709659862263,
+        "tokens_test": 72.81830601092896,
+        "token_retention_pct": 20.807504333026248
+      }
+    },
+    "qacd_norank": {
+      "fp32": {
+        "accuracy": 0.6352459016393442,
+        "macro_f1": 0.6031102441703245,
+        "tau_teacher": 0.37888284603147687,
+        "exact_match_vs_fp": 100.0,
+        "jaccard_vs_fp": 1.0,
+        "tokens_test": 72.94808743169399,
+        "token_retention_pct": 20.84458879190544
+      },
+      "int8": {
+        "accuracy": 0.6366120218579235,
+        "macro_f1": 0.6046056215065996,
+        "tau_teacher": 0.3792437309671404,
+        "exact_match_vs_fp": 98.49726775956285,
+        "jaccard_vs_fp": 0.9881520119225037,
+        "tokens_test": 72.93169398907104,
+        "token_retention_pct": 20.839904439204908
+      },
+      "int4": {
+        "accuracy": 0.6325136612021858,
+        "macro_f1": 0.6011093753818756,
+        "tau_teacher": 0.36511888074830545,
+        "exact_match_vs_fp": 81.9672131147541,
+        "jaccard_vs_fp": 0.8693784755772461,
+        "tokens_test": 72.8743169398907,
+        "token_retention_pct": 20.823509204753055
+      },
+      "int3": {
+        "accuracy": 0.6366120218579235,
+        "macro_f1": 0.6057287549549045,
+        "tau_teacher": 0.3815563448901501,
+        "exact_match_vs_fp": 65.7103825136612,
+        "jaccard_vs_fp": 0.7426063576678331,
+        "tokens_test": 73.44672131147541,
+        "token_retention_pct": 20.98707118654654
+      }
+    },
+    "qacd": {
+      "fp32": {
+        "accuracy": 0.644808743169399,
+        "macro_f1": 0.6131398410145128,
+        "tau_teacher": 0.37657773766086644,
+        "exact_match_vs_fp": 100.0,
+        "jaccard_vs_fp": 1.0,
+        "tokens_test": 72.81967213114754,
+        "token_retention_pct": 20.807894695751294
+      },
+      "int8": {
+        "accuracy": 0.644808743169399,
+        "macro_f1": 0.6131726791661118,
+        "tau_teacher": 0.3746131912532506,
+        "exact_match_vs_fp": 98.63387978142076,
+        "jaccard_vs_fp": 0.9903005464480875,
+        "tokens_test": 72.85928961748634,
+        "token_retention_pct": 20.81921521477757
+      },
+      "int4": {
+        "accuracy": 0.6352459016393442,
+        "macro_f1": 0.6024763586856634,
+        "tau_teacher": 0.36521295805324777,
+        "exact_match_vs_fp": 83.7431693989071,
+        "jaccard_vs_fp": 0.883164763287714,
+        "tokens_test": 72.92349726775956,
+        "token_retention_pct": 20.837562262854643
+      },
+      "int3": {
+        "accuracy": 0.6461748633879781,
+        "macro_f1": 0.614810512936579,
+        "tau_teacher": 0.3947752427446126,
+        "exact_match_vs_fp": 64.07103825136612,
+        "jaccard_vs_fp": 0.7206938254431022,
+        "tokens_test": 73.41939890710383,
+        "token_retention_pct": 20.979263932045658
+      }
+    }
+  }
+}

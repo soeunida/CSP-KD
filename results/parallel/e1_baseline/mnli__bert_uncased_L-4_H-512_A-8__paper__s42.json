@@ -1,0 +1,20 @@
+{
+  "dataset": "mnli",
+  "model": "google/bert_uncased_L-4_H-512_A-8",
+  "train_size": "paper",
+  "seed": 42,
+  "n_train": 3000,
+  "n_train_paper": 3000,
+  "n_test": 750,
+  "n_labels": 3,
+  "params_M": 28.8,
+  "epochs": 3,
+  "lr": 2e-05,
+  "bs": 16,
+  "max_len": 256,
+  "paper_claim": null,
+  "delta_vs_paper": null,
+  "runtime_s": 24.8,
+  "accuracy": 53.46666666666666,
+  "macro_f1": 53.04900567620272
+}

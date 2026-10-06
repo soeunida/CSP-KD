@@ -1,0 +1,75 @@
+{
+  "config": {
+    "dataset": "amazon",
+    "seed": 42,
+    "ratio": 0.15,
+    "bits": "8,4,3",
+    "encoder": "distilbert-base-uncased",
+    "student": "distilbert-base-uncased",
+    "teachers": "bert-base-uncased,roberta-base",
+    "selectors": "centrality,evidence",
+    "epochs": 4,
+    "teacher_epochs": 3,
+    "teacher_pool_mult": 3,
+    "lr": 3e-05,
+    "bs": 16,
+    "max_len": 256,
+    "emb_len": 128,
+    "out": "results/quant/accuracy"
+  },
+  "head_rho": 0.4033021659851066,
+  "selectors": {
+    "centrality": {
+      "fp32": {
+        "accuracy": 0.808,
+        "macro_f1": 0.8078346523942379,
+        "exact_set_match_vs_fp": 100.0,
+        "tokens_test": 29.896
+      },
+      "int8": {
+        "accuracy": 0.8106666666666666,
+        "macro_f1": 0.8105319338196051,
+        "exact_set_match_vs_fp": 97.6,
+        "tokens_test": 29.84
+      },
+      "int4": {
+        "accuracy": 0.816,
+        "macro_f1": 0.8159162214269962,
+        "exact_set_match_vs_fp": 80.80000000000001,
+        "tokens_test": 30.154666666666667
+      },
+      "int3": {
+        "accuracy": 0.8026666666666666,
+        "macro_f1": 0.8024292305063507,
+        "exact_set_match_vs_fp": 60.266666666666666,
+        "tokens_test": 30.629333333333335
+      }
+    },
+    "evidence": {
+      "fp32": {
+        "accuracy": 0.8666666666666667,
+        "macro_f1": 0.866658132787165,
+        "exact_set_match_vs_fp": 100.0,
+        "tokens_test": 29.778666666666666
+      },
+      "int8": {
+        "accuracy": 0.8693333333333333,
+        "macro_f1": 0.8693296164868689,
+        "exact_set_match_vs_fp": 98.4,
+        "tokens_test": 30.013333333333332
+      },
+      "int4": {
+        "accuracy": 0.8586666666666667,
+        "macro_f1": 0.8585660914428037,
+        "exact_set_match_vs_fp": 74.4,
+        "tokens_test": 31.112
+      },
+      "int3": {
+        "accuracy": 0.8453333333333334,
+        "macro_f1": 0.8452794218074209,
+        "exact_set_match_vs_fp": 44.53333333333334,
+        "tokens_test": 29.562666666666665
+      }
+    }
+  }
+}

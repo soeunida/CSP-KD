@@ -1,0 +1,9 @@
+--dataset imdb --seed 42 --ratio 0.3 --bits 3 --w-aux 50 --aux mse
+--dataset imdb --seed 123 --ratio 0.3 --bits 3 --w-aux 50 --aux mse
+--dataset imdb --seed 456 --ratio 0.3 --bits 3 --w-aux 50 --aux mse
+--dataset amazon --seed 42 --ratio 0.3 --bits 3 --w-aux 50 --aux mse
+--dataset amazon --seed 123 --ratio 0.3 --bits 3 --w-aux 50 --aux mse
+--dataset amazon --seed 456 --ratio 0.3 --bits 3 --w-aux 50 --aux mse
+--dataset newsgroups --seed 42 --ratio 0.3 --bits 3 --w-aux 50 --aux mse
+--dataset newsgroups --seed 123 --ratio 0.3 --bits 3 --w-aux 50 --aux mse
+--dataset newsgroups --seed 456 --ratio 0.3 --bits 3 --w-aux 50 --aux mse

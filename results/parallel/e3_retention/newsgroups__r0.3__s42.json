@@ -1,0 +1,56 @@
+{
+  "dataset": "newsgroups",
+  "ratio": 0.3,
+  "seed": 42,
+  "student": "distilbert-base-uncased",
+  "encoder": "distilbert-base-uncased",
+  "n_train": 3000,
+  "n_test": 749,
+  "avg_sentences_test": 8.647530040053404,
+  "tokens_full_test": 132.21,
+  "methods": {
+    "csp": {
+      "accuracy": 54.33911882510013,
+      "macro_f1": 51.61266391132359,
+      "tokens_test": 66.15,
+      "token_retention_pct": 50.04,
+      "sentences_kept": 2.72
+    },
+    "random": {
+      "accuracy": 49.532710280373834,
+      "macro_f1": 46.623431603976314,
+      "tokens_test": 64.28,
+      "token_retention_pct": 48.62,
+      "sentences_kept": 3.47
+    },
+    "lead": {
+      "accuracy": 54.0720961281709,
+      "macro_f1": 51.32366127129232,
+      "tokens_test": 64.21,
+      "token_retention_pct": 48.57,
+      "sentences_kept": 3.41
+    },
+    "longest": {
+      "accuracy": 51.26835781041389,
+      "macro_f1": 48.07104297225027,
+      "tokens_test": 71.08,
+      "token_retention_pct": 53.77,
+      "sentences_kept": 2.08
+    },
+    "centrality_global": {
+      "accuracy": 52.603471295060075,
+      "macro_f1": 49.84996499736927,
+      "tokens_test": 64.91,
+      "token_retention_pct": 49.1,
+      "sentences_kept": 2.93
+    },
+    "none": {
+      "accuracy": 62.88384512683578,
+      "macro_f1": 60.03959489987152,
+      "tokens_test": 132.21,
+      "token_retention_pct": 100.0,
+      "sentences_kept": 8.65
+    }
+  },
+  "runtime_s": 317.3
+}

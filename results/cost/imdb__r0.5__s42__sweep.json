@@ -1,0 +1,156 @@
+{
+  "config": {
+    "dataset": "imdb",
+    "seed": 42,
+    "ratio": 0.5,
+    "n_docs": 100,
+    "encoder": "distilbert-base-uncased",
+    "student": "distilbert-base-uncased",
+    "teachers": "bert-base-uncased,roberta-base",
+    "teacher_epochs": 1,
+    "teacher_pool_mult": 1,
+    "bs": 32,
+    "sent_bs": 64,
+    "max_len": 256,
+    "sent_len": 64,
+    "repeats": 3,
+    "lengths": "64,128,256,384,512",
+    "sweep_bs": "8,32",
+    "tag": "sweep",
+    "out": "results/cost"
+  },
+  "n_docs": 100,
+  "sentences_per_doc": 10.19,
+  "ms_per_document": {
+    "teacher_scoring": 43.15243694698438,
+    "head_scoring": 11.557759903371334,
+    "student_full": 4.554097126238048,
+    "student_pruned": 4.499958930537105
+  },
+  "pruning_saving_ms": 0.05413819570094347,
+  "teacher_balance_ms": -43.09829875128344,
+  "head_balance_ms": -11.50362170767039,
+  "teacher_cost_as_pct_of_saving": 79707.93335144776,
+  "tokens_full": 286.43,
+  "tokens_pruned": 142.8,
+  "extrapolation": [
+    {
+      "batch_size": 8,
+      "exponent": -2.549112876778571,
+      "tokens_to_pay_for_head": Infinity,
+      "measured_up_to": 256
+    }
+  ],
+  "length_sweep": [
+    {
+      "target_tokens": 64,
+      "batch_size": 8,
+      "measured_tokens_full": 64.0,
+      "student_full_ms": 2.476639326196164,
+      "student_half_ms": 2.3872289868692556,
+      "saving_ms": 0.08941033932690834,
+      "saving_pct": 3.610147766822085,
+      "head_scoring_ms": 11.557759903371334,
+      "net_with_head_ms": -11.468349564044425
+    },
+    {
+      "target_tokens": 64,
+      "batch_size": 32,
+      "measured_tokens_full": 64.0,
+      "student_full_ms": 1.4980179894094667,
+      "student_half_ms": 1.466200113451729,
+      "saving_ms": 0.03181787595773766,
+      "saving_pct": 2.123998255206573,
+      "head_scoring_ms": 11.557759903371334,
+      "net_with_head_ms": -11.525942027413596
+    },
+    {
+      "target_tokens": 128,
+      "batch_size": 8,
+      "measured_tokens_full": 128.0,
+      "student_full_ms": 3.2956447297086315,
+      "student_half_ms": 3.2930711695613963,
+      "saving_ms": 0.0025735601472351988,
+      "saving_pct": 0.07808973230748473,
+      "head_scoring_ms": 11.557759903371334,
+      "net_with_head_ms": -11.555186343224099
+    },
+    {
+      "target_tokens": 128,
+      "batch_size": 32,
+      "measured_tokens_full": 128.0,
+      "student_full_ms": 2.4552350863814354,
+      "student_half_ms": 2.446728029754013,
+      "saving_ms": 0.008507056627422571,
+      "saving_pct": 0.34648643930713807,
+      "head_scoring_ms": 11.557759903371334,
+      "net_with_head_ms": -11.549252846743912
+    },
+    {
+      "target_tokens": 256,
+      "batch_size": 8,
+      "measured_tokens_full": 256.0,
+      "student_full_ms": 5.492695843180021,
+      "student_half_ms": 5.490085672742376,
+      "saving_ms": 0.0026101704376451096,
+      "saving_pct": 0.04752075323606376,
+      "head_scoring_ms": 11.557759903371334,
+      "net_with_head_ms": -11.555149732933689
+    },
+    {
+      "target_tokens": 256,
+      "batch_size": 32,
+      "measured_tokens_full": 256.0,
+      "student_full_ms": 4.459662332665175,
+      "student_half_ms": 4.506427190111329,
+      "saving_ms": -0.04676485744615366,
+      "saving_pct": -1.048618795724073,
+      "head_scoring_ms": 11.557759903371334,
+      "net_with_head_ms": -11.604524760817487
+    },
+    {
+      "target_tokens": 384,
+      "batch_size": 8,
+      "measured_tokens_full": 384.0,
+      "student_full_ms": 7.797267620141307,
+      "student_half_ms": 7.815754163699845,
+      "saving_ms": -0.01848654355853796,
+      "saving_pct": -0.23709002254565345,
+      "head_scoring_ms": 11.557759903371334,
+      "net_with_head_ms": -11.576246446929872
+    },
+    {
+      "target_tokens": 384,
+      "batch_size": 32,
+      "measured_tokens_full": 384.0,
+      "student_full_ms": 6.468378673307598,
+      "student_half_ms": 6.484980166424066,
+      "saving_ms": -0.01660149311646819,
+      "saving_pct": -0.2566561723570064,
+      "head_scoring_ms": 11.557759903371334,
+      "net_with_head_ms": -11.574361396487802
+    },
+    {
+      "target_tokens": 512,
+      "batch_size": 8,
+      "measured_tokens_full": 512.0,
+      "student_full_ms": 10.079767649682859,
+      "student_half_ms": 10.601941379718482,
+      "saving_ms": -0.5221737300356235,
+      "saving_pct": -5.180414352626995,
+      "head_scoring_ms": 11.557759903371334,
+      "net_with_head_ms": -12.079933633406958
+    },
+    {
+      "target_tokens": 512,
+      "batch_size": 32,
+      "measured_tokens_full": 512.0,
+      "student_full_ms": 8.82829207383717,
+      "student_half_ms": 8.981676117206613,
+      "saving_ms": -0.15338404336944222,
+      "saving_pct": -1.7374146900282,
+      "head_scoring_ms": 11.557759903371334,
+      "net_with_head_ms": -11.711143946740776
+    }
+  ]
+}
